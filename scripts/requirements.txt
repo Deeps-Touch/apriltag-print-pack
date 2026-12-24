@@ -4,3 +4,4 @@ reportlab
 openpyxl
 pymupdf
 pupil-apriltags
+markdown

@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-24T16:37:28",
+  "target": "first",
+  "reference_device": "example_clean_render",
+  "model": "linear_rgb_affine_3x3_bias",
+  "patch_count": 42,
+  "devices": [
+    {
+      "device": "example_clean_render",
+      "json": "example_clean_render_ccm.json",
+      "lut": "example_clean_render_ccm.cube",
+      "patch_count": 42,
+      "rmse_rgb_before": 0.0,
+      "rmse_rgb_after": 0.0,
+      "mean_delta_e76_before": 0.0,
+      "mean_delta_e76_after": 0.0,
+      "max_delta_e76_before": 0.0,
+      "max_delta_e76_after": 0.0
+    },
+    {
+      "device": "example_warm_camera",
+      "json": "example_warm_camera_ccm.json",
+      "lut": "example_warm_camera_ccm.cube",
+      "patch_count": 42,
+      "rmse_rgb_before": 11.853,
+      "rmse_rgb_after": 0.759,
+      "mean_delta_e76_before": 7.752,
+      "mean_delta_e76_after": 0.28,
+      "max_delta_e76_before": 19.353,
+      "max_delta_e76_after": 4.472
+    }
+  ]
+}

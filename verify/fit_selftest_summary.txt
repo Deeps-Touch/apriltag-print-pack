@@ -1,0 +1,7 @@
+色块：42 个（C01 … S06）  target=first（reference = example_clean_render）
+device                        ΔE76 before -> after     RMSE before -> after     LUT
+example_clean_render             0.000 -> 0.000         0.00 -> 0.00      example_clean_render_ccm.cube
+example_warm_camera              7.752 -> 0.280        11.85 -> 0.76      example_warm_camera_ccm.cube
+
+输出目录：verify\fit_selftest  （每个设备一个 *_ccm.json / *_ccm.cube，另见 fit_summary.json）
+提醒：这是相对一致性校正；target=nominal 也不是绝对色准，打印色板本身有打印色差。

@@ -22,6 +22,7 @@ from typing import Dict, List
 import fitz
 
 import generate_print_pack as gp
+import build_guide_page
 
 BASE = Path(__file__).resolve().parent.parent
 DOCS = BASE / "docs"
@@ -247,6 +248,7 @@ def main():
     print(json.dumps(counts, ensure_ascii=False))
     print(f"sheets={len(list((DOCS/'sheets').glob('*.pdf')))} thumbs={len(list((DOCS/'thumbs').glob('*.png')))}")
     print(f"data.js={(DOCS/'data'/'sheets.js').stat().st_size} bytes")
+    build_guide_page.main()
 
 
 if __name__ == "__main__":

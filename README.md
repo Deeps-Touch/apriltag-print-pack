@@ -3,7 +3,9 @@
 生成日期：2026-12-24　｜　Tag family：`tag36h11`（ID 0–586）
 
 **在线打印库（GitHub Pages）：** <https://deeps-touch.github.io/apriltag-print-pack/>  
-**源码仓库：** <https://github.com/Deeps-Touch/apriltag-print-pack>
+**在线使用说明：** <https://deeps-touch.github.io/apriltag-print-pack/guide.html>  
+**源码仓库：** <https://github.com/Deeps-Touch/apriltag-print-pack>  
+**给另一个 AI 的使用包：** `AprilTag_ColorCal_Usage_Kit_2026-12-24.zip`（约 359 KB，含说明、脚本、示例、manifest；解压即用）
 
 这是一套给 **120㎡ 三室两厅 / 多设备 3DGS** 用的打印文件：A3/A4 黑白 AprilTag、A4 可裁剪小码、3 张 A3 主色板 + 5 张 A4 便携色板。所有页面都是精确 A3 / A4 尺寸，按 100% 实际大小打印即可，**不要缩放**。
 
@@ -23,6 +25,18 @@
   `?paper=A4&kind=bw_cut`（只看 A4 小码拼版）、`?kind=color`（只看色板）、`?q=A301`（直接搜 A3-01）、`?select=A3-01,CC-A3-01`（预选两张）。
 
 站点是纯静态的：`docs/index.html` + `docs/app.js` + `docs/styles.css` + 每页一个单页 PDF（`docs/sheets/`）和缩略图（`docs/thumbs/`）。PDF 合并用 `pdf-lib`、ZIP 用 `JSZip`，都在浏览器本地完成，不需要服务器或上传文件。
+
+### 0.1 色板和 AprilTag 怎么用？（给人类，也给另一个 AI）
+
+完整说明在 **[USAGE.md](USAGE.md)**（在线版：<https://deeps-touch.github.io/apriltag-print-pack/guide.html>），给另一个 AI 的现成提示词在 **[AI_PROMPT.md](AI_PROMPT.md)**。
+
+- **最小使用包**：`AprilTag_ColorCal_Usage_Kit_2026-12-24.zip`（约 359 KB）—— `README.md`（= USAGE.md）、`AI_PROMPT.md`、两个 manifest、4 个脚本、示例 Tag 图 / 色板图 / 采样 JSON / 合成第二设备 JSON、两份自测摘要。把整个 ZIP 发给另一个 AI，让它先读 `README.md`。
+- **新增脚本**（仓库 `scripts/` 和 ZIP 里都有）：
+  - `tag_detect_image.py`：照片 → 检测 `tag36h11` → 输出 ID、纸页编号、角色名、`black_mm`、四角坐标；调试图里会用橙色标出 500–531 色板锚点。
+  - `colorcal_sample.py --device "相机_镜头_模式"`：色板照片 → 识别板号 → 采样 42 个色块 → JSON。
+  - `fit_color_correction.py`：多台设备的采样 JSON → 每设备线性 RGB 3×3 + bias CCM、`.cube` LUT、`fit_summary.json`（before/after ΔE）。
+  - `lookup.py`：编号 / 角色 / 别名 / 作品 / Tag ID 模糊查名。
+- **一句话流程**：Tag 图用 `tag_detect_image.py` 查身份与尺寸 → 按 ID 自己的 `black_mm` 做 PnP / 尺度；色板图每台设备拍同一张 → `colorcal_sample.py` 采样 → `fit_color_correction.py` 拟合 → 用 CCM/LUT 处理该设备所有训练帧 → 再进 3DGS。**色板锚点 500–531 不进入场景坐标表；打印色板只做相对一致性，不是绝对色准。**
 
 ---
 
@@ -146,6 +160,9 @@ AprilTag_Print_Pack/
 ├── 03_A3_ColorCal_3p.pdf              A3 彩色色板 3 页
 ├── 04_A4_ColorCal_5p.pdf              A4 彩色色板 5 页
 ├── AprilTag_Print_Pack_2026-12-24.zip 整包压缩（备用，不要直接发印厂）
+├── AprilTag_ColorCal_Usage_Kit_2026-12-24.zip  给另一个 AI / 队友的小使用包（说明 + 脚本 + 示例）
+├── USAGE.md                           完整使用说明（人类 + AI Agent 执行协议）
+├── AI_PROMPT.md                       可直接复制给另一个 AI 的提示词
 ├── manifest/
 │   ├── AprilTag_Manifest.xlsx         总表：总览 / 打印页_82 / 全部Tag_192 / 色板_8 / 校验报告
 │   ├── registry.json                  机器可读：每页、每 Tag、角色、尺寸、别名
@@ -155,23 +172,31 @@ AprilTag_Print_Pack/
 │   ├── generate_print_pack.py         从头重生成全部 PDF + 总表
 │   ├── detect_verify.py               逐页渲染 + 双解码器校验 + 回写 XLSX 校验报告
 │   ├── lookup.py                      编号 / 角色 / 别名 / 作品模糊查名
+│   ├── tag_detect_image.py            照片 → 检测 Tag → ID/角色/黑边/角点 JSON
 │   ├── colorcal_sample.py             色板锚点识别 + 自动色块采样
-│   ├── build_site.py                  生成 docs/ 下的单页 PDF、缩略图、站点数据
-│   ├── build_zip.py                   生成整包 ZIP（给 GitHub Pages 的“全部下载”）
+│   ├── fit_color_correction.py        多设备采样 → CCM 矩阵 + .cube LUT + 指标
+│   ├── build_usage_kit.py             打小使用包 ZIP
+│   ├── build_guide_page.py            USAGE.md → docs/guide.html
+│   ├── build_site.py                  生成 docs/ 下的单页 PDF、缩略图、站点数据、使用说明页
+│   ├── build_zip.py                   生成整包 ZIP
 │   └── requirements.txt
+├── examples/
+│   ├── tag/                           示例 Tag 图 + 检测 JSON + 调试图
+│   └── colorcal/                      示例色板图 + 干净采样 JSON + 合成第二设备 JSON + 调试图
 ├── docs/                              GitHub Pages 站点（Pages 源目录）
-│   ├── index.html / styles.css / app.js
+│   ├── index.html / guide.html / styles.css / app.js
 │   ├── data/sheets.js                 90 张纸的筛选与搜索索引
 │   ├── sheets/<code>.pdf              每张纸的单页 PDF（90 个）
 │   ├── thumbs/<code>.png              每张纸的缩略图（90 个）
 │   ├── pdf/                           4 个完整 PDF + 打印说明
-│   ├── downloads/                     整包 ZIP
+│   ├── downloads/                     整包 ZIP + 小使用包 ZIP
 │   └── vendor/                        pdf-lib / JSZip 及其许可证
 ├── verify/
 │   ├── verification_summary.txt       一页校验结论
 │   ├── verification_report.json       90 页逐页明细
-│   ├── colorcal_selftest_*.png        色板采样自测调试图
-│   └── colorcal_selftest_summary.txt  色板自测摘要
+│   ├── colorcal_selftest_*            色板采样自测调试图与摘要
+│   ├── fit_selftest_summary.txt       CCM 拟合自测摘要
+│   └── fit_selftest/                  自测生成的 CCM JSON / .cube
 └── preview/
     ├── preview_*.png                  各类型页面预览（看效果用，不要打印这些 PNG）
     └── site_*.png                     网页桌面 / 手机截图
@@ -183,9 +208,12 @@ AprilTag_Print_Pack/
 python -m pip install -r scripts/requirements.txt
 python scripts/generate_print_pack.py     # 重新出 PDF + JSON + XLSX
 python scripts/detect_verify.py           # 重新校验并回写「校验报告」
+python scripts/build_usage_kit.py         # 重新打小使用包 ZIP
 python scripts/build_zip.py               # 重新打整包 ZIP
-python scripts/build_site.py              # 重新生成 GitHub Pages 站点
+python scripts/build_site.py              # 重新生成站点 + docs/guide.html（调用 build_guide_page.py）
 ```
+
+- 完整用法、命令示例、数据格式、AI 执行协议都在 `USAGE.md`；改脚本或 manifest 后请同步改 `USAGE.md`，再重跑 `build_usage_kit.py` 和 `build_site.py`。
 
 - 字体用 Windows 的 `msyh.ttc` / `msyhbd.ttc`（微软雅黑）；在别的系统上生成需要改 `FONT_CANDIDATES`。
 - 改数量/尺寸/角色：`RAW_ROSTER` 管角色顺序；`build_pages_and_tags` 管数量和 ID 段；`draw_a3_single` / `draw_a4_single` / `draw_a4_cut12` 里有版面常量。改完务必跑 `detect_verify.py`，再跑 `build_zip.py` 和 `build_site.py`。
@@ -196,4 +224,5 @@ python scripts/build_site.py              # 重新生成 GitHub Pages 站点
 
 - ✅ 已验证：90 页 PDF 的物理页面尺寸；每一页的所有 Tag 都能被官方 AprilTag 3 和 OpenCV 同时解码；192 个场景 ID + 32 个锚点无重号；色板 42 个色块在净化渲染图上自动定位正确；Excel 总表与校验报告已写入。
 - ✅ 网页已在本地用 Chrome 实测：90 张卡片渲染正常、无控制台报错；纸张/类型筛选、搜索（编号 / 角色 / 别名 / 作品 / Tag ID）、全选、合并下载、ZIP 下载均正常；A4 全部 57 页合并后仍为 57 页、每页 210×297 mm；彩色 8 页合并后 A3/A4 页面尺寸各自保留；全选 90 张 ZIP 包含 90 个单页 PDF。
+- ✅ 使用包已解压到空目录实测：`tag_detect_image.py` 在示例 A3-01 图上检出 ID 000 / 丰川祥子；`colorcal_sample.py` 在示例 A4 板上识别 CC-A4-01 并采到 42/42 色块；`fit_color_correction.py --target first` 把合成暖色相机的平均 ΔE76 从 7.752 降到 0.280，参考设备保持 0.000；`lookup.py A301` 正确命中 A3-01。
 - ⚠️ 尚未验证（需要你或印厂完成）：实际打印机的输出尺寸、纸张克重/哑光效果、实际打印后的色彩 ΔE、贴墙后的识别距离、以及 3DGS 实际重建效果。**任何一步出问题，先量 100 mm 尺和黑边，再排查其它变量。**

@@ -1,0 +1,935 @@
+{
+  "device": "example_warm_camera",
+  "source_sample": "examples\\colorcal\\example_colorcal_A4_deviceB.json",
+  "board_id": "CC-A4-01",
+  "board_format": "A4",
+  "target": "first",
+  "reference_device": "example_clean_render",
+  "model": "linear_rgb_affine_3x3_bias",
+  "input_encoding": "sRGB (0-255); linearize before applying the matrix",
+  "apply_order": [
+    "rgb_srgb = rgb / 255.0",
+    "rgb_lin = srgb_to_linear(rgb_srgb)",
+    "out_lin = matrix @ rgb_lin + bias",
+    "out_srgb = linear_to_srgb(clip(out_lin, 0, 1)) * 255"
+  ],
+  "matrix": [
+    [
+      1.08968176,
+      -0.04861729,
+      -0.02319593
+    ],
+    [
+      -0.03761353,
+      1.16991783,
+      -0.07260451
+    ],
+    [
+      -0.02501598,
+      -0.08501249,
+      1.2551083
+    ]
+  ],
+  "bias": [
+    -0.01337771,
+    -0.00427405,
+    0.00785289
+  ],
+  "lut_file": "example_warm_camera_ccm.cube",
+  "lut_note": "Adobe .cube; sRGB-encoded input -> sRGB-encoded output; R slowest, B fastest. Matrix JSON is the source of truth.",
+  "metrics": {
+    "patch_count": 42,
+    "rmse_rgb_before": 11.853,
+    "rmse_rgb_after": 0.759,
+    "mean_delta_e76_before": 7.752,
+    "mean_delta_e76_after": 0.28,
+    "max_delta_e76_before": 19.353,
+    "max_delta_e76_after": 4.472
+  },
+  "fit_codes": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "patches": [
+    {
+      "code": "C01",
+      "target_rgb": [
+        114.0,
+        82.0,
+        69.0
+      ],
+      "measured_rgb": [
+        115,
+        82,
+        63
+      ],
+      "corrected_rgb": [
+        113.97,
+        82.0,
+        68.57
+      ],
+      "delta_e76_before": 4.0,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C02",
+      "target_rgb": [
+        194.0,
+        149.0,
+        130.0
+      ],
+      "measured_rgb": [
+        192,
+        147,
+        124
+      ],
+      "corrected_rgb": [
+        194.43,
+        149.47,
+        129.89
+      ],
+      "delta_e76_before": 2.148,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C03",
+      "target_rgb": [
+        98.0,
+        121.0,
+        155.0
+      ],
+      "measured_rgb": [
+        104,
+        120,
+        142
+      ],
+      "corrected_rgb": [
+        97.97,
+        120.83,
+        155.03
+      ],
+      "delta_e76_before": 7.291,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C04",
+      "target_rgb": [
+        86.0,
+        107.0,
+        66.0
+      ],
+      "measured_rgb": [
+        91,
+        103,
+        62
+      ],
+      "corrected_rgb": [
+        85.93,
+        106.98,
+        65.81
+      ],
+      "delta_e76_before": 4.288,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C05",
+      "target_rgb": [
+        134.0,
+        127.0,
+        178.0
+      ],
+      "measured_rgb": [
+        137,
+        128,
+        163
+      ],
+      "corrected_rgb": [
+        134.47,
+        127.01,
+        177.59
+      ],
+      "delta_e76_before": 9.487,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C06",
+      "target_rgb": [
+        104.0,
+        189.0,
+        170.0
+      ],
+      "measured_rgb": [
+        114,
+        182,
+        159
+      ],
+      "corrected_rgb": [
+        104.27,
+        189.43,
+        169.44
+      ],
+      "delta_e76_before": 4.674,
+      "delta_e76_after": 1.0
+    },
+    {
+      "code": "C07",
+      "target_rgb": [
+        215.0,
+        126.0,
+        44.0
+      ],
+      "measured_rgb": [
+        210,
+        125,
+        57
+      ],
+      "corrected_rgb": [
+        214.78,
+        125.94,
+        44.44
+      ],
+      "delta_e76_before": 6.051,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C08",
+      "target_rgb": [
+        79.0,
+        91.0,
+        165.0
+      ],
+      "measured_rgb": [
+        87,
+        95,
+        150
+      ],
+      "corrected_rgb": [
+        78.83,
+        90.69,
+        165.45
+      ],
+      "delta_e76_before": 11.208,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C09",
+      "target_rgb": [
+        193.0,
+        89.0,
+        98.0
+      ],
+      "measured_rgb": [
+        189,
+        94,
+        93
+      ],
+      "corrected_rgb": [
+        192.98,
+        88.87,
+        98.33
+      ],
+      "delta_e76_before": 5.844,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C10",
+      "target_rgb": [
+        93.0,
+        60.0,
+        107.0
+      ],
+      "measured_rgb": [
+        96,
+        65,
+        96
+      ],
+      "corrected_rgb": [
+        92.73,
+        59.65,
+        107.07
+      ],
+      "delta_e76_before": 9.919,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C11",
+      "target_rgb": [
+        156.0,
+        188.0,
+        63.0
+      ],
+      "measured_rgb": [
+        157,
+        179,
+        75
+      ],
+      "corrected_rgb": [
+        155.58,
+        188.41,
+        62.81
+      ],
+      "delta_e76_before": 10.273,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C12",
+      "target_rgb": [
+        223.0,
+        162.0,
+        45.0
+      ],
+      "measured_rgb": [
+        219,
+        157,
+        64
+      ],
+      "corrected_rgb": [
+        223.41,
+        161.7,
+        44.6
+      ],
+      "delta_e76_before": 9.19,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C13",
+      "target_rgb": [
+        56.0,
+        62.0,
+        150.0
+      ],
+      "measured_rgb": [
+        67,
+        70,
+        135
+      ],
+      "corrected_rgb": [
+        55.73,
+        61.67,
+        150.08
+      ],
+      "delta_e76_before": 14.555,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C14",
+      "target_rgb": [
+        71.0,
+        147.0,
+        73.0
+      ],
+      "measured_rgb": [
+        81,
+        139,
+        73
+      ],
+      "corrected_rgb": [
+        70.54,
+        146.56,
+        73.46
+      ],
+      "delta_e76_before": 7.109,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C15",
+      "target_rgb": [
+        175.0,
+        54.0,
+        59.0
+      ],
+      "measured_rgb": [
+        171,
+        64,
+        56
+      ],
+      "corrected_rgb": [
+        174.68,
+        54.48,
+        58.45
+      ],
+      "delta_e76_before": 6.811,
+      "delta_e76_after": 1.0
+    },
+    {
+      "code": "C16",
+      "target_rgb": [
+        231.0,
+        198.0,
+        31.0
+      ],
+      "measured_rgb": [
+        227,
+        190,
+        66
+      ],
+      "corrected_rgb": [
+        230.78,
+        198.09,
+        30.36
+      ],
+      "delta_e76_before": 13.742,
+      "delta_e76_after": 1.0
+    },
+    {
+      "code": "C17",
+      "target_rgb": [
+        186.0,
+        86.0,
+        150.0
+      ],
+      "measured_rgb": [
+        183,
+        95,
+        138
+      ],
+      "corrected_rgb": [
+        186.02,
+        86.13,
+        150.06
+      ],
+      "delta_e76_before": 10.659,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C18",
+      "target_rgb": [
+        8.0,
+        133.0,
+        161.0
+      ],
+      "measured_rgb": [
+        49,
+        130,
+        147
+      ],
+      "corrected_rgb": [
+        8.14,
+        133.0,
+        160.57
+      ],
+      "delta_e76_before": 7.082,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C19",
+      "target_rgb": [
+        242.0,
+        242.0,
+        242.0
+      ],
+      "measured_rgb": [
+        241,
+        236,
+        228
+      ],
+      "corrected_rgb": [
+        241.81,
+        241.97,
+        242.04
+      ],
+      "delta_e76_before": 4.455,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C20",
+      "target_rgb": [
+        200.0,
+        200.0,
+        200.0
+      ],
+      "measured_rgb": [
+        200,
+        195,
+        188
+      ],
+      "corrected_rgb": [
+        200.03,
+        199.75,
+        200.09
+      ],
+      "delta_e76_before": 4.297,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C21",
+      "target_rgb": [
+        160.0,
+        160.0,
+        160.0
+      ],
+      "measured_rgb": [
+        161,
+        156,
+        150
+      ],
+      "corrected_rgb": [
+        160.04,
+        159.5,
+        160.4
+      ],
+      "delta_e76_before": 4.288,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C22",
+      "target_rgb": [
+        121.0,
+        121.0,
+        121.0
+      ],
+      "measured_rgb": [
+        123,
+        119,
+        112
+      ],
+      "corrected_rgb": [
+        120.57,
+        121.33,
+        120.82
+      ],
+      "delta_e76_before": 4.076,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C23",
+      "target_rgb": [
+        84.0,
+        84.0,
+        84.0
+      ],
+      "measured_rgb": [
+        89,
+        83,
+        76
+      ],
+      "corrected_rgb": [
+        84.43,
+        83.66,
+        84.02
+      ],
+      "delta_e76_before": 5.099,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "C24",
+      "target_rgb": [
+        52.0,
+        52.0,
+        52.0
+      ],
+      "measured_rgb": [
+        60,
+        54,
+        43
+      ],
+      "corrected_rgb": [
+        51.33,
+        52.87,
+        51.65
+      ],
+      "delta_e76_before": 8.086,
+      "delta_e76_after": 2.27
+    },
+    {
+      "code": "G01",
+      "target_rgb": [
+        242.0,
+        242.0,
+        242.0
+      ],
+      "measured_rgb": [
+        241,
+        236,
+        228
+      ],
+      "corrected_rgb": [
+        241.81,
+        241.97,
+        242.04
+      ],
+      "delta_e76_before": 4.455,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G02",
+      "target_rgb": [
+        221.0,
+        221.0,
+        221.0
+      ],
+      "measured_rgb": [
+        221,
+        216,
+        208
+      ],
+      "corrected_rgb": [
+        221.47,
+        221.41,
+        221.0
+      ],
+      "delta_e76_before": 5.24,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G03",
+      "target_rgb": [
+        200.0,
+        200.0,
+        200.0
+      ],
+      "measured_rgb": [
+        200,
+        195,
+        188
+      ],
+      "corrected_rgb": [
+        200.03,
+        199.75,
+        200.09
+      ],
+      "delta_e76_before": 4.297,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G04",
+      "target_rgb": [
+        181.0,
+        181.0,
+        181.0
+      ],
+      "measured_rgb": [
+        181,
+        177,
+        170
+      ],
+      "corrected_rgb": [
+        180.54,
+        181.25,
+        181.24
+      ],
+      "delta_e76_before": 4.169,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G05",
+      "target_rgb": [
+        158.0,
+        158.0,
+        158.0
+      ],
+      "measured_rgb": [
+        159,
+        154,
+        148
+      ],
+      "corrected_rgb": [
+        157.98,
+        157.44,
+        158.31
+      ],
+      "delta_e76_before": 4.288,
+      "delta_e76_after": 1.0
+    },
+    {
+      "code": "G06",
+      "target_rgb": [
+        137.0,
+        137.0,
+        137.0
+      ],
+      "measured_rgb": [
+        139,
+        134,
+        128
+      ],
+      "corrected_rgb": [
+        137.3,
+        136.77,
+        137.48
+      ],
+      "delta_e76_before": 4.288,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G07",
+      "target_rgb": [
+        117.0,
+        117.0,
+        117.0
+      ],
+      "measured_rgb": [
+        120,
+        115,
+        108
+      ],
+      "corrected_rgb": [
+        117.49,
+        117.14,
+        116.66
+      ],
+      "delta_e76_before": 5.159,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G08",
+      "target_rgb": [
+        96.0,
+        96.0,
+        96.0
+      ],
+      "measured_rgb": [
+        100,
+        95,
+        88
+      ],
+      "corrected_rgb": [
+        96.27,
+        96.3,
+        96.18
+      ],
+      "delta_e76_before": 5.114,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G09",
+      "target_rgb": [
+        73.0,
+        73.0,
+        73.0
+      ],
+      "measured_rgb": [
+        79,
+        73,
+        65
+      ],
+      "corrected_rgb": [
+        73.4,
+        73.15,
+        72.97
+      ],
+      "delta_e76_before": 6.095,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G10",
+      "target_rgb": [
+        54.0,
+        54.0,
+        54.0
+      ],
+      "measured_rgb": [
+        62,
+        55,
+        45
+      ],
+      "corrected_rgb": [
+        53.81,
+        53.86,
+        53.57
+      ],
+      "delta_e76_before": 8.1,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "G11",
+      "target_rgb": [
+        33.0,
+        33.0,
+        33.0
+      ],
+      "measured_rgb": [
+        46,
+        37,
+        21
+      ],
+      "corrected_rgb": [
+        33.14,
+        33.75,
+        32.74
+      ],
+      "delta_e76_before": 13.249,
+      "delta_e76_after": 1.0
+    },
+    {
+      "code": "G12",
+      "target_rgb": [
+        12.0,
+        12.0,
+        12.0
+      ],
+      "measured_rgb": [
+        34,
+        21,
+        0
+      ],
+      "corrected_rgb": [
+        12.04,
+        12.64,
+        19.63
+      ],
+      "delta_e76_before": 13.364,
+      "delta_e76_after": 4.472
+    },
+    {
+      "code": "S01",
+      "target_rgb": [
+        218.0,
+        31.0,
+        38.0
+      ],
+      "measured_rgb": [
+        212,
+        55,
+        43
+      ],
+      "corrected_rgb": [
+        218.07,
+        31.28,
+        36.95
+      ],
+      "delta_e76_before": 8.33,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "S02",
+      "target_rgb": [
+        24.0,
+        158.0,
+        73.0
+      ],
+      "measured_rgb": [
+        53,
+        149,
+        74
+      ],
+      "corrected_rgb": [
+        24.14,
+        157.81,
+        73.4
+      ],
+      "delta_e76_before": 9.249,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "S03",
+      "target_rgb": [
+        32.0,
+        73.0,
+        199.0
+      ],
+      "measured_rgb": [
+        56,
+        85,
+        180
+      ],
+      "corrected_rgb": [
+        32.35,
+        73.41,
+        199.13
+      ],
+      "delta_e76_before": 19.353,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "S04",
+      "target_rgb": [
+        246.0,
+        214.0,
+        41.0
+      ],
+      "measured_rgb": [
+        242,
+        205,
+        75
+      ],
+      "corrected_rgb": [
+        246.15,
+        213.86,
+        40.87
+      ],
+      "delta_e76_before": 13.803,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "S05",
+      "target_rgb": [
+        0.0,
+        168.0,
+        207.0
+      ],
+      "measured_rgb": [
+        56,
+        164,
+        190
+      ],
+      "corrected_rgb": [
+        0.0,
+        167.92,
+        206.65
+      ],
+      "delta_e76_before": 8.086,
+      "delta_e76_after": 0.0
+    },
+    {
+      "code": "S06",
+      "target_rgb": [
+        207.0,
+        43.0,
+        142.0
+      ],
+      "measured_rgb": [
+        202,
+        68,
+        130
+      ],
+      "corrected_rgb": [
+        206.74,
+        43.75,
+        141.48
+      ],
+      "delta_e76_before": 14.299,
+      "delta_e76_after": 0.0
+    }
+  ]
+}

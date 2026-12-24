@@ -1,0 +1,66 @@
+{
+  "source_image": "examples\\tag\\example_tag_A3-01.jpg",
+  "generated_at": "2026-12-24T16:37:08",
+  "image_size_px": [
+    1170,
+    1654
+  ],
+  "family": "tag36h11",
+  "count": 1,
+  "scene_count": 1,
+  "anchor_count": 0,
+  "unknown_count": 0,
+  "notes": [
+    "2D corners only; use black_mm + camera intrinsics for pose/scale.",
+    "colorcal_anchor IDs (500-531) are for colour boards only; never add them to the scene coordinate table.",
+    "For A3/A4 mixed scenes use each tag's own black_mm (200 / 140 / 40 mm)."
+  ],
+  "tags": [
+    {
+      "tag_id": 0,
+      "family": "tag36h11",
+      "role": "scene",
+      "mapped": true,
+      "center_px": [
+        584.56,
+        747.84
+      ],
+      "corners_px": [
+        [
+          978.11,
+          354.11
+        ],
+        [
+          190.84,
+          354.07
+        ],
+        [
+          190.84,
+          1141.59
+        ],
+        [
+          978.45,
+          1141.59
+        ]
+      ],
+      "bbox_px": [
+        190.84,
+        354.07,
+        978.45,
+        1141.59
+      ],
+      "hamming": 0,
+      "decision_margin": 104.94,
+      "black_mm": 200.0,
+      "code": "A3-01",
+      "sub_code": "A3-01",
+      "character": "丰川祥子",
+      "call": "小祥",
+      "work": "BanG Dream! Ave Mujica",
+      "board_id": null,
+      "quiet_mm": 25.0,
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 1
+    }
+  ]
+}

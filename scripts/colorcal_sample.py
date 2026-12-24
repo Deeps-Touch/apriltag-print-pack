@@ -117,6 +117,7 @@ def main():
     ap.add_argument("--out", default="", help="输出 JSON 路径（默认 <图片名>_colorcal.json）")
     ap.add_argument("--debug", default="", help="可选：输出带采样框的校正图")
     ap.add_argument("--sample-fraction", type=float, default=0.50, help="每个色块中心采样比例（默认 0.50）")
+    ap.add_argument("--device", default="", help="设备/模式标签，写入 JSON 的 device 字段（如 iPhone15_1x、A7M4_Sigma35）")
     args = ap.parse_args()
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -153,6 +154,7 @@ def main():
         out_path = img_path.with_name(img_path.stem + "_colorcal.json")
     payload = {
         "source_image": str(img_path), "generated_at": datetime.now().isoformat(timespec="seconds"),
+        "device": args.device or img_path.stem,
         "sample_fraction": args.sample_fraction, "boards": boards_out,
     }
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")

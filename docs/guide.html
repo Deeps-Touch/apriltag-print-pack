@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>使用说明 · AprilTag 打印库 + ColorCal</title>
+  <meta name="description" content="AprilTag 36h11 与 ColorCal 色板完整使用说明：打印验收、布点、Tag 检测、色板自动采样、CCM/LUT 拟合、给 AI Agent 的执行协议。">
+  <meta name="theme-color" content="#141414">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="guide-body">
+  <header class="guide-header">
+    <nav class="nav guide-nav" aria-label="主导航">
+      <a class="brand" href="index.html" aria-label="回到 AprilTag 打印库">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ff5c35"/><rect x="6" y="6" width="6" height="6" fill="#141414"/><rect x="20" y="6" width="6" height="6" fill="#141414"/><rect x="6" y="20" width="6" height="6" fill="#141414"/><rect x="13" y="13" width="6" height="6" fill="#141414"/><rect x="20" y="20" width="6" height="6" fill="#141414"/></svg>
+        <span class="brand-text">APRILTAG<em>.print</em></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">打印库</a>
+        <a href="index.html#guide">怎么用</a>
+        <a href="https://github.com/Deeps-Touch/apriltag-print-pack" target="_blank" rel="noopener">GitHub 源码 <span aria-hidden="true">↗</span></a>
+        <a class="nav-dl" href="downloads/AprilTag_ColorCal_Usage_Kit_2026-12-24.zip" download>使用包 ZIP <span aria-hidden="true">↓</span></a>
+      </div>
+    </nav>
+    <div class="guide-top">
+      <div>
+        <span class="kicker">MANUAL / 使用说明</span>
+        <h1>AprilTag 与色板，<br>到底怎么用。</h1>
+        <p>一份给人类，也给 AI Agent 的完整说明：打印验收、室内布点、Tag 检测、色板采样、CCM/LUT 拟合，以及可直接执行的验收清单。</p>
+        <div class="guide-top-actions">
+          <a class="btn btn-primary" href="downloads/AprilTag_ColorCal_Usage_Kit_2026-12-24.zip" download>下载使用包 ZIP <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="AI_PROMPT.txt" target="_blank" rel="noopener">给 AI 的提示词 <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="index.html">← 回到打印库</a>
+        </div>
+      </div>
+      <div class="guide-facts" aria-hidden="true">
+        <div><b>192</b><span>唯一场景 Tag</span></div>
+        <div><b>42</b><span>每张色板色块</span></div>
+        <div><b>2</b><span>条链路：Tag / Color</span></div>
+        <div><b>1</b><span>个使用包，离线可跑</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="guide-shell">
+    <details class="toc-box" open>
+      <summary>本页目录</summary>
+      <div class="toc">
+<ul>
+<li><a href="#0-30">0. 30 秒速览</a></li>
+<li><a href="#1">1. 包内文件怎么找</a></li>
+<li><a href="#2-apriltag">2. AprilTag 怎么用</a><ul>
+<li><a href="#21">2.1 打印验收（必须做）</a></li>
+<li><a href="#22-120m2">2.2 布点（120㎡ 三室两厅的建议）</a></li>
+<li><a href="#23">2.3 拍摄</a></li>
+<li><a href="#24-2d">2.4 识别一张图（2D）</a></li>
+<li><a href="#25-sfm-3dgs">2.5 和 SfM / 3DGS / 多机对齐怎么接</a></li>
+<li><a href="#26">2.6 查编号 / 角色 / 别名</a></li>
+<li><a href="#27">2.7 常见错误</a></li>
+</ul>
+</li>
+<li><a href="#3-colorcal">3. ColorCal 色板怎么用</a><ul>
+<li><a href="#31">3.1 板上有什么</a></li>
+<li><a href="#32">3.2 打印与拍摄</a></li>
+<li><a href="#33">3.3 自动识别与采样</a></li>
+<li><a href="#34-ccm-lut">3.4 多设备校色：拟合 CCM / LUT</a></li>
+<li><a href="#35-3dgs">3.5 怎么应用到图像 / 3DGS</a></li>
+<li><a href="#36">3.6 常见错误</a></li>
+</ul>
+</li>
+<li><a href="#4-3dgs">4. 从拍摄到 3DGS 的推荐流程</a></li>
+<li><a href="#5">5. 数据格式速查</a><ul>
+<li><a href="#manifestregistryjson">manifest/registry.json</a></li>
+<li><a href="#colorcal_manifestjson">colorcal_manifest.json</a></li>
+<li><a href="#fit_color_correctionpy">fit_color_correction.py 输出</a></li>
+</ul>
+</li>
+<li><a href="#6-ai-agent">6. 给 AI Agent 的执行协议</a><ul>
+<li><a href="#61">6.1 先确认输入</a></li>
+<li><a href="#62-tag">6.2 Tag 图</a></li>
+<li><a href="#63">6.3 色板图</a></li>
+<li><a href="#64">6.4 绝不允许</a></li>
+<li><a href="#65">6.5 最小验收清单</a></li>
+</ul>
+</li>
+<li><a href="#7">7. 验证边界</a></li>
+</ul>
+</div>
+
+    </details>
+    <article class="guide-doc">
+      <p>版本：2026-12-24　｜　Tag family：<code>tag36h11</code>　｜　适用：120㎡ 三室两厅室内测绘、多设备 3DGS / SfM</p>
+<ul>
+<li>在线打印库（挑选 / 合并下载）：<a href="https://deeps-touch.github.io/apriltag-print-pack/">https://deeps-touch.github.io/apriltag-print-pack/</a></li>
+<li>GitHub 源码：<a href="https://github.com/Deeps-Touch/apriltag-print-pack">https://github.com/Deeps-Touch/apriltag-print-pack</a></li>
+<li>完整打印包：仓库根目录 / 网站“整包下载”</li>
+<li>本说明所在小包：<code>AprilTag_ColorCal_Usage_Kit_2026-12-24.zip</code></li>
+</ul>
+<blockquote>
+<p>给 AI 的一句话：<strong>不要凭图像猜 ID、颜色或尺寸。</strong> 所有身份与几何都以 <code>manifest/registry.json</code>、<code>manifest/colorcal_manifest.json</code> 为准；所有结论都要能对应到脚本输出的 JSON。你的执行清单见第 6 节，给另一个 AI 的现成提示词见 <code>AI_PROMPT.md</code>。</p>
+</blockquote>
+<hr />
+<h2 id="0-30">0. 30 秒速览</h2>
+<p>这套东西分成两条独立链路：</p>
+<table>
+<thead>
+<tr>
+<th>链路</th>
+<th>你手里有什么</th>
+<th>脚本</th>
+<th>输出</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AprilTag</strong></td>
+<td>A3/A4 黑白 Tag、A4 可裁剪小码</td>
+<td><code>tag_detect_image.py</code>、<code>lookup.py</code></td>
+<td>每个 ID 的页编号、角色名、黑边毫米数、四角像素坐标</td>
+<td>给 SfM / 3DGS 提供 ID、共视约束、尺度与坐标锚点</td>
+</tr>
+<tr>
+<td><strong>ColorCal</strong></td>
+<td>3 张 A3 主色板 + 5 张 A4 便携色板</td>
+<td><code>colorcal_sample.py</code>、<code>fit_color_correction.py</code></td>
+<td>每台设备每个色块 RGB/Lab/ΔE；CCM 矩阵、<code>.cube</code> LUT</td>
+<td>让全景与微单等不同设备对同一场景的颜色响应一致</td>
+</tr>
+</tbody>
+</table>
+<p>核心数字：</p>
+<ul>
+<li>场景 Tag：<strong>192 个唯一 ID（0–191）</strong>；色板锚点：<strong>32 个唯一 ID（500–531）</strong>，两者不重叠，<strong>锚点不要录入场景坐标表</strong>。</li>
+<li>A3 黑白 30 张：一页一码，<strong>黑边 200 mm</strong>，白边 25 mm（1 cell），ID 0–29。</li>
+<li>A4 黑白 52 张：42 张单码（<strong>黑边 140 mm</strong>，白边 17.5 mm，ID 30–71）+ 10 张拼版（每张 12 枚，<strong>黑边 40 mm</strong>，白边 5 mm + 1 mm 裁切余量，ID 72–191）。</li>
+<li>色板：每张 4 个锚点 + <strong>42 个色块</strong> = 24 色 + 12 级灰阶 + 6 个高饱和色（红/绿/蓝/黄/青/品红）。</li>
+<li>混合尺寸时，每个 ID 用自己的 <code>black_mm</code>（200 / 140 / 40）；<strong>只填一个全局 <code>tag_size</code> 的软件会算错尺度</strong>。</li>
+</ul>
+<hr />
+<h2 id="1">1. 包内文件怎么找</h2>
+<pre><code class="language-text">README.md / USAGE.md              先读这个；USAGE.md 是完整说明
+AI_PROMPT.md                      可直接复制给另一个 AI 的提示词
+manifest/
+  registry.json                   每张纸、每个场景 Tag、角色、别名、尺寸、PDF 页码
+  colorcal_manifest.json          每张色板的锚点 ID、色块中心坐标（mm）、尺寸、标称 sRGB
+  scene_tags.csv                  192 个场景 Tag 的扁平表
+scripts/
+  colorcal_sample.py              色板照片 → 自动识别板号 + 采样 42 个色块 → JSON
+  fit_color_correction.py         多份采样 JSON → 每设备 CCM 矩阵 + .cube LUT
+  tag_detect_image.py             照片 → 检测 Tag → 映射编号/角色/尺寸 → JSON + 调试图
+  lookup.py                       编号 / 角色 / 别名 / 作品模糊查名
+  requirements.txt
+examples/
+  tag/example_tag_A3-01.jpg       示例 Tag 图（A3-01）
+  tag/example_tag_A3-01_tags.json 示例输出
+  colorcal/example_colorcal_A4.jpg 示例色板图（CC-A4-01）
+  colorcal/example_colorcal_A4_colorcal.json 干净渲染的采样结果
+  colorcal/example_colorcal_A4_deviceB.json  合成“偏暖相机”的采样结果
+verify/
+  colorcal_selftest_summary.txt   色板采样自测结论
+  fit_selftest_summary.txt        CCM 拟合自测结论
+</code></pre>
+<p>在仓库根目录或解压后的本包根目录执行命令。先装依赖：</p>
+<pre><code class="language-bash">python -m pip install -r scripts/requirements.txt
+</code></pre>
+<hr />
+<h2 id="2-apriltag">2. AprilTag 怎么用</h2>
+<h3 id="21">2.1 打印验收（必须做）</h3>
+<ol>
+<li>打印时选 <strong>100% 实际大小 / Actual size</strong>，关闭“适应页面 / 缩小过大 / Fit to page”。所有 PDF 是精确 A3 / A4 页面。</li>
+<li>每份 PDF 首张都有 <strong>100 mm 校验尺</strong>：实测应为 100 ± 0.5 mm；不是就重印。</li>
+<li>量黑边：A3 = 200 mm，A4 单码 = 140 mm，A4 小码 = 40 mm，色板锚点 = 32 mm（A3）/ 24 mm（A4）。</li>
+<li>用哑光纸（优先 160–200g），单面；不要亮面覆膜。纸卷曲就贴到 KT 板 / 泡沫板 / 硬卡纸上。</li>
+<li>每个 Tag 顶部有 <code>▲ TOP · 正放 ▲</code>；贴的时候按这个方向朝上，否则位姿会整体旋转。</li>
+</ol>
+<h3 id="22-120m2">2.2 布点（120㎡ 三室两厅的建议）</h3>
+<ul>
+<li><strong>全局锚点</strong>：选一面各段都能拍到的墙，贴 <code>A3-01</code>～<code>A3-04</code>（Ave Mujica 前四位，共四张 A3），记录它们之间的实测距离。不要只靠这四个，后面要按房间补点。</li>
+<li><strong>起步数量</strong>：先布 16–24 张 A3；30 张不用全贴。每间房门口、走廊拐角、大空间中部按 3–5 m 间距补 <code>A3</code> 或 <code>A4</code> 单码。</li>
+<li><strong>A4 小码</strong>：用于小物件、近景或 1–2 m 内的补点；它们印在 <code>A4-S01</code>～<code>A4-S10</code> 拼版页上，每页 12 枚，沿虚线剪开，保留白边。</li>
+<li><strong>登记</strong>：每贴一张，在 <code>manifest/registry.json</code> 对应的 <code>code</code> 上记录位置；或自行维护一张“ID → 房间/墙面/实测坐标”的表。ID 是 3DGS / SfM 的唯一主键，角色名只是方便人叫。</li>
+<li><strong>不要贴满</strong>：标签是给重建提供约束的，不是越多越好；密度过高会增加后期清理和遮罩的工作量。</li>
+</ul>
+<h3 id="23">2.3 拍摄</h3>
+<ul>
+<li>每个录制段开头/结尾尽量带到主基准墙的 2–4 个 A3；移动时让画面里始终有 2–3 个 Tag。</li>
+<li>避免过曝（白边饱和会破坏检测）、运动模糊、强反光；固定曝光/白平衡，不要自动切换。</li>
+<li>拍 3DGS 时，Tag 会被一起重建出来；如果后期要去掉，总表就是遮罩/清理索引。拍摄结束再撤标签会留胶，建议先规划好。</li>
+</ul>
+<h3 id="24-2d">2.4 识别一张图（2D）</h3>
+<pre><code class="language-bash">python scripts/tag_detect_image.py examples/tag/example_tag_A3-01.jpg \
+  --out examples/tag/example_tag_A3-01_tags.json \
+  --debug examples/tag/example_tag_A3-01_debug.jpg
+</code></pre>
+<p>输出示例（节选）：</p>
+<pre><code class="language-text">检测到 1 个 tag36h11：场景 1 · 色板锚点 0 · 未知 0
+ID 000  A3-01  丰川祥子（小祥）  黑边 200 mm  中心 (585, 748)
+</code></pre>
+<p>JSON 中每个检测结果包含：</p>
+<pre><code class="language-json">{
+  &quot;tag_id&quot;: 0,
+  &quot;role&quot;: &quot;scene&quot;,
+  &quot;code&quot;: &quot;A3-01&quot;,
+  &quot;sub_code&quot;: &quot;A3-01&quot;,
+  &quot;character&quot;: &quot;丰川祥子&quot;,
+  &quot;call&quot;: &quot;小祥&quot;,
+  &quot;work&quot;: &quot;BanG Dream! Ave Mujica&quot;,
+  &quot;black_mm&quot;: 200.0,
+  &quot;quiet_mm&quot;: 25.0,
+  &quot;center_px&quot;: [585.0, 748.0],
+  &quot;corners_px&quot;: [[...], [...], [...], [...]],
+  &quot;bbox_px&quot;: [187.0, 352.0, 977.0, 1142.0],
+  &quot;hamming&quot;: 0,
+  &quot;decision_margin&quot;: 123.4
+}
+</code></pre>
+<p>说明：</p>
+<ul>
+<li><code>corners_px</code> 是 <code>pupil-apriltags</code> 返回的四个角点像素坐标，顺序由检测库约定；做 PnP 时请使用官方 pose 估计或按库的角点顺序对应物点，不要用 <code>bbox_px</code> 估尺度。</li>
+<li>脚本只做 2D 检测 + 身份/尺寸查表；<strong>尺度与位姿</strong>由下游用 <code>black_mm</code> 和相机内参计算（例如 <code>cv2.solvePnP</code> 或 <code>pupil_apriltags</code> 的 <code>estimate_tag_pose=True</code>）。</li>
+<li>若检测到 <code>role: "colorcal_anchor"</code>（ID 500–531）：说明画面里拍到了色板；它们只用于色彩校准，<strong>不要写进场景坐标表</strong>。</li>
+<li>若 <code>role: "unknown"</code>：可能是补印码、别的 family、误检；不要强行当成已知 ID。</li>
+</ul>
+<h3 id="25-sfm-3dgs">2.5 和 SfM / 3DGS / 多机对齐怎么接</h3>
+<ol>
+<li><strong>建坐标表</strong>：给每个实际贴到墙上的 <code>tag_id</code> 记录世界坐标（或至少记录它们之间的实测距离）。A3 200 mm、A4 140 mm、小码 40 mm 是黑边物理长度，不是含白边的外框。</li>
+<li><strong>尺度</strong>：在 SfM 中把 Tag 角点作为已知 3D 点/约束，把重建从“任意尺度”恢复到真实毫米；多张 Tag 的相对距离也要实测校核。</li>
+<li><strong>跨段/跨设备</strong>：同一 ID 在不同全景段、不同相机里出现，就提供共视约束；把每个 Tag 的 <code>tag_id</code> 和位置表对齐，而不是只靠图像特征匹配。</li>
+<li><strong>3DGS 训练前</strong>：为每个设备做颜色一致性校正（见第 3 节），尤其全景与微单混用的时候。</li>
+<li><strong>清理</strong>：如果训练后要移除 Tag，按总表找到 ID 对应的区域做 mask / inpaint；不要让彩色色板进入最终场景训练集（它只拍校色照）。</li>
+</ol>
+<h3 id="26">2.6 查编号 / 角色 / 别名</h3>
+<pre><code class="language-bash">python scripts/lookup.py A301          # A3-01 丰川祥子
+python scripts/lookup.py A4-S01-03     # A4-S01 第 3 枚小码，ID 074
+python scripts/lookup.py 小祥          # 角色称呼
+python scripts/lookup.py 祥子          # 别名
+python scripts/lookup.py sakiko        # 罗马音
+python scripts/lookup.py &quot;mujica 祥子&quot; # 多关键词
+python scripts/lookup.py &quot;#72&quot;         # 直接按 Tag ID
+</code></pre>
+<h3 id="27">2.7 常见错误</h3>
+<ul>
+<li>把 A3 和 A4 混在一起却只填一个 <code>tag_size</code> → 尺度错误。</li>
+<li>打印时被自动缩放 1%–2% → 所有距离和尺度跟着错；先量 100 mm 尺。</li>
+<li>白边被裁掉 / 被文字或贴纸压住 → 检测不稳定；文字都在白边外。</li>
+<li>把色板锚点 ID 500+ 当成场景 Tag → 坐标表混入无效点。</li>
+<li>用 <code>bbox_px</code> 直接算距离而不是角点 + 内参 → 视角倾斜时误差大。</li>
+</ul>
+<hr />
+<h2 id="3-colorcal">3. ColorCal 色板怎么用</h2>
+<h3 id="31">3.1 板上有什么</h3>
+<p>每张色板 42 个色块 + 4 个 AprilTag 锚点：</p>
+<table>
+<thead>
+<tr>
+<th>分组</th>
+<th style="text-align: right;">数量</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>C01</code>–<code>C24</code></td>
+<td style="text-align: right;">24</td>
+<td>ColorChecker 风格色块（深肤、浅肤、天蓝、叶绿、蓝花、蓝绿、橙、蓝紫、中红、紫、黄绿、橙黄、蓝、绿、红、黄、品红、青、白、灰 8/6.5/5/3.5、黑）</td>
+</tr>
+<tr>
+<td><code>G01</code>–<code>G12</code></td>
+<td style="text-align: right;">12</td>
+<td>灰阶 95% → 5%（RGB 三通道相等）</td>
+</tr>
+<tr>
+<td><code>S01</code>–<code>S06</code></td>
+<td style="text-align: right;">6</td>
+<td>高饱和红 / 绿 / 蓝 / 黄 / 青 / 品红</td>
+</tr>
+</tbody>
+</table>
+<p>色板与锚点 ID：</p>
+<table>
+<thead>
+<tr>
+<th>板号</th>
+<th>纸张</th>
+<th>锚点 ID（TL / TR / BR / BL）</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>CC-A3-01</code> / <code>02</code> / <code>03</code></td>
+<td>A3</td>
+<td>500–503 / 504–507 / 508–511</td>
+<td>主色板，3 张同布局、互为备份</td>
+</tr>
+<tr>
+<td><code>CC-A4-01</code> … <code>CC-A4-05</code></td>
+<td>A4</td>
+<td>512–515 / 516–519 / 520–523 / 524–527 / 528–531</td>
+<td>便携色板，同结构缩小</td>
+</tr>
+</tbody>
+</table>
+<p><code>manifest/colorcal_manifest.json</code> 里每个色板都有：</p>
+<ul>
+<li><code>anchors</code>：4 个锚点的 <code>tag_id</code>、<code>role</code>（TL/TR/BR/BL）、单位 mm 的中心坐标（原点在页面左上角，x 向右 y 向下）；</li>
+<li><code>patches</code>：每个色块的 <code>code</code>、<code>name</code>、<code>group</code>、<code>center_mm</code>、<code>size_mm</code>、<code>rgb</code>（标称 sRGB，0–255）、<code>hex</code>；</li>
+<li><code>page_size_mm</code>、<code>anchor_black_mm</code>、<code>anchor_quiet_mm</code>。</li>
+</ul>
+<h3 id="32">3.2 打印与拍摄</h3>
+<ul>
+<li>3 张 A3 主色板 + 5 张 A4 便携色板按原文件彩色输出，<strong>不要自动调色 / 锐化 / 调对比度</strong>；同一批纸、同一台机连续印完。</li>
+<li>量锚点黑边：A3 = 32 mm，A4 = 24 mm；锚点白边不能被裁掉。</li>
+<li><strong>同一组校色数据只用同一张实体色板拍完所有设备</strong>；不要把 3 张 A3 轮换当“同一张”，也不要把 A3 和 A4 混在同一组里（印刷批次不同会引入色差）。</li>
+<li>每台相机 / 每个录制模式（镜头、焦段、Log/色彩模式、曝光、白平衡不同都算不同设备）各拍一张：</li>
+<li>色板正对镜头、尽量充满画面、4 个锚点都在画面内；</li>
+<li>照明和正式拍摄一致，避免反光、阴影、过曝；固定曝光与白平衡；最好 RAW；</li>
+<li>一个 JSON 对应一台设备一次拍摄；推荐一张照片只拍一张色板（脚本支持一张里多张完整色板时分别输出，但拟合只取第一张板）。</li>
+<li>如果场景里不同房间的光线差异很大，按“相机 × 照明条件”分别采样和拟合，再按片段应用。</li>
+</ul>
+<h3 id="33">3.3 自动识别与采样</h3>
+<pre><code class="language-bash">python scripts/colorcal_sample.py examples/colorcal/example_colorcal_A4.jpg \
+  --device &quot;A7M4_35mm_STD&quot; \
+  --out samples/A7M4_35mm_STD.json \
+  --debug samples/A7M4_35mm_STD_debug.jpg
+</code></pre>
+<p>脚本做的事：</p>
+<ol>
+<li>在整张图里检测 <code>tag36h11</code>；四个锚点 ID 同时出现 → 认出板号（<code>CC-A3-xx</code> / <code>CC-A4-xx</code>）与方向。</li>
+<li>用 4 个锚点的像素中心与 <code>colorcal_manifest.json</code> 里的 mm 坐标拟合透视变换，把色板校正到 4 px/mm 的正面网格。</li>
+<li>按每个色块的 <code>center_mm</code> / <code>size_mm</code>，取<strong>中心 50% × 50%</strong> 区域的中位 RGB（比单点更抗噪）。</li>
+<li>输出 <code>nominal_rgb</code>、<code>measured_rgb</code>、<code>nominal_lab</code>、<code>measured_lab</code>、<code>delta_e76</code>（相对标称 sRGB；只作采样质量参考）。</li>
+</ol>
+<p>输出 JSON 顶层字段：<code>source_image</code>、<code>device</code>、<code>sample_fraction</code>、<code>boards[]</code>；每个 board 里有 <code>board_id</code>、<code>format</code>、<code>anchors</code> 检测坐标、<code>patches[]</code>。<code>measured_rgb</code> 就是后续拟合的输入。</p>
+<p><strong>自测（生成 PDF 的渲染图，不是实物照片）：</strong></p>
+<pre><code class="language-text">A4: CC-A4-01 识别成功；42/42 色块采样；渲染图 ΔE76 平均 0.53，最大 1.47
+</code></pre>
+<p>实际照片的 ΔE 会更大，正常。</p>
+<h3 id="34-ccm-lut">3.4 多设备校色：拟合 CCM / LUT</h3>
+<p>把每台设备采样得到的 JSON 放进同一个文件夹（文件名按“参考设备优先”命名，例如 <code>00_ref_A7M4.json</code>、<code>01_iphone.json</code>、<code>02_pano.json</code>）：</p>
+<pre><code class="language-bash">python scripts/fit_color_correction.py samples/ --out-dir calibrated/ --target first
+</code></pre>
+<ul>
+<li><code>--target first</code>：把第一份输入当作<strong>参考设备</strong>（脚本按文件名排序或按你给的参数顺序）；所有其他设备映射到参考设备的实测 RGB。适合“选一台颜色最舒服的主力机当基准”的 3DGS 工作流。</li>
+<li><code>--target nominal</code>（默认）：所有设备映射到色块的标称 sRGB。更“标准化”，但打印色板本身有偏差，不等于绝对色准。</li>
+<li><code>--lut-size 17</code> 可改 33；<code>--no-lut</code> 只输出矩阵 JSON。</li>
+<li>输入什么色彩空间，就输出什么空间：脚本把 8-bit sRGB 采样值转线性光 → 拟合 3×3 + bias → 转回 sRGB。<strong>（<code>measured_rgb</code> 必须来自你之后要校色的同一条图像处理链路：JPEG/PNG 导出、相机直出、或你统一的 RAW 解码输出；RAW 直接换软件/换曲线后要重新采样。）</strong></li>
+</ul>
+<p>模型（线性光下）：</p>
+<pre><code class="language-text">rgb_lin  = srgb_to_linear(rgb_srgb / 255)
+out_lin  = M @ rgb_lin + bias
+out_srgb = linear_to_srgb(clip(out_lin, 0, 1)) * 255
+</code></pre>
+<p>每个设备输出两个文件：</p>
+<ul>
+<li><code>&lt;device&gt;_ccm.json</code>：<code>matrix</code>（3×3）、<code>bias</code>（3）、<code>apply_order</code>、<code>metrics</code>、42 个色块的 <code>before/after</code> 明细。<strong>这是给代码/AI 用的唯一真相源。</strong></li>
+<li><code>&lt;device&gt;_ccm.cube</code>：17³（或 33³）Adobe <code>.cube</code>，输入 sRGB 编码 0–1、输出 sRGB 编码 0–1，R 最慢、B 最快；可直接给支持 LUT 的工具/脚本。做线性光管线时用 JSON 里的矩阵，不要重复套 LUT。</li>
+<li><code>fit_summary.json</code>：所有设备的 before/after 指标。</li>
+</ul>
+<p><strong>自测（合成示例，<code>verify/fit_selftest_summary.txt</code>）：</strong></p>
+<pre><code class="language-text">target=first（reference = example_clean_render）
+example_clean_render     ΔE76 0.000 -&gt; 0.000
+example_warm_camera      ΔE76 7.752 -&gt; 0.280
+</code></pre>
+<p>说明拟合逻辑正确；真实效果取决于拍摄质量。<strong>如果 <code>after</code> 没有明显下降，先检查</strong>：是否混了不同实体色板 / 是否过曝或反光 / 是否自动白平衡 / 采样是不是用了不同曝光或不同镜头模式；不要用调参掩盖输入问题。</p>
+<h3 id="35-3dgs">3.5 怎么应用到图像 / 3DGS</h3>
+<ul>
+<li>对每台设备的<strong>每一帧</strong>，在送入 SfM / 3DGS 训练前应用对应的 CCM/LUT（像素级、同分辨率）。</li>
+<li>顺序：<strong>先做曝光/白平衡的基础一致性（拍摄时固定最好），再套每设备 CCM</strong>；不要先做自动增强再校色。</li>
+<li>全景与微单混用时：全景的每个镜头/每段都可能需要单独一份采样（如果镜头或曝光不同）。</li>
+<li>色板只拍校色照，<strong>不要把色板图混进场景训练图</strong>；校色完的色板图单独存档。</li>
+<li>3DGS 对多视图颜色一致性很敏感；如果某一侧颜色总是偏，先查该设备是否用了不同白平衡/曝光，再看 CCM 指标。</li>
+</ul>
+<h3 id="36">3.6 常见错误</h3>
+<ul>
+<li>用打印色板当“绝对色卡”去校准显示器/印刷 → 不行；它用于相对一致性，绝对色准需要 X-Rite/Calibrite 等出厂标定色卡。</li>
+<li>多个设备各拍不同色板再拟合 → 色板间打印差异会被当成设备差异。</li>
+<li>画面里 4 个锚点没拍全、严重反光、过曝 → 脚本会报“没有找到完整色板”，重拍，不要手动猜点。</li>
+<li>用 <code>--target nominal</code> 却期待“颜色变得和实物一模一样” → 它只是把设备拉到同一个标称参考。</li>
+<li>把 <code>.cube</code> 当线性 LUT 再用一次 → 重复校色；<code>.cube</code> 的输入输出都是 sRGB 编码。</li>
+</ul>
+<hr />
+<h2 id="4-3dgs">4. 从拍摄到 3DGS 的推荐流程</h2>
+<ol>
+<li>打印 → 量 100 mm 尺和黑边 → 裱平 → 按第 2.2 节布点并在总表登记位置。</li>
+<li>正式拍摄前，用<strong>同一张主色板</strong>让每台设备在各自拍摄光照下拍一张校色照（正、满、无眩光）。</li>
+<li>拍场景：按分段/房间录，保证 Tag 共视；不要中途改曝光/白平衡（如果改了，当作新“设备”重新拍色板）。</li>
+<li>每台设备：<code>colorcal_sample.py</code> → JSON；<code>fit_color_correction.py</code> → CCM/LUT；检查 <code>fit_summary.json</code> 的 before/after 指标。</li>
+<li>用对应 CCM/LUT 处理每台设备的所有场景帧；确认输入空间与拍摄/导出空间一致。</li>
+<li>SfM/3DGS：用 Tag 角点 + <code>black_mm</code> + 内参恢复尺度和坐标系；用同一 ID 做跨段/跨设备约束；色板锚点 500+ 排除。</li>
+<li>重建后如需移除 Tag/色板，按总表做 mask / inpaint。</li>
+</ol>
+<hr />
+<h2 id="5">5. 数据格式速查</h2>
+<h3 id="manifestregistryjson"><code>manifest/registry.json</code></h3>
+<pre><code class="language-json">{
+  &quot;family&quot;: &quot;tag36h11&quot;,
+  &quot;scene_id_range&quot;: [0, 191],
+  &quot;anchor_id_range&quot;: [500, 531],
+  &quot;pages&quot;: [{&quot;code&quot;: &quot;A3-01&quot;, &quot;pdf_file&quot;: &quot;01_A3_BW_Tags_30p.pdf&quot;, &quot;pdf_page&quot;: 1,
+             &quot;character&quot;: {&quot;name&quot;: &quot;丰川祥子&quot;, &quot;call&quot;: &quot;小祥&quot;, &quot;work&quot;: &quot;BanG Dream! Ave Mujica&quot;, &quot;aliases&quot;: [&quot;...&quot;]},
+             &quot;tag_ids&quot;: [0], &quot;black_mm&quot;: 200.0, &quot;quiet_mm&quot;: 25.0}],
+  &quot;tags&quot;: [{&quot;tag_id&quot;: 0, &quot;group&quot;: &quot;A3单码&quot;, &quot;page_code&quot;: &quot;A3-01&quot;, &quot;sub_code&quot;: &quot;A3-01&quot;,
+            &quot;character&quot;: {&quot;name&quot;: &quot;丰川祥子&quot;, &quot;call&quot;: &quot;小祥&quot;, &quot;work&quot;: &quot;...&quot;, &quot;aliases&quot;: [&quot;...&quot;]},
+            &quot;black_mm&quot;: 200.0, &quot;quiet_mm&quot;: 25.0, &quot;pdf_file&quot;: &quot;01_A3_BW_Tags_30p.pdf&quot;, &quot;pdf_page&quot;: 1}]
+}
+</code></pre>
+<h3 id="colorcal_manifestjson"><code>colorcal_manifest.json</code></h3>
+<pre><code class="language-json">{
+  &quot;coordinate_system&quot;: &quot;millimetres, origin = top-left of page, x right, y down&quot;,
+  &quot;sampling&quot;: {&quot;sample_fraction&quot;: 0.50},
+  &quot;boards&quot;: [{
+    &quot;board_id&quot;: &quot;CC-A3-01&quot;, &quot;format&quot;: &quot;A3&quot;, &quot;page_size_mm&quot;: [297.0, 420.0],
+    &quot;anchor_black_mm&quot;: 32.0, &quot;anchor_quiet_mm&quot;: 4.0,
+    &quot;anchors&quot;: [{&quot;role&quot;: &quot;TL&quot;, &quot;tag_id&quot;: 500, &quot;center_mm&quot;: [30.0, 30.0]}],
+    &quot;patches&quot;: [{&quot;code&quot;: &quot;C01&quot;, &quot;name&quot;: &quot;深肤&quot;, &quot;group&quot;: &quot;color24&quot;,
+                 &quot;center_mm&quot;: [33.5, 78.0], &quot;size_mm&quot;: [40.0, 40.0], &quot;rgb&quot;: [115, 82, 68]}]
+  }]
+}
+</code></pre>
+<h3 id="fit_color_correctionpy"><code>fit_color_correction.py</code> 输出</h3>
+<pre><code class="language-json">{
+  &quot;device&quot;: &quot;A7M4_35mm_STD&quot;,
+  &quot;target&quot;: &quot;first&quot;,
+  &quot;reference_device&quot;: &quot;00_ref_A7M4&quot;,
+  &quot;model&quot;: &quot;linear_rgb_affine_3x3_bias&quot;,
+  &quot;matrix&quot;: [[...], [...], [...]],
+  &quot;bias&quot;: [..., ..., ...],
+  &quot;lut_file&quot;: &quot;A7M4_35mm_STD_ccm.cube&quot;,
+  &quot;metrics&quot;: {&quot;patch_count&quot;: 42, &quot;mean_delta_e76_before&quot;: 7.75, &quot;mean_delta_e76_after&quot;: 0.28}
+}
+</code></pre>
+<hr />
+<h2 id="6-ai-agent">6. 给 AI Agent 的执行协议</h2>
+<p>当用户把照片 + 本包交给你时，按下面做，不要跳步：</p>
+<h3 id="61">6.1 先确认输入</h3>
+<ol>
+<li>解压/打开本包，读 <code>README.md</code>（= <code>USAGE.md</code>）、<code>manifest/colorcal_manifest.json</code>、需要时读 <code>manifest/registry.json</code>。</li>
+<li>问清楚（若用户未说明）：
+   - 图片属于 <strong>Tag 场景</strong> 还是 <strong>色板校色</strong>，还是两者都有；
+   - 色板图对应的 <code>device</code> 标签（相机 + 镜头/模式），以及哪台是参考设备；
+   - 这些图是否已经用同一套导出流程（JPEG/PNG/RAW 解码）导出。</li>
+<li>不要把色板锚点 ID 500–531 当成场景 Tag；不要把不同实体色板的采样放进同一组 CCM。</li>
+</ol>
+<h3 id="62-tag">6.2 Tag 图</h3>
+<pre><code class="language-bash">python scripts/tag_detect_image.py &lt;image&gt; --out &lt;out.json&gt; --debug &lt;debug.jpg&gt;
+</code></pre>
+<ul>
+<li>检查输出：<code>count</code>、<code>scene_count</code>、<code>anchor_count</code>、<code>unknown_count</code>。</li>
+<li>用 <code>lookup.py &lt;code&gt;</code> 交叉核对不熟悉的编号；用 <code>tag_id</code> 在 <code>registry.json</code> 中查 <code>black_mm</code>。</li>
+<li>回报给用户：检测到哪些 ID、对应哪张纸/角色、各自黑边多少、是否混入色板锚点、哪些未知 ID。</li>
+<li>不要从缩略图或文件名猜 ID；以检测 JSON 为准。<code>estimate_tag_pose=True</code> 或 PnP 需要相机内参，若用户没给内参，只报 2D 检测与 ID 映射，不要编造 3D 位姿。</li>
+</ul>
+<h3 id="63">6.3 色板图</h3>
+<pre><code class="language-bash">python scripts/colorcal_sample.py &lt;image&gt; --device &quot;&lt;device&gt;&quot; --out samples/&lt;device&gt;.json --debug samples/&lt;device&gt;_debug.jpg
+python scripts/fit_color_correction.py samples/ --out-dir calibrated/ --target first
+</code></pre>
+<ul>
+<li>若 <code>colorcal_sample.py</code> 报“没有找到完整色板”，让用户重拍；不要手动改锚点坐标或伪造采样结果。</li>
+<li>检查 <code>boards[0].board_id</code>：同一批设备应当拍的是同一张实体色板（同一 <code>board_id</code>）；如果 <code>board_id</code> 不同，先提醒用户，不要直接拟合。</li>
+<li>检查 <code>fit_summary.json</code>：<code>mean_delta_e76_before</code> → <code>after</code> 应明显下降或本来就接近 0。若没有，按 3.4 的排查顺序报告，不要只给出一句“已完成”。</li>
+<li>交付文件：每设备的 <code>*_ccm.json</code> / <code>*_ccm.cube</code>、<code>fit_summary.json</code>，并说明 <code>target=first</code> 时哪台是参考设备、<code>.cube</code> 的输入输出是 sRGB 编码。</li>
+<li>如果用户要的是“绝对色准/印刷色准”，明确说明这套打印色板只能做相对一致性，建议另购出厂标定的 ColorChecker。</li>
+</ul>
+<h3 id="64">6.4 绝不允许</h3>
+<ul>
+<li>编造未检测到的 Tag ID、位姿、色块测量值或校准指标。</li>
+<li>修改 <code>manifest/</code> 里的几何去“适配”错误的照片；应重拍或重新打印。</li>
+<li>把 A3/A4 混用时只用一个 <code>tag_size</code>。</li>
+<li>把色板图混进 3DGS 训练集，或把锚点 500+ 写进场景坐标表。</li>
+<li>宣称打印色板有“绝对色准”。</li>
+</ul>
+<h3 id="65">6.5 最小验收清单</h3>
+<ul>
+<li>[ ] 照片里的 Tag 均来自检测输出；ID → 纸页 → 角色 → <code>black_mm</code> 映射完成。</li>
+<li>[ ] 场景 Tag 不含 500–531；混用尺寸时逐 ID 使用 200 / 140 / 40 mm。</li>
+<li>[ ] 色板：4 个锚点都检出、<code>board_id</code> 明确、42 个色块采样成功。</li>
+<li>[ ] 拟合：<code>fit_summary.json</code> 有 before/after，且 <code>after</code> 合理下降。</li>
+<li>[ ] 交付：JSON/CCM/LUT 文件路径 + 指标 + 局限说明（相对校准、非绝对色准）。</li>
+</ul>
+<hr />
+<h2 id="7">7. 验证边界</h2>
+<ul>
+<li>已验证：PDF 页面尺寸；90 页 / 224 次 Tag 检出（pupil-apriltags + OpenCV 双解码）；192 场景 ID + 32 锚点唯一；渲染图色板 42/42 采样；合成双设备 CCM 拟合；网页端筛选/合并/ZIP。</li>
+<li>未验证：实际打印机的缩放与色差、纸张平整度、实际拍摄光照、贴墙后的识别距离、3DGS 最终重建质量。<strong>任何一步出问题，先量 100 mm 尺和黑边，再查拍摄与输入。</strong></li>
+</ul>
+    </article>
+    <div class="guide-cta">
+      <div>
+        <span class="kicker">READY TO PRINT?</span>
+        <h2>要挑纸、下载或合并 PDF？</h2>
+        <p>90 张纸按纸张、类型、角色名、编号任选；合并 PDF 会保留每页原始 A3 / A4 尺寸。</p>
+      </div>
+      <div class="guide-cta-actions">
+        <a class="btn btn-primary" href="index.html">打开打印库 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost-dark" href="downloads/AprilTag_Print_Pack_2026-12-24.zip" download>下载整包 ZIP <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ff5c35"/><rect x="6" y="6" width="6" height="6" fill="#141414"/><rect x="20" y="6" width="6" height="6" fill="#141414"/><rect x="6" y="20" width="6" height="6" fill="#141414"/><rect x="13" y="13" width="6" height="6" fill="#141414"/><rect x="20" y="20" width="6" height="6" fill="#141414"/></svg>
+          <span class="brand-text">APRILTAG<em>.print</em></span>
+        </a>
+        <p>使用说明与工具包同步存放在 GitHub。发现文档与脚本不一致时，以仓库最新脚本和 manifest 为准。</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">打印库</a>
+        <a href="https://github.com/Deeps-Touch/apriltag-print-pack/blob/main/USAGE.md" target="_blank" rel="noopener">USAGE.md（GitHub）</a>
+        <a href="https://github.com/Deeps-Touch/apriltag-print-pack" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+        <a href="downloads/AprilTag_ColorCal_Usage_Kit_2026-12-24.zip" download>使用包 ZIP ↓</a>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <span>打印色板只用于相对色彩一致性校准，不是绝对色标。</span>
+      <span>Generated 2026-12-24 · tag36h11</span>
+    </div>
+  </footer>
+</body>
+</html>

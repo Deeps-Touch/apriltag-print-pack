@@ -12,13 +12,16 @@ OUT = BASE / "AprilTag_Print_Pack_2026-12-24.zip"
 
 ROOT_FILES = [
     "README.md",
+    "USAGE.md",
+    "AI_PROMPT.md",
     "00_Print_Shop_Instructions.pdf",
     "01_A3_BW_Tags_30p.pdf",
     "02_A4_BW_Tags_52p.pdf",
     "03_A3_ColorCal_3p.pdf",
     "04_A4_ColorCal_5p.pdf",
+    "AprilTag_ColorCal_Usage_Kit_2026-12-24.zip",
 ]
-DIRS = ["manifest", "scripts", "verify", "preview"]
+DIRS = ["manifest", "scripts", "verify", "preview", "examples"]
 EXCLUDE_NAMES = {"run_log.txt"}
 EXCLUDE_PREFIXES = ("site_test_",)
 
