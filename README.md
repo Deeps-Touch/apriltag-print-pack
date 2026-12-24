@@ -5,7 +5,7 @@
 **在线打印库（GitHub Pages）：** <https://deeps-touch.github.io/apriltag-print-pack/>  
 **在线使用说明：** <https://deeps-touch.github.io/apriltag-print-pack/guide.html>  
 **源码仓库：** <https://github.com/Deeps-Touch/apriltag-print-pack>  
-**给另一个 AI 的使用包：** `AprilTag_ColorCal_Usage_Kit_2026-12-24.zip`（约 359 KB，含说明、脚本、示例、manifest；解压即用）
+**给另一个 AI 的使用包：** `AprilTag_ColorCal_Usage_Kit_2026-12-24.zip`（约 372 KB，含说明、脚本、示例、manifest；解压即用）
 
 这是一套给 **120㎡ 三室两厅 / 多设备 3DGS** 用的打印文件：A3/A4 黑白 AprilTag、A4 可裁剪小码、3 张 A3 主色板 + 5 张 A4 便携色板。所有页面都是精确 A3 / A4 尺寸，按 100% 实际大小打印即可，**不要缩放**。
 
@@ -30,13 +30,14 @@
 
 完整说明在 **[USAGE.md](USAGE.md)**（在线版：<https://deeps-touch.github.io/apriltag-print-pack/guide.html>），给另一个 AI 的现成提示词在 **[AI_PROMPT.md](AI_PROMPT.md)**。
 
-- **最小使用包**：`AprilTag_ColorCal_Usage_Kit_2026-12-24.zip`（约 359 KB）—— `README.md`（= USAGE.md）、`AI_PROMPT.md`、两个 manifest、4 个脚本、示例 Tag 图 / 色板图 / 采样 JSON / 合成第二设备 JSON、两份自测摘要。把整个 ZIP 发给另一个 AI，让它先读 `README.md`。
+- **最小使用包**：`AprilTag_ColorCal_Usage_Kit_2026-12-24.zip`（约 372 KB）—— `README.md`（= USAGE.md）、`AI_PROMPT.md`、三个 manifest（含 `print_compensation.json`）、5 个脚本、示例 Tag 图 / 色板图 / 采样 JSON / 合成第二设备 JSON / 补偿配置、三份自测摘要。把整个 ZIP 发给另一个 AI，让它先读 `README.md`。
 - **新增脚本**（仓库 `scripts/` 和 ZIP 里都有）：
   - `tag_detect_image.py`：照片 → 检测 `tag36h11` → 输出 ID、纸页编号、角色名、`black_mm`、四角坐标；调试图里会用橙色标出 500–531 色板锚点。
   - `colorcal_sample.py --device "相机_镜头_模式"`：色板照片 → 识别板号 → 采样 42 个色块 → JSON。
   - `fit_color_correction.py`：多台设备的采样 JSON → 每设备线性 RGB 3×3 + bias CCM、`.cube` LUT、`fit_summary.json`（before/after ΔE）。
   - `lookup.py`：编号 / 角色 / 别名 / 作品 / Tag ID 模糊查名。
 - **一句话流程**：Tag 图用 `tag_detect_image.py` 查身份与尺寸 → 按 ID 自己的 `black_mm` 做 PnP / 尺度；色板图每台设备拍同一张 → `colorcal_sample.py` 采样 → `fit_color_correction.py` 拟合 → 用 CCM/LUT 处理该设备所有训练帧 → 再进 3DGS。**色板锚点 500–531 不进入场景坐标表；打印色板只做相对一致性，不是绝对色准。**
+- **打印小了/大了（整批 0.5%–1%）**：不用重印，量黑边告诉 AI 或填网页计算器 <https://deeps-touch.github.io/apriltag-print-pack/compensation.html>；也可以跑 `python scripts/print_compensation.py set --a3-actual 198.5`。写入 `manifest/print_compensation.json` 后**默认自动生效**：`tag_detect_image.py` 的 `black_mm` 变成有效尺寸，同时保留 `nominal_black_mm`；不写文件或 `enabled:false` 就按标称 200/140/40 mm。**只缩放打印物理尺寸，墙面实测距离不乘这个比例；色板采样不需要补偿。** 详见 `USAGE.md` §2.8。
 
 ---
 
@@ -167,12 +168,14 @@ AprilTag_Print_Pack/
 │   ├── AprilTag_Manifest.xlsx         总表：总览 / 打印页_82 / 全部Tag_192 / 色板_8 / 校验报告
 │   ├── registry.json                  机器可读：每页、每 Tag、角色、尺寸、别名
 │   ├── colorcal_manifest.json         色板锚点与色块几何 / 标称 RGB
+│   ├── print_compensation.json        打印尺寸补偿（默认 enabled:false = 标称尺寸）
 │   └── scene_tags.csv                 192 个场景 Tag 的 CSV（可导入 Excel / Notion / 脚本）
 ├── scripts/
 │   ├── generate_print_pack.py         从头重生成全部 PDF + 总表
 │   ├── detect_verify.py               逐页渲染 + 双解码器校验 + 回写 XLSX 校验报告
 │   ├── lookup.py                      编号 / 角色 / 别名 / 作品模糊查名
-│   ├── tag_detect_image.py            照片 → 检测 Tag → ID/角色/黑边/角点 JSON
+│   ├── tag_detect_image.py            照片 → 检测 Tag → ID/角色/有效黑边/角点 JSON
+│   ├── print_compensation.py          写入/查看/清除/导出打印尺寸补偿
 │   ├── colorcal_sample.py             色板锚点识别 + 自动色块采样
 │   ├── fit_color_correction.py        多设备采样 → CCM 矩阵 + .cube LUT + 指标
 │   ├── build_usage_kit.py             打小使用包 ZIP
@@ -182,9 +185,10 @@ AprilTag_Print_Pack/
 │   └── requirements.txt
 ├── examples/
 │   ├── tag/                           示例 Tag 图 + 检测 JSON + 调试图
-│   └── colorcal/                      示例色板图 + 干净采样 JSON + 合成第二设备 JSON + 调试图
+│   ├── colorcal/                      示例色板图 + 干净采样 JSON + 合成第二设备 JSON + 调试图
+│   └── compensation/                  示例补偿配置（A3 198.5 / A4 139.2 / 小码 39.7）+ 补偿后检测 JSON
 ├── docs/                              GitHub Pages 站点（Pages 源目录）
-│   ├── index.html / guide.html / styles.css / app.js
+│   ├── index.html / guide.html / compensation.html / styles.css / app.js / compensation.js
 │   ├── data/sheets.js                 90 张纸的筛选与搜索索引
 │   ├── sheets/<code>.pdf              每张纸的单页 PDF（90 个）
 │   ├── thumbs/<code>.png              每张纸的缩略图（90 个）
@@ -225,4 +229,5 @@ python scripts/build_site.py              # 重新生成站点 + docs/guide.html
 - ✅ 已验证：90 页 PDF 的物理页面尺寸；每一页的所有 Tag 都能被官方 AprilTag 3 和 OpenCV 同时解码；192 个场景 ID + 32 个锚点无重号；色板 42 个色块在净化渲染图上自动定位正确；Excel 总表与校验报告已写入。
 - ✅ 网页已在本地用 Chrome 实测：90 张卡片渲染正常、无控制台报错；纸张/类型筛选、搜索（编号 / 角色 / 别名 / 作品 / Tag ID）、全选、合并下载、ZIP 下载均正常；A4 全部 57 页合并后仍为 57 页、每页 210×297 mm；彩色 8 页合并后 A3/A4 页面尺寸各自保留；全选 90 张 ZIP 包含 90 个单页 PDF。
 - ✅ 使用包已解压到空目录实测：`tag_detect_image.py` 在示例 A3-01 图上检出 ID 000 / 丰川祥子；`colorcal_sample.py` 在示例 A4 板上识别 CC-A4-01 并采到 42/42 色块；`fit_color_correction.py --target first` 把合成暖色相机的平均 ΔE76 从 7.752 降到 0.280，参考设备保持 0.000；`lookup.py A301` 正确命中 A3-01。
+- ✅ 打印尺寸补偿实测：`print_compensation.py set --a3-actual 198.5 --a4-single-actual 139.2 --a4-small-actual 39.7` 后，`tag_detect_image.py` 输出 A3-01 `nominal 200 → black_mm 198.5（×0.9925）`，`lookup.py` 显示 `200 → 198.5 mm`，`export` 输出 192 个有效尺寸；`clear` 后恢复 200 mm；`--no-compensation` 可强制忽略。网页计算器（`docs/compensation.html`）已在 Chrome 测试：示例值生成相同比例 JSON、可下载 `print_compensation.json`、A4 小码“沿用/不沿用”与 >2% 警告逻辑正常。
 - ⚠️ 尚未验证（需要你或印厂完成）：实际打印机的输出尺寸、纸张克重/哑光效果、实际打印后的色彩 ΔE、贴墙后的识别距离、以及 3DGS 实际重建效果。**任何一步出问题，先量 100 mm 尺和黑边，再排查其它变量。**

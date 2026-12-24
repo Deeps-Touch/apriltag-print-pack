@@ -26,8 +26,21 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
+import print_compensation as pc
+
 BASE = Path(__file__).resolve().parent.parent
 REGISTRY = BASE / "manifest" / "registry.json"
+_COMP_CFG: Dict[str, Any] = pc.identity_config()
+
+
+def _size_text(group: str, tag_ids: List[int], black_mm: float, quiet_mm: float) -> str:
+    """Human-readable size line; shows nominal -> effective when print compensation is active."""
+    dims = pc.effective_dims({"group": group, "tag_ids": tag_ids, "tag_id": tag_ids[0],
+                              "black_mm": black_mm, "quiet_mm": quiet_mm}, _COMP_CFG)
+    if dims["compensation_applied"]:
+        return (f"黑边 {dims['nominal_black_mm']:g} → {dims['black_mm']:g} mm（×{dims['scale']:.5f}，打印补偿）"
+                f"  ·  白边 {dims['quiet_mm']:g} mm")
+    return f"黑边 {black_mm:g} mm  ·  白边 {quiet_mm:g} mm"
 
 
 def norm(s: str) -> str:
@@ -158,7 +171,7 @@ def print_page_hit(page: Dict[str, Any], score: int, kind: str, matched: str, ra
         tag_text = f"12 枚小码  ·  ID {tag_ids[0]:03d}–{tag_ids[-1]:03d}"
     print(f"{rank}) [{score}分 · {kind}: {matched}]  {page['code']}  |  {ch['name']}（{ch['call']}）  |  {tag_text}")
     print(f"   作品：{ch['work']}")
-    print(f"   打印：{page['pdf_file']}  第 {page['pdf_page']} 页  ·  黑边 {page['black_mm']:g} mm  ·  白边 {page['quiet_mm']:g} mm")
+    print(f"   打印：{page['pdf_file']}  第 {page['pdf_page']} 页  ·  " + _size_text(page["group"], page["tag_ids"], page["black_mm"], page["quiet_mm"]))
     if ch["aliases"]:
         print("   别名：" + " / ".join(ch["aliases"]))
     if page["layout"] == "cut12":
@@ -177,7 +190,9 @@ def main():
     ap.add_argument("--json", action="store_true", help="输出 JSON，方便脚本调用")
     args = ap.parse_args()
 
+    global _COMP_CFG
     registry = json.loads(REGISTRY.read_text(encoding="utf-8"))
+    _COMP_CFG, _ = pc.load_config()
     q = args.query.strip()
     results: List[Dict[str, Any]] = []
 
@@ -237,7 +252,7 @@ def main():
             ch = t["character"]
             print(f"{i}) [{r['score']}分 · {r['kind']}: {r['matched']}]  Tag ID {t['tag_id']:03d}  |  {t['sub_code']}  |  {ch['name']}（{ch['call']}）")
             print(f"   作品：{ch['work']}")
-            print(f"   打印：{t['pdf_file']}  第 {t['pdf_page']} 页  ·  黑边 {t['black_mm']:g} mm  ·  白边 {t['quiet_mm']:g} mm")
+            print(f"   打印：{t['pdf_file']}  第 {t['pdf_page']} 页  ·  " + _size_text(t["group"], [t["tag_id"]], t["black_mm"], t["quiet_mm"]))
             print(f"   纸页：{t['page_code']}  ·  " + ("单码" if not t["is_sub"] else f"该页第 {t['sub_index']} 枚小码"))
         if i != len(results):
             print()

@@ -1,0 +1,24 @@
+打印补偿自测（示例配置：A3 200→198.5，A4 单码 140→139.2，A4 小码 40→39.7 mm）
+
+已写入：examples\compensation\example_print_compensation.json
+配置文件：examples\compensation\example_print_compensation.json
+状态：已启用
+备注：example: A3 200->198.5, A4 single 140->139.2, A4 small 40->39.7 mm
+
+类型            标称黑边   有效黑边    比例       来源
+A3单码              200.0  →  198.500   ×0.992500   paper:A3
+A4单码              140.0  →  139.200   ×0.994286   paper:A4
+A4小码               40.0  →   39.700   ×0.992500   group:A4小码
+色板锚点 A3            32.0  →   31.760   ×0.992500   paper:A3
+色板锚点 A4            24.0  →   23.863   ×0.994286   paper:A4
+
+说明：有效黑边 = 标称黑边 × 比例；白边也会按同一比例缩放。实物实测的位置/间距不要乘这个比例。
+
+--- tag_detect_image.py --compensation examples/compensation/example_print_compensation.json ---
+图片：examples\tag\example_tag_A3-01.jpg  (1170×1654)
+检测到 1 个 tag36h11：场景 1 · 色板锚点 0 · 未知 0
+打印补偿：已启用（examples\compensation\example_print_compensation.json）
+------------------------------------------------------------------------------
+ID 000  A3-01         丰川祥子（小祥）  黑边 200 → 198.5 mm（×0.99250）  中心 (585, 748)
+
+结果 JSON：examples\compensation\example_tag_A3-01_tags_comp.json

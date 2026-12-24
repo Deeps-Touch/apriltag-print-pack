@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打印尺寸补偿计算器 · AprilTag 打印库</title>
+  <meta name="description" content="整批打印偏大或偏小时，用实测黑边长度计算缩放比例，自动生成 print_compensation.json 和给 AI 的说明。只补偿打印出来的尺寸，不改 Tag ID、实测位置和颜色。">
+  <meta name="theme-color" content="#141414">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="calc-body">
+  <header class="guide-header calc-header">
+    <nav class="nav guide-nav" aria-label="主导航">
+      <a class="brand" href="index.html" aria-label="回到 AprilTag 打印库">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ff5c35"/><rect x="6" y="6" width="6" height="6" fill="#141414"/><rect x="20" y="6" width="6" height="6" fill="#141414"/><rect x="6" y="20" width="6" height="6" fill="#141414"/><rect x="13" y="13" width="6" height="6" fill="#141414"/><rect x="20" y="20" width="6" height="6" fill="#141414"/></svg>
+        <span class="brand-text">APRILTAG<em>.print</em></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">打印库</a>
+        <a href="guide.html">使用说明</a>
+        <a href="compensation.html" aria-current="page">补偿计算</a>
+        <a href="https://github.com/Deeps-Touch/apriltag-print-pack" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="nav-dl" href="downloads/AprilTag_ColorCal_Usage_Kit_2026-12-24.zip" download>使用包 ZIP <span aria-hidden="true">↓</span></a>
+      </div>
+    </nav>
+    <div class="calc-hero">
+      <span class="kicker">PRINT SCALE COMPENSATION / 打印补偿</span>
+      <h1>打印小了 0.8%？<br>把实测值填进来。</h1>
+      <p>整批偏大或偏小不用重印。量一下打印出来的<strong>黑色码区</strong>，填进下面：自动算出缩放、生成 <code>print_compensation.json</code> 和一段可以直接发给 AI 的话。默认不填就不补偿，按标称 200 / 140 / 40 mm 走。</p>
+    </div>
+  </header>
+
+  <main class="calc-shell">
+    <div class="calc-grid">
+      <section class="calc-card calc-form" aria-labelledby="form-title">
+        <div class="calc-card-head">
+          <div>
+            <span class="kicker dark">STEP 1 / 填实测值</span>
+            <h2 id="form-title">只量黑色码区，不含白边。</h2>
+          </div>
+          <button type="button" class="btn-small ghost" id="btnExample">填入示例</button>
+        </div>
+        <p class="calc-hint">单位 mm；用卡尺或直尺量黑边的宽（高），不是整张纸、不是含白边的外框。只填你量过的，留空 = 不补偿。</p>
+
+        <div class="calc-row">
+          <div class="calc-label">
+            <b>A3 黑白</b><span>标称黑边 200 mm</span>
+          </div>
+          <label class="calc-input">
+            <input type="number" id="inA3" inputmode="decimal" step="0.1" min="1" placeholder="例如 198.5" autocomplete="off">
+            <span>mm</span>
+          </label>
+        </div>
+        <div class="calc-row">
+          <div class="calc-label">
+            <b>A4 黑白单码</b><span>标称黑边 140 mm</span>
+          </div>
+          <label class="calc-input">
+            <input type="number" id="inA4Single" inputmode="decimal" step="0.1" min="1" placeholder="例如 139.2" autocomplete="off">
+            <span>mm</span>
+          </label>
+        </div>
+        <div class="calc-row">
+          <div class="calc-label">
+            <b>A4 可裁剪小码</b><span>标称黑边 40 mm</span>
+          </div>
+          <label class="calc-input">
+            <input type="number" id="inA4Small" inputmode="decimal" step="0.1" min="1" placeholder="例如 39.7" autocomplete="off">
+            <span>mm</span>
+          </label>
+        </div>
+        <label class="calc-check">
+          <input type="checkbox" id="inheritA4" checked>
+          <span>小码没单独量时，沿用 A4 单码的比例（同一台机、同一张 A4 通常一起缩放；也建议单独量一下小码，因为排版不同“适合页面”可能缩得不一样）</span>
+        </label>
+        <div class="calc-form-actions">
+          <button type="button" class="btn-small solid" id="btnCalc">更新结果 <span aria-hidden="true">↓</span></button>
+          <button type="button" class="btn-small ghost" id="btnClear">清空</button>
+          <button type="button" class="btn-small ghost" id="btnDownload" disabled>下载 print_compensation.json ↓</button>
+        </div>
+        <p class="calc-fine">偏差 ≤ 1%：直接补偿；1–2%：可以补偿，但建议先检查打印设置；&gt; 2%：优先重印。宽高差超过约 0.3–0.4 mm 时，单个比例不够，见下方“非等比 / 单张异常”。</p>
+      </section>
+
+      <section class="calc-card calc-summary" aria-labelledby="summary-title">
+        <span class="kicker dark">STEP 2 / 看结果</span>
+        <h2 id="summary-title">补偿后的黑边。</h2>
+        <div class="calc-result-list" id="resultList"></div>
+        <div class="calc-warnings" id="warnings" hidden></div>
+        <div class="calc-formula">
+          <code>实际黑边 = 标称黑边 × 比例</code>
+          <code>比例 = 实测黑边 ÷ 标称黑边</code>
+        </div>
+      </section>
+    </div>
+
+    <div class="calc-outputs">
+      <section class="calc-card calc-output" aria-labelledby="json-title">
+        <div class="calc-output-head">
+          <div>
+            <span class="kicker dark">STEP 3 / 给工具</span>
+            <h2 id="json-title">print_compensation.json</h2>
+          </div>
+          <div class="calc-output-actions">
+            <button type="button" class="btn-small ghost" id="btnCopyJson">复制 JSON</button>
+            <button type="button" class="btn-small solid" id="btnDownload2" disabled>下载 JSON ↓</button>
+          </div>
+        </div>
+        <p class="calc-hint">下载后放到 <code>manifest/print_compensation.json</code>（覆盖默认文件）。工具默认就会读取；<code>enabled: false</code> 或不写文件时按标称尺寸。</p>
+        <pre class="calc-code" id="jsonOut" tabindex="0"></pre>
+      </section>
+
+      <section class="calc-card calc-output" aria-labelledby="ai-title">
+        <div class="calc-output-head">
+          <div>
+            <span class="kicker dark">STEP 4 / 给 AI</span>
+            <h2 id="ai-title">发给 AI 的话</h2>
+          </div>
+          <div class="calc-output-actions">
+            <button type="button" class="btn-small ghost" id="btnCopyAi">复制给 AI</button>
+          </div>
+        </div>
+        <p class="calc-hint">和照片、色板采样 JSON 一起发给另一个 AI；它读完就知道该用实测尺寸，而不是标称尺寸。</p>
+        <pre class="calc-code calc-ai" id="aiOut" tabindex="0"></pre>
+      </section>
+    </div>
+
+    <section class="calc-explain">
+      <div class="calc-explain-head">
+        <span class="kicker dark">WHAT GETS SCALED</span>
+        <h2>补偿到底改了什么？</h2>
+        <p>一句话：<strong>只缩放“打印出来的物理尺寸”</strong>。它不是重新打印、不是改图案、也不是把房间缩小。</p>
+      </div>
+      <div class="calc-explain-grid">
+        <div class="calc-explain-card yes">
+          <h3>会按同一比例缩放</h3>
+          <ul>
+            <li>Tag 的黑色码区边长（位姿 / 尺度用它）</li>
+            <li>Tag 白边、页内排版、小码的 40 mm 黑边</li>
+            <li>色板锚点边长（采样不依赖绝对尺寸，仍可正常识别）</li>
+          </ul>
+        </div>
+        <div class="calc-explain-card no">
+          <h3>不会乘这个比例</h3>
+          <ul>
+            <li>你拿卷尺量出来的墙面位置、Tag 中心距、房间尺寸</li>
+            <li>Tag ID、纸页编号、角色名、色块颜色</li>
+            <li>相机内参、镜头畸变、位姿漂移（这些要标定或重拍）</li>
+          </ul>
+        </div>
+        <div class="calc-explain-card how">
+          <h3>工具默认怎么读</h3>
+          <ul>
+            <li><code>manifest/print_compensation.json</code> 不存在或 <code>enabled:false</code> → 标称尺寸</li>
+            <li>文件存在且启用 → <code>tag_detect_image.py</code> / <code>lookup.py</code> 自动使用有效尺寸</li>
+            <li>优先级：单张覆盖 &gt; 小码组 &gt; 纸张 &gt; 1.0；也可加 <code>--no-compensation</code> 强制忽略</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="calc-card calc-manual">
+      <span class="kicker dark">TWO MORE WAYS</span>
+      <h2>不想点网页？直接写或跑脚本也行。</h2>
+      <div class="calc-manual-grid">
+        <div>
+          <h3>命令行（推荐给 AI）</h3>
+          <pre class="calc-code small">python scripts/print_compensation.py set \
+  --a3-actual 198.5 \
+  --a4-single-actual 139.2 \
+  --a4-small-actual 39.7
+
+python scripts/print_compensation.py show
+python scripts/print_compensation.py clear</pre>
+          <p>写完默认生效；<code>clear</code> 恢复标称；<code>export</code> 可导出应用补偿后的 registry。</p>
+        </div>
+        <div>
+          <h3>手改 JSON（固定优先级）</h3>
+          <pre class="calc-code small">{
+  "schema": "print_compensation/v1",
+  "enabled": true,
+  "paper": {
+    "A3": { "scale": 0.9925 },
+    "A4": { "scale": 0.994286 }
+  },
+  "group_overrides": {
+    "A4小码": { "scale": 0.9925 }
+  },
+  "tag_overrides": {}
+}</pre>
+          <p>非等比：把 <code>scale</code> 换成 <code>"sx": 0.992, "sy": 0.995</code>。单张异常：在 <code>tag_overrides</code> 里用 Tag ID 做 key，例如 <code>"6": {"sx":0.988,"sy":0.991}</code>。</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="guide-cta">
+      <div>
+        <span class="kicker">READ THE FULL MANUAL</span>
+        <h2>补偿只是其中一步。</h2>
+        <p>完整的 Tag 检测、色板采样、CCM 拟合与 AI 执行协议，都在使用说明里；也可以直接下载小使用包给另一个 AI。</p>
+      </div>
+      <div class="guide-cta-actions">
+        <a class="btn btn-primary" href="guide.html">打开使用说明 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost-dark" href="downloads/AprilTag_ColorCal_Usage_Kit_2026-12-24.zip" download>下载使用包 ZIP <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ff5c35"/><rect x="6" y="6" width="6" height="6" fill="#141414"/><rect x="20" y="6" width="6" height="6" fill="#141414"/><rect x="6" y="20" width="6" height="6" fill="#141414"/><rect x="13" y="13" width="6" height="6" fill="#141414"/><rect x="20" y="20" width="6" height="6" fill="#141414"/></svg>
+          <span class="brand-text">APRILTAG<em>.print</em></span>
+        </a>
+        <p>小误差靠实测补偿，大误差先查打印设置。补偿不改变 Tag ID，也不替代实测的墙面坐标。</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">打印库</a>
+        <a href="guide.html">使用说明</a>
+        <a href="https://github.com/Deeps-Touch/apriltag-print-pack" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+        <a href="downloads/AprilTag_ColorCal_Usage_Kit_2026-12-24.zip" download>使用包 ZIP ↓</a>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <span>只补偿整批打印的物理尺寸；颜色与位置误差请用 CCM/LUT 与实测坐标处理。</span>
+      <span>Generated 2026-12-24 · tag36h11</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="compensation.js"></script>
+</body>
+</html>

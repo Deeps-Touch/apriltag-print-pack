@@ -45,7 +45,8 @@ def main():
       </a>
       <div class="nav-links">
         <a href="index.html">打印库</a>
-        <a href="index.html#guide">怎么用</a>
+        <a href="guide.html">使用说明</a>
+        <a href="compensation.html">补偿计算</a>
         <a href="https://github.com/Deeps-Touch/apriltag-print-pack" target="_blank" rel="noopener">GitHub 源码 <span aria-hidden="true">↗</span></a>
         <a class="nav-dl" href="downloads/{KIT}" download>使用包 ZIP <span aria-hidden="true">↓</span></a>
       </div>
@@ -57,6 +58,7 @@ def main():
         <p>一份给人类，也给 AI Agent 的完整说明：打印验收、室内布点、Tag 检测、色板采样、CCM/LUT 拟合，以及可直接执行的验收清单。</p>
         <div class="guide-top-actions">
           <a class="btn btn-primary" href="downloads/{KIT}" download>下载使用包 ZIP <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="compensation.html">打印小了？算补偿 <span aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="AI_PROMPT.txt" target="_blank" rel="noopener">给 AI 的提示词 <span aria-hidden="true">↗</span></a>
           <a class="btn btn-ghost" href="index.html">← 回到打印库</a>
         </div>
@@ -102,6 +104,7 @@ def main():
       </div>
       <div class="footer-links">
         <a href="index.html">打印库</a>
+        <a href="compensation.html">打印补偿计算器</a>
         <a href="https://github.com/Deeps-Touch/apriltag-print-pack/blob/main/USAGE.md" target="_blank" rel="noopener">USAGE.md（GitHub）</a>
         <a href="https://github.com/Deeps-Touch/apriltag-print-pack" target="_blank" rel="noopener">GitHub 源码 ↗</a>
         <a href="downloads/{KIT}" download>使用包 ZIP ↓</a>

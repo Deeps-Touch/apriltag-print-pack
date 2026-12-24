@@ -27,6 +27,7 @@
 - A4 黑白 52 张：42 张单码（**黑边 140 mm**，白边 17.5 mm，ID 30–71）+ 10 张拼版（每张 12 枚，**黑边 40 mm**，白边 5 mm + 1 mm 裁切余量，ID 72–191）。
 - 色板：每张 4 个锚点 + **42 个色块** = 24 色 + 12 级灰阶 + 6 个高饱和色（红/绿/蓝/黄/青/品红）。
 - 混合尺寸时，每个 ID 用自己的 `black_mm`（200 / 140 / 40）；**只填一个全局 `tag_size` 的软件会算错尺度**。
+- 打印整批偏大/偏小（例如 A3 黑边实测 198.5 mm 而不是 200 mm）：把“标称 vs 实测”写入 `manifest/print_compensation.json`；**文件启用后默认自动生效**，不写或 `"enabled": false` 就按标称。工具会输出有效 `black_mm`；墙面实测距离不要乘这个比例。详见 §2.8，网页计算器：<https://deeps-touch.github.io/apriltag-print-pack/compensation.html>。
 
 ---
 
@@ -38,8 +39,10 @@ AI_PROMPT.md                      可直接复制给另一个 AI 的提示词
 manifest/
   registry.json                   每张纸、每个场景 Tag、角色、别名、尺寸、PDF 页码
   colorcal_manifest.json          每张色板的锚点 ID、色块中心坐标（mm）、尺寸、标称 sRGB
+  print_compensation.json         打印尺寸补偿（默认 enabled:false，即标称尺寸）
   scene_tags.csv                  192 个场景 Tag 的扁平表
 scripts/
+  print_compensation.py           写入/查看/清除/导出打印尺寸补偿
   colorcal_sample.py              色板照片 → 自动识别板号 + 采样 42 个色块 → JSON
   fit_color_correction.py         多份采样 JSON → 每设备 CCM 矩阵 + .cube LUT
   tag_detect_image.py             照片 → 检测 Tag → 映射编号/角色/尺寸 → JSON + 调试图
@@ -51,9 +54,12 @@ examples/
   colorcal/example_colorcal_A4.jpg 示例色板图（CC-A4-01）
   colorcal/example_colorcal_A4_colorcal.json 干净渲染的采样结果
   colorcal/example_colorcal_A4_deviceB.json  合成“偏暖相机”的采样结果
+  compensation/example_print_compensation.json 示例补偿配置（A3 198.5 / A4 139.2 / 小码 39.7）
+  compensation/example_tag_A3-01_tags_comp.json 示例：启用补偿后的检测输出
 verify/
   colorcal_selftest_summary.txt   色板采样自测结论
   fit_selftest_summary.txt        CCM 拟合自测结论
+  compensation_selftest_summary.txt 打印补偿自测结论（标称 → 有效）
 ```
 
 在仓库根目录或解压后的本包根目录执行命令。先装依赖：
@@ -114,8 +120,15 @@ JSON 中每个检测结果包含：
   "character": "丰川祥子",
   "call": "小祥",
   "work": "BanG Dream! Ave Mujica",
-  "black_mm": 200.0,
-  "quiet_mm": 25.0,
+  "black_mm": 198.5,
+  "nominal_black_mm": 200.0,
+  "black_w_mm": 198.5,
+  "black_h_mm": 198.5,
+  "quiet_mm": 24.8125,
+  "scale_x": 0.9925,
+  "scale_y": 0.9925,
+  "compensation_applied": true,
+  "compensation_source": "paper:A3",
   "center_px": [585.0, 748.0],
   "corners_px": [[...], [...], [...], [...]],
   "bbox_px": [187.0, 352.0, 977.0, 1142.0],
@@ -126,6 +139,7 @@ JSON 中每个检测结果包含：
 
 说明：
 
+- 上面示例是**启用打印补偿**时的值：`black_mm` = 有效尺寸 198.5，`nominal_black_mm` = 标称 200；未启用时 `black_mm = nominal_black_mm = 200`、`compensation_applied: false`。见 §2.8。
 - `corners_px` 是 `pupil-apriltags` 返回的四个角点像素坐标，顺序由检测库约定；做 PnP 时请使用官方 pose 估计或按库的角点顺序对应物点，不要用 `bbox_px` 估尺度。
 - 脚本只做 2D 检测 + 身份/尺寸查表；**尺度与位姿**由下游用 `black_mm` 和相机内参计算（例如 `cv2.solvePnP` 或 `pupil_apriltags` 的 `estimate_tag_pose=True`）。
 - 若检测到 `role: "colorcal_anchor"`（ID 500–531）：说明画面里拍到了色板；它们只用于色彩校准，**不要写进场景坐标表**。
@@ -133,7 +147,7 @@ JSON 中每个检测结果包含：
 
 ### 2.5 和 SfM / 3DGS / 多机对齐怎么接
 
-1. **建坐标表**：给每个实际贴到墙上的 `tag_id` 记录世界坐标（或至少记录它们之间的实测距离）。A3 200 mm、A4 140 mm、小码 40 mm 是黑边物理长度，不是含白边的外框。
+1. **建坐标表**：给每个实际贴到墙上的 `tag_id` 记录世界坐标（或至少记录它们之间的实测距离）。A3 200 mm、A4 140 mm、小码 40 mm 是**标称**黑边物理长度，不是含白边的外框；若打印有整批缩放，用 §2.8 的 `black_mm` / `black_w_mm` / `black_h_mm`（有效值）。
 2. **尺度**：在 SfM 中把 Tag 角点作为已知 3D 点/约束，把重建从“任意尺度”恢复到真实毫米；多张 Tag 的相对距离也要实测校核。
 3. **跨段/跨设备**：同一 ID 在不同全景段、不同相机里出现，就提供共视约束；把每个 Tag 的 `tag_id` 和位置表对齐，而不是只靠图像特征匹配。
 4. **3DGS 训练前**：为每个设备做颜色一致性校正（见第 3 节），尤其全景与微单混用的时候。
@@ -158,6 +172,78 @@ python scripts/lookup.py "#72"         # 直接按 Tag ID
 - 白边被裁掉 / 被文字或贴纸压住 → 检测不稳定；文字都在白边外。
 - 把色板锚点 ID 500+ 当成场景 Tag → 坐标表混入无效点。
 - 用 `bbox_px` 直接算距离而不是角点 + 内参 → 视角倾斜时误差大。
+
+### 2.8 打印尺寸补偿（整批偏大 / 偏小，自动生效）
+
+**什么时候用：** 打印店整批把 A3/A4 缩放了 0.5%–1%，例如 A3 黑边标称 200 mm、实测 198.5 mm。图案、ID、相对排版都没错，只是整体尺寸差一点；重印麻烦，可以按实测值补偿。
+
+**一句话规则：** 只缩放“打印出来的物理尺寸”；不缩放你拿卷尺量出来的墙面位置/中心距；不改 Tag ID；不改颜色。色板采样也不需要这个补偿（透视校正按 4 个锚点的相对位置，整体缩放会被自动吸收）。
+
+**你只需要说：** “A3 黑边标称 200 mm，实测 198.5 mm。” 或者把多个类型一起说。AI 应该用下面的脚本写入，而不是自己猜一个系数。
+
+```bash
+# 实测黑边（mm，不含白边）。不给 --a4-small-actual 时，小码沿用 A4 纸的比例。
+python scripts/print_compensation.py set \
+  --a3-actual 198.5 \
+  --a4-single-actual 139.2 \
+  --a4-small-actual 39.7 \
+  --note "数显卡尺，2026-12-24，纸已裱平"
+
+python scripts/print_compensation.py show      # 看标称 → 有效黑边、比例、来源
+python scripts/print_compensation.py export --out manifest/registry_effective.json
+python scripts/print_compensation.py clear     # 清空补偿，恢复标称尺寸
+```
+
+- 也可以直接给比例：`--a3-scale 0.9925 --a4-single-scale 0.994286`。
+- 网页计算器（不想跑命令时）：<https://deeps-touch.github.io/apriltag-print-pack/compensation.html>。填入实测值后可以下载 `print_compensation.json`，也可以复制一段“发给 AI 的话”。
+- 计算：`比例 = 实测黑边 ÷ 标称黑边`；`有效黑边 = 标称黑边 × 比例`。白边、页内排版也按同一比例缩放。
+
+**“写没写”怎么决定用不用：**
+
+| 状态 | 行为 |
+|---|---|
+| `manifest/print_compensation.json` 不存在 | 按标称尺寸（A3 200 / A4 单码 140 / A4 小码 40 mm），等于没有补偿 |
+| 文件存在但 `"enabled": false`（仓库默认） | 按标称尺寸 |
+| 文件存在且启用（`set` 命令会写入 `enabled: true`） | **默认自动生效**：`tag_detect_image.py`、`lookup.py`、`print_compensation.py` 都按有效尺寸输出 |
+| 想临时忽略 | 调用方加 `--no-compensation`（`tag_detect_image.py`），或 `print_compensation.py clear` |
+
+**优先级：** `tag_overrides[Tag ID]` > `group_overrides[分组]` > `paper[纸张]` > 1.0。例如整批 A4 偏小、但 A4 拼版页偏得更厉害，可以单独给 `A4小码` 一个覆盖值。
+
+```json
+{
+  "schema": "print_compensation/v1",
+  "enabled": true,
+  "paper": {
+    "A3": { "scale": 0.9925, "source": "nominal 200 mm -> measured 198.5 mm" },
+    "A4": { "scale": 0.994286, "source": "nominal 140 mm -> measured 139.2 mm" }
+  },
+  "group_overrides": {
+    "A4小码": { "scale": 0.9925, "source": "nominal 40 mm -> measured 39.7 mm" }
+  },
+  "tag_overrides": {}
+}
+```
+
+**`tag_detect_image.py` 会自动把补偿写进结果：**
+
+- 每个 Tag 仍保留 `nominal_black_mm`（标称值），同时输出 `black_mm`（**有效印刷尺寸**）、`black_w_mm` / `black_h_mm`、`quiet_mm`、`scale_x` / `scale_y`、`compensation_applied`、`compensation_source`。
+- 顶层 `compensation` 记录当前配置状态、来源、纸张/分组覆盖。
+- **下游算位姿 / 尺度时用 `black_mm`（或 `black_w_mm` / `black_h_mm`）**；不要再用标称值。若 `compensation_applied: false`，`black_mm` 就是标称值，行为与以前完全一样。
+- 例：`A3-01` 标称 200 mm、实测 198.5 mm（×0.9925）→ JSON 里 `nominal_black_mm: 200.0`、`black_mm: 198.5`、`scale_x: 0.9925`、`compensation_applied: true`。
+
+**非等比 / 单张异常：**
+
+- 如果宽高不一样：在对应 section 用 `"sx": 0.992, "sy": 0.995`（x=宽，y=高）。注意此时 Tag 在物理上不再是正方形，严格位姿解算需要分别用 `black_w_mm` / `black_h_mm`；差得多（> 0.3–0.4 mm）优先重印。
+- 单张异常（例如 `A3-07 / ID 006` 黑边 197.8 × 198.3 mm，而整批是 198.5）：在 `tag_overrides` 里用字符串 Tag ID 做 key：
+  ```json
+  "tag_overrides": { "6": { "sx": 0.989, "sy": 0.9915 } }
+  ```
+
+**边界：**
+
+- 偏差 ≤ 1%：直接补偿；1–2%：可以补偿，但建议检查是不是开了“适应页面”；> 2%：优先重印，不要用补偿硬拉。
+- **位置/间距是实测物理量，不要乘打印比例。** 例如你量出 A3-01 与 A3-02 中心距 1850 mm，就是 1850 mm；打印比例只用于 Tag 自身黑边/白边。
+- 如果是重建结果整体尺度差 1%（纯全局缩放），可以让 AI 对模型/点云乘一个全局 scale；局部漂移、墙面不平、镜头畸变不能靠这个解决。
 
 ---
 
@@ -351,21 +437,39 @@ example_warm_camera      ΔE76 7.752 -> 0.280
 2. 问清楚（若用户未说明）：
    - 图片属于 **Tag 场景** 还是 **色板校色**，还是两者都有；
    - 色板图对应的 `device` 标签（相机 + 镜头/模式），以及哪台是参考设备；
-   - 这些图是否已经用同一套导出流程（JPEG/PNG/RAW 解码）导出。
+   - 这些图是否已经用同一套导出流程（JPEG/PNG/RAW 解码）导出；
+   - **打印是否有整批缩放**：用户可能会说“A3 黑边标称 200 mm，实际 198.5 mm”。先看 `manifest/print_compensation.json` 是否已经启用；如果用户给了新的标称/实测值，用 §6.2 的脚本写入，不要让用户自己心算比例。
 3. 不要把色板锚点 ID 500–531 当成场景 Tag；不要把不同实体色板的采样放进同一组 CCM。
 
-### 6.2 Tag 图
+### 6.2 打印尺寸补偿（先于 Tag 检测处理）
+
+如果用户给了“标称黑边 → 实测黑边”：
+
+```bash
+# 单位 mm，实测的是黑色码区，不含白边；只填用户量过的类型
+python scripts/print_compensation.py set --a3-actual 198.5 --a4-single-actual 139.2
+python scripts/print_compensation.py show
+```
+
+- `actual` 是实测黑边长度（mm）：A3 标称 200、A4 单码 140、A4 小码 40；**不是整张纸、不是含白边的外框**。
+- A4 小码未单独给实测值时，会沿用 A4 纸比例；如果用户说小码也量了、数值不同，再加 `--a4-small-actual`。
+- 偏差 > 2% 时提醒用户优先检查打印设置/重印；不要用补偿掩盖 5% 以上的错误。
+- 宽高不等 / 单张异常：让用户分别给宽高，手工写 `sx`/`sy` 或 `tag_overrides`；提醒此时 Tag 物理上不再正方形，严格位姿解算要用 `black_w_mm` / `black_h_mm`，差得多建议重印。
+- 写入后，`tag_detect_image.py` 会自动读取 `manifest/print_compensation.json` 并把每个场景 Tag 的 `black_mm` 换成有效尺寸；如果文件不存在或 `enabled:false`，就按标称尺寸，不要自行假设缩放。
+- 规则：**只缩放打印出来的物理尺寸**（Tag 黑边、白边、页内排版、色板锚点边长）；墙面实测位置/中心距不乘这个比例；颜色不变；色板采样不需要补偿。详见 §2.8。
+
+### 6.3 Tag 图
 
 ```bash
 python scripts/tag_detect_image.py <image> --out <out.json> --debug <debug.jpg>
 ```
 
-- 检查输出：`count`、`scene_count`、`anchor_count`、`unknown_count`。
-- 用 `lookup.py <code>` 交叉核对不熟悉的编号；用 `tag_id` 在 `registry.json` 中查 `black_mm`。
-- 回报给用户：检测到哪些 ID、对应哪张纸/角色、各自黑边多少、是否混入色板锚点、哪些未知 ID。
+- 检查输出：`count`、`scene_count`、`anchor_count`、`unknown_count`、`compensation.enabled`。
+- 用 `lookup.py <code>` 交叉核对不熟悉的编号；用 `tag_id` 在 `registry.json` 中查标称尺寸；**下游用检测 JSON 里的 `black_mm`（有效值）**，不要回退到标称值；有补偿时看 `compensation_applied` / `scale_x` / `scale_y`。
+- 回报给用户：检测到哪些 ID、对应哪张纸/角色、各自黑边（标称 → 有效）、是否混入色板锚点、哪些未知 ID。
 - 不要从缩略图或文件名猜 ID；以检测 JSON 为准。`estimate_tag_pose=True` 或 PnP 需要相机内参，若用户没给内参，只报 2D 检测与 ID 映射，不要编造 3D 位姿。
 
-### 6.3 色板图
+### 6.4 色板图
 
 ```bash
 python scripts/colorcal_sample.py <image> --device "<device>" --out samples/<device>.json --debug samples/<device>_debug.jpg
@@ -378,18 +482,20 @@ python scripts/fit_color_correction.py samples/ --out-dir calibrated/ --target f
 - 交付文件：每设备的 `*_ccm.json` / `*_ccm.cube`、`fit_summary.json`，并说明 `target=first` 时哪台是参考设备、`.cube` 的输入输出是 sRGB 编码。
 - 如果用户要的是“绝对色准/印刷色准”，明确说明这套打印色板只能做相对一致性，建议另购出厂标定的 ColorChecker。
 
-### 6.4 绝不允许
+### 6.5 绝不允许
 
 - 编造未检测到的 Tag ID、位姿、色块测量值或校准指标。
 - 修改 `manifest/` 里的几何去“适配”错误的照片；应重拍或重新打印。
 - 把 A3/A4 混用时只用一个 `tag_size`。
+- 把打印缩放比例乘到墙面实测距离/坐标上，或反过来用标称尺寸覆盖实测黑边。
 - 把色板图混进 3DGS 训练集，或把锚点 500+ 写进场景坐标表。
 - 宣称打印色板有“绝对色准”。
 
-### 6.5 最小验收清单
+### 6.6 最小验收清单
 
-- [ ] 照片里的 Tag 均来自检测输出；ID → 纸页 → 角色 → `black_mm` 映射完成。
-- [ ] 场景 Tag 不含 500–531；混用尺寸时逐 ID 使用 200 / 140 / 40 mm。
+- [ ] 若用户给了标称/实测黑边：`print_compensation.py show` 的比例与有效黑边正确；超过 2% 已提醒重印。
+- [ ] 照片里的 Tag 均来自检测输出；ID → 纸页 → 角色 → `black_mm` 映射完成，且 `black_mm` 是有效值（`nominal_black_mm` 仅作对照）。
+- [ ] 场景 Tag 不含 500–531；混用尺寸时逐 ID 使用各自有效黑边（标称 200 / 140 / 40 mm × 对应比例）。
 - [ ] 色板：4 个锚点都检出、`board_id` 明确、42 个色块采样成功。
 - [ ] 拟合：`fit_summary.json` 有 before/after，且 `after` 合理下降。
 - [ ] 交付：JSON/CCM/LUT 文件路径 + 指标 + 局限说明（相对校准、非绝对色准）。
@@ -398,5 +504,5 @@ python scripts/fit_color_correction.py samples/ --out-dir calibrated/ --target f
 
 ## 7. 验证边界
 
-- 已验证：PDF 页面尺寸；90 页 / 224 次 Tag 检出（pupil-apriltags + OpenCV 双解码）；192 场景 ID + 32 锚点唯一；渲染图色板 42/42 采样；合成双设备 CCM 拟合；网页端筛选/合并/ZIP。
+- 已验证：PDF 页面尺寸；90 页 / 224 次 Tag 检出（pupil-apriltags + OpenCV 双解码）；192 场景 ID + 32 锚点唯一；渲染图色板 42/42 采样；合成双设备 CCM 拟合；网页端筛选/合并/ZIP；**打印补偿链路**：设置 A3 实际 198.5 mm 后，`tag_detect_image.py` 输出 `black_mm 198.5 / nominal 200 / ×0.9925`；`lookup.py` 显示 `200 → 198.5 mm`；`clear` 后恢复 200 mm。网页计算器与生成的 JSON 已对照脚本验证。
 - 未验证：实际打印机的缩放与色差、纸张平整度、实际拍摄光照、贴墙后的识别距离、3DGS 最终重建质量。**任何一步出问题，先量 100 mm 尺和黑边，再查拍摄与输入。**

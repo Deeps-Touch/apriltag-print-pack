@@ -1,0 +1,31 @@
+{
+  "schema": "print_compensation/v1",
+  "enabled": true,
+  "note": "example: A3 200->198.5, A4 single 140->139.2, A4 small 40->39.7 mm",
+  "paper": {
+    "A3": {
+      "scale": 0.9925,
+      "sx": 0.9925,
+      "sy": 0.9925,
+      "source": "nominal 200 mm -> measured 198.5 mm",
+      "updated_at": "2026-12-24T17:16:14"
+    },
+    "A4": {
+      "scale": 0.99428571,
+      "sx": 0.99428571,
+      "sy": 0.99428571,
+      "source": "nominal 140 mm -> measured 139.2 mm",
+      "updated_at": "2026-12-24T17:16:14"
+    }
+  },
+  "group_overrides": {
+    "A4小码": {
+      "scale": 0.9925,
+      "sx": 0.9925,
+      "sy": 0.9925,
+      "source": "nominal 40 mm -> measured 39.7 mm",
+      "updated_at": "2026-12-24T17:16:14"
+    }
+  },
+  "tag_overrides": {}
+}

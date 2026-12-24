@@ -1,0 +1,109 @@
+{
+  "source_image": "examples\\tag\\example_tag_A3-01.jpg",
+  "generated_at": "2026-12-24T17:17:55",
+  "image_size_px": [
+    1170,
+    1654
+  ],
+  "family": "tag36h11",
+  "count": 1,
+  "scene_count": 1,
+  "anchor_count": 0,
+  "unknown_count": 0,
+  "compensation": {
+    "schema": "print_compensation/v1",
+    "enabled": true,
+    "source": "examples/compensation/example_print_compensation.json",
+    "note": "example: A3 200->198.5, A4 single 140->139.2, A4 small 40->39.7 mm",
+    "paper": {
+      "A3": {
+        "scale": 0.9925,
+        "sx": 0.9925,
+        "sy": 0.9925,
+        "source": "nominal 200 mm -> measured 198.5 mm",
+        "updated_at": "2026-12-24T17:16:14"
+      },
+      "A4": {
+        "scale": 0.99428571,
+        "sx": 0.99428571,
+        "sy": 0.99428571,
+        "source": "nominal 140 mm -> measured 139.2 mm",
+        "updated_at": "2026-12-24T17:16:14"
+      }
+    },
+    "group_overrides": {
+      "A4小码": {
+        "scale": 0.9925,
+        "sx": 0.9925,
+        "sy": 0.9925,
+        "source": "nominal 40 mm -> measured 39.7 mm",
+        "updated_at": "2026-12-24T17:16:14"
+      }
+    },
+    "tag_overrides": {}
+  },
+  "notes": [
+    "2D corners only; use black_mm (effective printed size) + camera intrinsics for pose/scale.",
+    "black_mm = effective size after print compensation; nominal_black_mm keeps the design value.",
+    "If print_compensation is enabled, black_mm already includes the batch scale (check compensation_applied / scale_x / scale_y).",
+    "colorcal_anchor IDs (500-531) are for colour boards only; never add them to the scene coordinate table.",
+    "For A3/A4 mixed scenes use each tag's own black_mm (nominal 200 / 140 / 40 mm)."
+  ],
+  "tags": [
+    {
+      "tag_id": 0,
+      "family": "tag36h11",
+      "role": "scene",
+      "mapped": true,
+      "center_px": [
+        584.56,
+        747.84
+      ],
+      "corners_px": [
+        [
+          978.11,
+          354.11
+        ],
+        [
+          190.84,
+          354.07
+        ],
+        [
+          190.84,
+          1141.59
+        ],
+        [
+          978.45,
+          1141.59
+        ]
+      ],
+      "bbox_px": [
+        190.84,
+        354.07,
+        978.45,
+        1141.59
+      ],
+      "hamming": 0,
+      "decision_margin": 104.94,
+      "black_mm": 198.5,
+      "nominal_black_mm": 200.0,
+      "black_w_mm": 198.5,
+      "black_h_mm": 198.5,
+      "quiet_mm": 24.8125,
+      "nominal_quiet_mm": 25.0,
+      "scale_x": 0.9925,
+      "scale_y": 0.9925,
+      "compensation_applied": true,
+      "compensation_source": "paper:A3",
+      "code": "A3-01",
+      "sub_code": "A3-01",
+      "character": "丰川祥子",
+      "call": "小祥",
+      "work": "BanG Dream! Ave Mujica",
+      "board_id": null,
+      "anisotropic": false,
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 1
+    }
+  ]
+}

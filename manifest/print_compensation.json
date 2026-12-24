@@ -1,0 +1,8 @@
+{
+  "schema": "print_compensation/v1",
+  "enabled": false,
+  "note": "默认不启用。整批打印偏大/偏小时，用 scripts/print_compensation.py set ... 写入实际黑边；启用后工具会自动使用 effective 尺寸。",
+  "paper": {},
+  "group_overrides": {},
+  "tag_overrides": {}
+}

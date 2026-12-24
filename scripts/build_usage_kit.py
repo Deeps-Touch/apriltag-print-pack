@@ -32,7 +32,9 @@ FILES = [
     ("AI_PROMPT.md", "AI_PROMPT.md"),
     ("manifest/registry.json", "manifest/registry.json"),
     ("manifest/colorcal_manifest.json", "manifest/colorcal_manifest.json"),
+    ("manifest/print_compensation.json", "manifest/print_compensation.json"),
     ("manifest/scene_tags.csv", "manifest/scene_tags.csv"),
+    ("scripts/print_compensation.py", "scripts/print_compensation.py"),
     ("scripts/colorcal_sample.py", "scripts/colorcal_sample.py"),
     ("scripts/fit_color_correction.py", "scripts/fit_color_correction.py"),
     ("scripts/tag_detect_image.py", "scripts/tag_detect_image.py"),
@@ -40,6 +42,7 @@ FILES = [
     ("scripts/requirements.txt", "scripts/requirements.txt"),
     ("verify/colorcal_selftest_summary.txt", "verify/colorcal_selftest_summary.txt"),
     ("verify/fit_selftest_summary.txt", "verify/fit_selftest_summary.txt"),
+    ("verify/compensation_selftest_summary.txt", "verify/compensation_selftest_summary.txt"),
 ]
 
 
@@ -54,7 +57,7 @@ def main():
         dst = BUILD / dst_rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dst)
-    for sub in ("tag", "colorcal"):
+    for sub in ("tag", "colorcal", "compensation"):
         shutil.copytree(BASE / "examples" / sub, BUILD / "examples" / sub)
     version = """AprilTag + ColorCal Usage Kit
 version : 2026-12-24

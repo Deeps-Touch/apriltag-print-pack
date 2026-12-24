@@ -23,6 +23,8 @@ import cv2
 import numpy as np
 from pupil_apriltags import Detector
 
+import print_compensation as pc
+
 BASE = Path(__file__).resolve().parent.parent
 REGISTRY = BASE / "manifest" / "registry.json"
 COLORCAL = BASE / "manifest" / "colorcal_manifest.json"
@@ -35,7 +37,8 @@ def build_maps():
     anchors = {}
     for b in colorcal["boards"]:
         for a in b["anchors"]:
-            anchors[int(a["tag_id"])] = {"board_id": b["board_id"], "format": b["format"], "role": a["role"]}
+            anchors[int(a["tag_id"])] = {"board_id": b["board_id"], "format": b["format"], "role": a["role"],
+                                         "anchor_black_mm": float(b["anchor_black_mm"])}
     return tags, anchors
 
 
@@ -49,7 +52,15 @@ def main():
     ap.add_argument("--out", default="", help="output JSON (default: <image>_tags.json)")
     ap.add_argument("--debug", default="", help="optional annotated image")
     ap.add_argument("--quad-decimate", type=float, default=1.0, help="pupil detector quad_decimate (default 1.0)")
+    ap.add_argument("--compensation", default=None, help="print compensation JSON (default: manifest/print_compensation.json if present)")
+    ap.add_argument("--no-compensation", action="store_true", help="ignore print compensation and use nominal sizes")
     args = ap.parse_args()
+
+    if args.no_compensation:
+        comp_cfg, comp_path = pc.identity_config(), None
+    else:
+        comp_cfg, comp_path = pc.load_config(args.compensation or None)
+    comp_summary = pc.summary(comp_cfg, comp_path)
 
     img_path = Path(args.image)
     img = cv2.imdecode(np.fromfile(str(img_path), dtype=np.uint8), cv2.IMREAD_COLOR)
@@ -79,6 +90,15 @@ def main():
             "hamming": int(getattr(r, "hamming", 0)),
             "decision_margin": round(float(getattr(r, "decision_margin", 0.0)), 2),
             "black_mm": None,
+            "nominal_black_mm": None,
+            "black_w_mm": None,
+            "black_h_mm": None,
+            "quiet_mm": None,
+            "nominal_quiet_mm": None,
+            "scale_x": 1.0,
+            "scale_y": 1.0,
+            "compensation_applied": False,
+            "compensation_source": "unknown",
             "code": None,
             "sub_code": None,
             "character": None,
@@ -88,6 +108,7 @@ def main():
         }
         if tid in tags_map:
             t = tags_map[tid]
+            dims = pc.effective_dims(t, comp_cfg)
             rec.update({
                 "role": "scene",
                 "mapped": True,
@@ -96,8 +117,18 @@ def main():
                 "character": t["character"]["name"],
                 "call": t["character"]["call"],
                 "work": t["character"]["work"],
-                "black_mm": t["black_mm"],
-                "quiet_mm": t["quiet_mm"],
+                # black_mm / quiet_mm are EFFECTIVE printed sizes (compensation applied if enabled).
+                "black_mm": dims["black_mm"],
+                "black_w_mm": dims["black_w_mm"],
+                "black_h_mm": dims["black_h_mm"],
+                "quiet_mm": dims["quiet_mm"],
+                "nominal_black_mm": dims["nominal_black_mm"],
+                "nominal_quiet_mm": dims["nominal_quiet_mm"],
+                "scale_x": dims["scale_x"],
+                "scale_y": dims["scale_y"],
+                "compensation_applied": dims["compensation_applied"],
+                "compensation_source": dims["source_level"],
+                "anisotropic": dims["anisotropic"],
                 "pdf_file": t["pdf_file"],
                 "pdf_page": t["pdf_page"],
             })
@@ -106,8 +137,13 @@ def main():
             label = f"ID {tid:03d}  {t['page_code']}"
         elif tid in anchor_map:
             a = anchor_map[tid]
+            dims = pc.effective_for_nominal(a["anchor_black_mm"], 0.0, paper=a["format"], tag_id=tid, cfg=comp_cfg)
             rec.update({"role": "colorcal_anchor", "mapped": True, "board_id": a["board_id"],
-                        "anchor_role": a["role"], "code": a["board_id"], "sub_code": a["board_id"]})
+                        "anchor_role": a["role"], "code": a["board_id"], "sub_code": a["board_id"],
+                        "nominal_black_mm": dims["nominal_black_mm"], "black_mm": dims["black_mm"],
+                        "black_w_mm": dims["black_w_mm"], "black_h_mm": dims["black_h_mm"],
+                        "scale_x": dims["scale_x"], "scale_y": dims["scale_y"],
+                        "compensation_applied": dims["compensation_applied"], "compensation_source": dims["source_level"]})
             color = (220, 120, 0)
             label = f"ID {tid} {a['board_id']} anchor"
         else:
@@ -131,10 +167,13 @@ def main():
         "image_size_px": [int(img.shape[1]), int(img.shape[0])],
         "family": "tag36h11",
         "count": len(records), "scene_count": scene_n, "anchor_count": anchor_n, "unknown_count": unknown_n,
+        "compensation": comp_summary,
         "notes": [
-            "2D corners only; use black_mm + camera intrinsics for pose/scale.",
+            "2D corners only; use black_mm (effective printed size) + camera intrinsics for pose/scale.",
+            "black_mm = effective size after print compensation; nominal_black_mm keeps the design value.",
+            "If print_compensation is enabled, black_mm already includes the batch scale (check compensation_applied / scale_x / scale_y).",
             "colorcal_anchor IDs (500-531) are for colour boards only; never add them to the scene coordinate table.",
-            "For A3/A4 mixed scenes use each tag's own black_mm (200 / 140 / 40 mm).",
+            "For A3/A4 mixed scenes use each tag's own black_mm (nominal 200 / 140 / 40 mm).",
         ],
         "tags": records,
     }
@@ -145,10 +184,18 @@ def main():
 
     print(f"图片：{img_path}  ({img.shape[1]}×{img.shape[0]})")
     print(f"检测到 {len(records)} 个 tag36h11：场景 {scene_n} · 色板锚点 {anchor_n} · 未知 {unknown_n}")
+    if comp_summary["enabled"]:
+        print(f"打印补偿：已启用（{comp_path or 'built-in config'}）")
+    else:
+        print("打印补偿：未启用（按标称尺寸）")
     print("-" * 78)
     for x in records:
         if x["role"] == "scene":
-            print(f"ID {x['tag_id']:03d}  {x['sub_code']:<12}  {x['character']}（{x['call']}）  黑边 {x['black_mm']:g} mm  中心 ({x['center_px'][0]:.0f}, {x['center_px'][1]:.0f})")
+            if x["compensation_applied"]:
+                size_txt = f"黑边 {x['nominal_black_mm']:g} → {x['black_mm']:g} mm（×{x['scale_x']:.5f}）"
+            else:
+                size_txt = f"黑边 {x['black_mm']:g} mm"
+            print(f"ID {x['tag_id']:03d}  {x['sub_code']:<12}  {x['character']}（{x['call']}）  {size_txt}  中心 ({x['center_px'][0]:.0f}, {x['center_px'][1]:.0f})")
         elif x["role"] == "colorcal_anchor":
             print(f"ID {x['tag_id']:03d}  {x['board_id']} 锚点 {x['anchor_role']}（色板用，不要录入场景坐标表）")
         else:
