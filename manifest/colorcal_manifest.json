@@ -1,0 +1,7140 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-24T15:31:48",
+  "family": "tag36h11",
+  "coordinate_system": "millimetres, origin = top-left of page, x right, y down",
+  "sampling": {
+    "sample_fraction": 0.5,
+    "note": "median RGB over the central 50% x 50% of each patch"
+  },
+  "boards": [
+    {
+      "board_id": "CC-A3-01",
+      "format": "A3",
+      "kind": "master",
+      "page_file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 1,
+      "page_size_mm": [
+        297.0,
+        420.0
+      ],
+      "anchor_black_mm": 32.0,
+      "anchor_quiet_mm": 4.0,
+      "anchors": [
+        {
+          "role": "TL",
+          "tag_id": 500,
+          "center_mm": [
+            30.0,
+            30.0
+          ]
+        },
+        {
+          "role": "TR",
+          "tag_id": 501,
+          "center_mm": [
+            267.0,
+            30.0
+          ]
+        },
+        {
+          "role": "BR",
+          "tag_id": 502,
+          "center_mm": [
+            267.0,
+            390.0
+          ]
+        },
+        {
+          "role": "BL",
+          "tag_id": 503,
+          "center_mm": [
+            30.0,
+            390.0
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            115,
+            82,
+            68
+          ],
+          "hex": "#735244"
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            194,
+            150,
+            130
+          ],
+          "hex": "#C29682"
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            98,
+            122,
+            157
+          ],
+          "hex": "#627A9D"
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            87,
+            108,
+            67
+          ],
+          "hex": "#576C43"
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            133,
+            128,
+            177
+          ],
+          "hex": "#8580B1"
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            103,
+            189,
+            170
+          ],
+          "hex": "#67BDAA"
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            214,
+            126,
+            44
+          ],
+          "hex": "#D67E2C"
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            80,
+            91,
+            166
+          ],
+          "hex": "#505BA6"
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            193,
+            90,
+            99
+          ],
+          "hex": "#C15A63"
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            94,
+            60,
+            108
+          ],
+          "hex": "#5E3C6C"
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            157,
+            188,
+            64
+          ],
+          "hex": "#9DBC40"
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            224,
+            163,
+            46
+          ],
+          "hex": "#E0A32E"
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            56,
+            61,
+            150
+          ],
+          "hex": "#383D96"
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            70,
+            148,
+            73
+          ],
+          "hex": "#469449"
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            175,
+            54,
+            60
+          ],
+          "hex": "#AF363C"
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            231,
+            199,
+            31
+          ],
+          "hex": "#E7C71F"
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            187,
+            86,
+            149
+          ],
+          "hex": "#BB5695"
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            8,
+            133,
+            161
+          ],
+          "hex": "#0885A1"
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            243,
+            243,
+            242
+          ],
+          "hex": "#F3F3F2"
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            200,
+            200,
+            200
+          ],
+          "hex": "#C8C8C8"
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            160,
+            160,
+            160
+          ],
+          "hex": "#A0A0A0"
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            122,
+            122,
+            121
+          ],
+          "hex": "#7A7A79"
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            85,
+            85,
+            85
+          ],
+          "hex": "#555555"
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            52,
+            52,
+            52
+          ],
+          "hex": "#343434"
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "center_mm": [
+            27.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            242,
+            242,
+            242
+          ],
+          "hex": "#F2F2F2"
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "center_mm": [
+            49.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            222,
+            222,
+            222
+          ],
+          "hex": "#DEDEDE"
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "center_mm": [
+            71.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            201,
+            201,
+            201
+          ],
+          "hex": "#C9C9C9"
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "center_mm": [
+            93.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            181,
+            181,
+            181
+          ],
+          "hex": "#B5B5B5"
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "center_mm": [
+            115.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            158,
+            158,
+            158
+          ],
+          "hex": "#9E9E9E"
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "center_mm": [
+            137.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            138,
+            138,
+            138
+          ],
+          "hex": "#8A8A8A"
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "center_mm": [
+            159.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            117,
+            117,
+            117
+          ],
+          "hex": "#757575"
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "center_mm": [
+            181.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            97,
+            97,
+            97
+          ],
+          "hex": "#616161"
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "center_mm": [
+            203.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            74,
+            74,
+            74
+          ],
+          "hex": "#4A4A4A"
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "center_mm": [
+            225.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            54,
+            54,
+            54
+          ],
+          "hex": "#363636"
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "center_mm": [
+            247.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            33,
+            33,
+            33
+          ],
+          "hex": "#212121"
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "center_mm": [
+            269.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            13,
+            13,
+            13
+          ],
+          "hex": "#0D0D0D"
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "center_mm": [
+            33.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            220,
+            32,
+            38
+          ],
+          "hex": "#DC2026"
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "center_mm": [
+            79.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            24,
+            158,
+            72
+          ],
+          "hex": "#189E48"
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "center_mm": [
+            125.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            32,
+            74,
+            198
+          ],
+          "hex": "#204AC6"
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "center_mm": [
+            171.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            246,
+            214,
+            40
+          ],
+          "hex": "#F6D628"
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "center_mm": [
+            217.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            0,
+            168,
+            208
+          ],
+          "hex": "#00A8D0"
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "center_mm": [
+            263.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            208,
+            42,
+            142
+          ],
+          "hex": "#D02A8E"
+        }
+      ],
+      "title": "A3 主色板 01 / 03",
+      "subtitle": "4 锚点 · 24 色 · 12 灰阶 · 6 饱和色"
+    },
+    {
+      "board_id": "CC-A3-02",
+      "format": "A3",
+      "kind": "master",
+      "page_file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 2,
+      "page_size_mm": [
+        297.0,
+        420.0
+      ],
+      "anchor_black_mm": 32.0,
+      "anchor_quiet_mm": 4.0,
+      "anchors": [
+        {
+          "role": "TL",
+          "tag_id": 504,
+          "center_mm": [
+            30.0,
+            30.0
+          ]
+        },
+        {
+          "role": "TR",
+          "tag_id": 505,
+          "center_mm": [
+            267.0,
+            30.0
+          ]
+        },
+        {
+          "role": "BR",
+          "tag_id": 506,
+          "center_mm": [
+            267.0,
+            390.0
+          ]
+        },
+        {
+          "role": "BL",
+          "tag_id": 507,
+          "center_mm": [
+            30.0,
+            390.0
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            115,
+            82,
+            68
+          ],
+          "hex": "#735244"
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            194,
+            150,
+            130
+          ],
+          "hex": "#C29682"
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            98,
+            122,
+            157
+          ],
+          "hex": "#627A9D"
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            87,
+            108,
+            67
+          ],
+          "hex": "#576C43"
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            133,
+            128,
+            177
+          ],
+          "hex": "#8580B1"
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            103,
+            189,
+            170
+          ],
+          "hex": "#67BDAA"
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            214,
+            126,
+            44
+          ],
+          "hex": "#D67E2C"
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            80,
+            91,
+            166
+          ],
+          "hex": "#505BA6"
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            193,
+            90,
+            99
+          ],
+          "hex": "#C15A63"
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            94,
+            60,
+            108
+          ],
+          "hex": "#5E3C6C"
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            157,
+            188,
+            64
+          ],
+          "hex": "#9DBC40"
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            224,
+            163,
+            46
+          ],
+          "hex": "#E0A32E"
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            56,
+            61,
+            150
+          ],
+          "hex": "#383D96"
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            70,
+            148,
+            73
+          ],
+          "hex": "#469449"
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            175,
+            54,
+            60
+          ],
+          "hex": "#AF363C"
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            231,
+            199,
+            31
+          ],
+          "hex": "#E7C71F"
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            187,
+            86,
+            149
+          ],
+          "hex": "#BB5695"
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            8,
+            133,
+            161
+          ],
+          "hex": "#0885A1"
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            243,
+            243,
+            242
+          ],
+          "hex": "#F3F3F2"
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            200,
+            200,
+            200
+          ],
+          "hex": "#C8C8C8"
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            160,
+            160,
+            160
+          ],
+          "hex": "#A0A0A0"
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            122,
+            122,
+            121
+          ],
+          "hex": "#7A7A79"
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            85,
+            85,
+            85
+          ],
+          "hex": "#555555"
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            52,
+            52,
+            52
+          ],
+          "hex": "#343434"
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "center_mm": [
+            27.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            242,
+            242,
+            242
+          ],
+          "hex": "#F2F2F2"
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "center_mm": [
+            49.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            222,
+            222,
+            222
+          ],
+          "hex": "#DEDEDE"
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "center_mm": [
+            71.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            201,
+            201,
+            201
+          ],
+          "hex": "#C9C9C9"
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "center_mm": [
+            93.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            181,
+            181,
+            181
+          ],
+          "hex": "#B5B5B5"
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "center_mm": [
+            115.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            158,
+            158,
+            158
+          ],
+          "hex": "#9E9E9E"
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "center_mm": [
+            137.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            138,
+            138,
+            138
+          ],
+          "hex": "#8A8A8A"
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "center_mm": [
+            159.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            117,
+            117,
+            117
+          ],
+          "hex": "#757575"
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "center_mm": [
+            181.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            97,
+            97,
+            97
+          ],
+          "hex": "#616161"
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "center_mm": [
+            203.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            74,
+            74,
+            74
+          ],
+          "hex": "#4A4A4A"
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "center_mm": [
+            225.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            54,
+            54,
+            54
+          ],
+          "hex": "#363636"
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "center_mm": [
+            247.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            33,
+            33,
+            33
+          ],
+          "hex": "#212121"
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "center_mm": [
+            269.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            13,
+            13,
+            13
+          ],
+          "hex": "#0D0D0D"
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "center_mm": [
+            33.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            220,
+            32,
+            38
+          ],
+          "hex": "#DC2026"
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "center_mm": [
+            79.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            24,
+            158,
+            72
+          ],
+          "hex": "#189E48"
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "center_mm": [
+            125.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            32,
+            74,
+            198
+          ],
+          "hex": "#204AC6"
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "center_mm": [
+            171.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            246,
+            214,
+            40
+          ],
+          "hex": "#F6D628"
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "center_mm": [
+            217.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            0,
+            168,
+            208
+          ],
+          "hex": "#00A8D0"
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "center_mm": [
+            263.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            208,
+            42,
+            142
+          ],
+          "hex": "#D02A8E"
+        }
+      ],
+      "title": "A3 主色板 02 / 03",
+      "subtitle": "4 锚点 · 24 色 · 12 灰阶 · 6 饱和色"
+    },
+    {
+      "board_id": "CC-A3-03",
+      "format": "A3",
+      "kind": "master",
+      "page_file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 3,
+      "page_size_mm": [
+        297.0,
+        420.0
+      ],
+      "anchor_black_mm": 32.0,
+      "anchor_quiet_mm": 4.0,
+      "anchors": [
+        {
+          "role": "TL",
+          "tag_id": 508,
+          "center_mm": [
+            30.0,
+            30.0
+          ]
+        },
+        {
+          "role": "TR",
+          "tag_id": 509,
+          "center_mm": [
+            267.0,
+            30.0
+          ]
+        },
+        {
+          "role": "BR",
+          "tag_id": 510,
+          "center_mm": [
+            267.0,
+            390.0
+          ]
+        },
+        {
+          "role": "BL",
+          "tag_id": 511,
+          "center_mm": [
+            30.0,
+            390.0
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            115,
+            82,
+            68
+          ],
+          "hex": "#735244"
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            194,
+            150,
+            130
+          ],
+          "hex": "#C29682"
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            98,
+            122,
+            157
+          ],
+          "hex": "#627A9D"
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            87,
+            108,
+            67
+          ],
+          "hex": "#576C43"
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            133,
+            128,
+            177
+          ],
+          "hex": "#8580B1"
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            103,
+            189,
+            170
+          ],
+          "hex": "#67BDAA"
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            214,
+            126,
+            44
+          ],
+          "hex": "#D67E2C"
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            80,
+            91,
+            166
+          ],
+          "hex": "#505BA6"
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            193,
+            90,
+            99
+          ],
+          "hex": "#C15A63"
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            94,
+            60,
+            108
+          ],
+          "hex": "#5E3C6C"
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            157,
+            188,
+            64
+          ],
+          "hex": "#9DBC40"
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            224,
+            163,
+            46
+          ],
+          "hex": "#E0A32E"
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            56,
+            61,
+            150
+          ],
+          "hex": "#383D96"
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            70,
+            148,
+            73
+          ],
+          "hex": "#469449"
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            175,
+            54,
+            60
+          ],
+          "hex": "#AF363C"
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            231,
+            199,
+            31
+          ],
+          "hex": "#E7C71F"
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            187,
+            86,
+            149
+          ],
+          "hex": "#BB5695"
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            8,
+            133,
+            161
+          ],
+          "hex": "#0885A1"
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "center_mm": [
+            33.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            243,
+            243,
+            242
+          ],
+          "hex": "#F3F3F2"
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "center_mm": [
+            79.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            200,
+            200,
+            200
+          ],
+          "hex": "#C8C8C8"
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "center_mm": [
+            125.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            160,
+            160,
+            160
+          ],
+          "hex": "#A0A0A0"
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "center_mm": [
+            171.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            122,
+            122,
+            121
+          ],
+          "hex": "#7A7A79"
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "center_mm": [
+            217.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            85,
+            85,
+            85
+          ],
+          "hex": "#555555"
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "center_mm": [
+            263.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            52,
+            52,
+            52
+          ],
+          "hex": "#343434"
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "center_mm": [
+            27.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            242,
+            242,
+            242
+          ],
+          "hex": "#F2F2F2"
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "center_mm": [
+            49.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            222,
+            222,
+            222
+          ],
+          "hex": "#DEDEDE"
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "center_mm": [
+            71.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            201,
+            201,
+            201
+          ],
+          "hex": "#C9C9C9"
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "center_mm": [
+            93.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            181,
+            181,
+            181
+          ],
+          "hex": "#B5B5B5"
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "center_mm": [
+            115.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            158,
+            158,
+            158
+          ],
+          "hex": "#9E9E9E"
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "center_mm": [
+            137.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            138,
+            138,
+            138
+          ],
+          "hex": "#8A8A8A"
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "center_mm": [
+            159.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            117,
+            117,
+            117
+          ],
+          "hex": "#757575"
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "center_mm": [
+            181.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            97,
+            97,
+            97
+          ],
+          "hex": "#616161"
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "center_mm": [
+            203.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            74,
+            74,
+            74
+          ],
+          "hex": "#4A4A4A"
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "center_mm": [
+            225.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            54,
+            54,
+            54
+          ],
+          "hex": "#363636"
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "center_mm": [
+            247.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            33,
+            33,
+            33
+          ],
+          "hex": "#212121"
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "center_mm": [
+            269.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ],
+          "rgb": [
+            13,
+            13,
+            13
+          ],
+          "hex": "#0D0D0D"
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "center_mm": [
+            33.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            220,
+            32,
+            38
+          ],
+          "hex": "#DC2026"
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "center_mm": [
+            79.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            24,
+            158,
+            72
+          ],
+          "hex": "#189E48"
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "center_mm": [
+            125.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            32,
+            74,
+            198
+          ],
+          "hex": "#204AC6"
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "center_mm": [
+            171.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            246,
+            214,
+            40
+          ],
+          "hex": "#F6D628"
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "center_mm": [
+            217.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            0,
+            168,
+            208
+          ],
+          "hex": "#00A8D0"
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "center_mm": [
+            263.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ],
+          "rgb": [
+            208,
+            42,
+            142
+          ],
+          "hex": "#D02A8E"
+        }
+      ],
+      "title": "A3 主色板 03 / 03",
+      "subtitle": "4 锚点 · 24 色 · 12 灰阶 · 6 饱和色"
+    },
+    {
+      "board_id": "CC-A4-01",
+      "format": "A4",
+      "kind": "portable",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 1,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "anchor_black_mm": 24.0,
+      "anchor_quiet_mm": 3.0,
+      "anchors": [
+        {
+          "role": "TL",
+          "tag_id": 512,
+          "center_mm": [
+            23.0,
+            21.0
+          ]
+        },
+        {
+          "role": "TR",
+          "tag_id": 513,
+          "center_mm": [
+            187.0,
+            21.0
+          ]
+        },
+        {
+          "role": "BR",
+          "tag_id": 514,
+          "center_mm": [
+            187.0,
+            276.0
+          ]
+        },
+        {
+          "role": "BL",
+          "tag_id": 515,
+          "center_mm": [
+            23.0,
+            276.0
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            115,
+            82,
+            68
+          ],
+          "hex": "#735244"
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            194,
+            150,
+            130
+          ],
+          "hex": "#C29682"
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            98,
+            122,
+            157
+          ],
+          "hex": "#627A9D"
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            87,
+            108,
+            67
+          ],
+          "hex": "#576C43"
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            133,
+            128,
+            177
+          ],
+          "hex": "#8580B1"
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            103,
+            189,
+            170
+          ],
+          "hex": "#67BDAA"
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            214,
+            126,
+            44
+          ],
+          "hex": "#D67E2C"
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            80,
+            91,
+            166
+          ],
+          "hex": "#505BA6"
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            193,
+            90,
+            99
+          ],
+          "hex": "#C15A63"
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            94,
+            60,
+            108
+          ],
+          "hex": "#5E3C6C"
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            157,
+            188,
+            64
+          ],
+          "hex": "#9DBC40"
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            224,
+            163,
+            46
+          ],
+          "hex": "#E0A32E"
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            56,
+            61,
+            150
+          ],
+          "hex": "#383D96"
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            70,
+            148,
+            73
+          ],
+          "hex": "#469449"
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            175,
+            54,
+            60
+          ],
+          "hex": "#AF363C"
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            231,
+            199,
+            31
+          ],
+          "hex": "#E7C71F"
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            187,
+            86,
+            149
+          ],
+          "hex": "#BB5695"
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            8,
+            133,
+            161
+          ],
+          "hex": "#0885A1"
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            243,
+            243,
+            242
+          ],
+          "hex": "#F3F3F2"
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            200,
+            200,
+            200
+          ],
+          "hex": "#C8C8C8"
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            160,
+            160,
+            160
+          ],
+          "hex": "#A0A0A0"
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            122,
+            122,
+            121
+          ],
+          "hex": "#7A7A79"
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            85,
+            85,
+            85
+          ],
+          "hex": "#555555"
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            52,
+            52,
+            52
+          ],
+          "hex": "#343434"
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "center_mm": [
+            25.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            242,
+            242,
+            242
+          ],
+          "hex": "#F2F2F2"
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "center_mm": [
+            39.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            222,
+            222,
+            222
+          ],
+          "hex": "#DEDEDE"
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "center_mm": [
+            54.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            201,
+            201,
+            201
+          ],
+          "hex": "#C9C9C9"
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "center_mm": [
+            68.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            181,
+            181,
+            181
+          ],
+          "hex": "#B5B5B5"
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "center_mm": [
+            83.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            158,
+            158,
+            158
+          ],
+          "hex": "#9E9E9E"
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "center_mm": [
+            97.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            138,
+            138,
+            138
+          ],
+          "hex": "#8A8A8A"
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "center_mm": [
+            112.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            117,
+            117,
+            117
+          ],
+          "hex": "#757575"
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "center_mm": [
+            126.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            97,
+            97,
+            97
+          ],
+          "hex": "#616161"
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "center_mm": [
+            141.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            74,
+            74,
+            74
+          ],
+          "hex": "#4A4A4A"
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "center_mm": [
+            155.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            54,
+            54,
+            54
+          ],
+          "hex": "#363636"
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "center_mm": [
+            170.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            33,
+            33,
+            33
+          ],
+          "hex": "#212121"
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "center_mm": [
+            184.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            13,
+            13,
+            13
+          ],
+          "hex": "#0D0D0D"
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "center_mm": [
+            30.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            220,
+            32,
+            38
+          ],
+          "hex": "#DC2026"
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "center_mm": [
+            60.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            24,
+            158,
+            72
+          ],
+          "hex": "#189E48"
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "center_mm": [
+            90.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            32,
+            74,
+            198
+          ],
+          "hex": "#204AC6"
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "center_mm": [
+            120.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            246,
+            214,
+            40
+          ],
+          "hex": "#F6D628"
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "center_mm": [
+            150.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            0,
+            168,
+            208
+          ],
+          "hex": "#00A8D0"
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "center_mm": [
+            180.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            208,
+            42,
+            142
+          ],
+          "hex": "#D02A8E"
+        }
+      ],
+      "title": "A4 便携色板 01 / 05",
+      "subtitle": "4 锚点 · 24 色 · 12 灰阶 · 6 饱和色"
+    },
+    {
+      "board_id": "CC-A4-02",
+      "format": "A4",
+      "kind": "portable",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 2,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "anchor_black_mm": 24.0,
+      "anchor_quiet_mm": 3.0,
+      "anchors": [
+        {
+          "role": "TL",
+          "tag_id": 516,
+          "center_mm": [
+            23.0,
+            21.0
+          ]
+        },
+        {
+          "role": "TR",
+          "tag_id": 517,
+          "center_mm": [
+            187.0,
+            21.0
+          ]
+        },
+        {
+          "role": "BR",
+          "tag_id": 518,
+          "center_mm": [
+            187.0,
+            276.0
+          ]
+        },
+        {
+          "role": "BL",
+          "tag_id": 519,
+          "center_mm": [
+            23.0,
+            276.0
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            115,
+            82,
+            68
+          ],
+          "hex": "#735244"
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            194,
+            150,
+            130
+          ],
+          "hex": "#C29682"
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            98,
+            122,
+            157
+          ],
+          "hex": "#627A9D"
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            87,
+            108,
+            67
+          ],
+          "hex": "#576C43"
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            133,
+            128,
+            177
+          ],
+          "hex": "#8580B1"
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            103,
+            189,
+            170
+          ],
+          "hex": "#67BDAA"
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            214,
+            126,
+            44
+          ],
+          "hex": "#D67E2C"
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            80,
+            91,
+            166
+          ],
+          "hex": "#505BA6"
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            193,
+            90,
+            99
+          ],
+          "hex": "#C15A63"
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            94,
+            60,
+            108
+          ],
+          "hex": "#5E3C6C"
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            157,
+            188,
+            64
+          ],
+          "hex": "#9DBC40"
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            224,
+            163,
+            46
+          ],
+          "hex": "#E0A32E"
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            56,
+            61,
+            150
+          ],
+          "hex": "#383D96"
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            70,
+            148,
+            73
+          ],
+          "hex": "#469449"
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            175,
+            54,
+            60
+          ],
+          "hex": "#AF363C"
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            231,
+            199,
+            31
+          ],
+          "hex": "#E7C71F"
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            187,
+            86,
+            149
+          ],
+          "hex": "#BB5695"
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            8,
+            133,
+            161
+          ],
+          "hex": "#0885A1"
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            243,
+            243,
+            242
+          ],
+          "hex": "#F3F3F2"
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            200,
+            200,
+            200
+          ],
+          "hex": "#C8C8C8"
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            160,
+            160,
+            160
+          ],
+          "hex": "#A0A0A0"
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            122,
+            122,
+            121
+          ],
+          "hex": "#7A7A79"
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            85,
+            85,
+            85
+          ],
+          "hex": "#555555"
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            52,
+            52,
+            52
+          ],
+          "hex": "#343434"
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "center_mm": [
+            25.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            242,
+            242,
+            242
+          ],
+          "hex": "#F2F2F2"
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "center_mm": [
+            39.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            222,
+            222,
+            222
+          ],
+          "hex": "#DEDEDE"
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "center_mm": [
+            54.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            201,
+            201,
+            201
+          ],
+          "hex": "#C9C9C9"
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "center_mm": [
+            68.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            181,
+            181,
+            181
+          ],
+          "hex": "#B5B5B5"
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "center_mm": [
+            83.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            158,
+            158,
+            158
+          ],
+          "hex": "#9E9E9E"
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "center_mm": [
+            97.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            138,
+            138,
+            138
+          ],
+          "hex": "#8A8A8A"
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "center_mm": [
+            112.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            117,
+            117,
+            117
+          ],
+          "hex": "#757575"
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "center_mm": [
+            126.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            97,
+            97,
+            97
+          ],
+          "hex": "#616161"
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "center_mm": [
+            141.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            74,
+            74,
+            74
+          ],
+          "hex": "#4A4A4A"
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "center_mm": [
+            155.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            54,
+            54,
+            54
+          ],
+          "hex": "#363636"
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "center_mm": [
+            170.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            33,
+            33,
+            33
+          ],
+          "hex": "#212121"
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "center_mm": [
+            184.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            13,
+            13,
+            13
+          ],
+          "hex": "#0D0D0D"
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "center_mm": [
+            30.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            220,
+            32,
+            38
+          ],
+          "hex": "#DC2026"
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "center_mm": [
+            60.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            24,
+            158,
+            72
+          ],
+          "hex": "#189E48"
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "center_mm": [
+            90.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            32,
+            74,
+            198
+          ],
+          "hex": "#204AC6"
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "center_mm": [
+            120.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            246,
+            214,
+            40
+          ],
+          "hex": "#F6D628"
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "center_mm": [
+            150.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            0,
+            168,
+            208
+          ],
+          "hex": "#00A8D0"
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "center_mm": [
+            180.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            208,
+            42,
+            142
+          ],
+          "hex": "#D02A8E"
+        }
+      ],
+      "title": "A4 便携色板 02 / 05",
+      "subtitle": "4 锚点 · 24 色 · 12 灰阶 · 6 饱和色"
+    },
+    {
+      "board_id": "CC-A4-03",
+      "format": "A4",
+      "kind": "portable",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 3,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "anchor_black_mm": 24.0,
+      "anchor_quiet_mm": 3.0,
+      "anchors": [
+        {
+          "role": "TL",
+          "tag_id": 520,
+          "center_mm": [
+            23.0,
+            21.0
+          ]
+        },
+        {
+          "role": "TR",
+          "tag_id": 521,
+          "center_mm": [
+            187.0,
+            21.0
+          ]
+        },
+        {
+          "role": "BR",
+          "tag_id": 522,
+          "center_mm": [
+            187.0,
+            276.0
+          ]
+        },
+        {
+          "role": "BL",
+          "tag_id": 523,
+          "center_mm": [
+            23.0,
+            276.0
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            115,
+            82,
+            68
+          ],
+          "hex": "#735244"
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            194,
+            150,
+            130
+          ],
+          "hex": "#C29682"
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            98,
+            122,
+            157
+          ],
+          "hex": "#627A9D"
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            87,
+            108,
+            67
+          ],
+          "hex": "#576C43"
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            133,
+            128,
+            177
+          ],
+          "hex": "#8580B1"
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            103,
+            189,
+            170
+          ],
+          "hex": "#67BDAA"
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            214,
+            126,
+            44
+          ],
+          "hex": "#D67E2C"
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            80,
+            91,
+            166
+          ],
+          "hex": "#505BA6"
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            193,
+            90,
+            99
+          ],
+          "hex": "#C15A63"
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            94,
+            60,
+            108
+          ],
+          "hex": "#5E3C6C"
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            157,
+            188,
+            64
+          ],
+          "hex": "#9DBC40"
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            224,
+            163,
+            46
+          ],
+          "hex": "#E0A32E"
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            56,
+            61,
+            150
+          ],
+          "hex": "#383D96"
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            70,
+            148,
+            73
+          ],
+          "hex": "#469449"
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            175,
+            54,
+            60
+          ],
+          "hex": "#AF363C"
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            231,
+            199,
+            31
+          ],
+          "hex": "#E7C71F"
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            187,
+            86,
+            149
+          ],
+          "hex": "#BB5695"
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            8,
+            133,
+            161
+          ],
+          "hex": "#0885A1"
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            243,
+            243,
+            242
+          ],
+          "hex": "#F3F3F2"
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            200,
+            200,
+            200
+          ],
+          "hex": "#C8C8C8"
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            160,
+            160,
+            160
+          ],
+          "hex": "#A0A0A0"
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            122,
+            122,
+            121
+          ],
+          "hex": "#7A7A79"
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            85,
+            85,
+            85
+          ],
+          "hex": "#555555"
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            52,
+            52,
+            52
+          ],
+          "hex": "#343434"
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "center_mm": [
+            25.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            242,
+            242,
+            242
+          ],
+          "hex": "#F2F2F2"
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "center_mm": [
+            39.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            222,
+            222,
+            222
+          ],
+          "hex": "#DEDEDE"
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "center_mm": [
+            54.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            201,
+            201,
+            201
+          ],
+          "hex": "#C9C9C9"
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "center_mm": [
+            68.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            181,
+            181,
+            181
+          ],
+          "hex": "#B5B5B5"
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "center_mm": [
+            83.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            158,
+            158,
+            158
+          ],
+          "hex": "#9E9E9E"
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "center_mm": [
+            97.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            138,
+            138,
+            138
+          ],
+          "hex": "#8A8A8A"
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "center_mm": [
+            112.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            117,
+            117,
+            117
+          ],
+          "hex": "#757575"
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "center_mm": [
+            126.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            97,
+            97,
+            97
+          ],
+          "hex": "#616161"
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "center_mm": [
+            141.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            74,
+            74,
+            74
+          ],
+          "hex": "#4A4A4A"
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "center_mm": [
+            155.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            54,
+            54,
+            54
+          ],
+          "hex": "#363636"
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "center_mm": [
+            170.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            33,
+            33,
+            33
+          ],
+          "hex": "#212121"
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "center_mm": [
+            184.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            13,
+            13,
+            13
+          ],
+          "hex": "#0D0D0D"
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "center_mm": [
+            30.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            220,
+            32,
+            38
+          ],
+          "hex": "#DC2026"
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "center_mm": [
+            60.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            24,
+            158,
+            72
+          ],
+          "hex": "#189E48"
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "center_mm": [
+            90.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            32,
+            74,
+            198
+          ],
+          "hex": "#204AC6"
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "center_mm": [
+            120.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            246,
+            214,
+            40
+          ],
+          "hex": "#F6D628"
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "center_mm": [
+            150.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            0,
+            168,
+            208
+          ],
+          "hex": "#00A8D0"
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "center_mm": [
+            180.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            208,
+            42,
+            142
+          ],
+          "hex": "#D02A8E"
+        }
+      ],
+      "title": "A4 便携色板 03 / 05",
+      "subtitle": "4 锚点 · 24 色 · 12 灰阶 · 6 饱和色"
+    },
+    {
+      "board_id": "CC-A4-04",
+      "format": "A4",
+      "kind": "portable",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 4,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "anchor_black_mm": 24.0,
+      "anchor_quiet_mm": 3.0,
+      "anchors": [
+        {
+          "role": "TL",
+          "tag_id": 524,
+          "center_mm": [
+            23.0,
+            21.0
+          ]
+        },
+        {
+          "role": "TR",
+          "tag_id": 525,
+          "center_mm": [
+            187.0,
+            21.0
+          ]
+        },
+        {
+          "role": "BR",
+          "tag_id": 526,
+          "center_mm": [
+            187.0,
+            276.0
+          ]
+        },
+        {
+          "role": "BL",
+          "tag_id": 527,
+          "center_mm": [
+            23.0,
+            276.0
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            115,
+            82,
+            68
+          ],
+          "hex": "#735244"
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            194,
+            150,
+            130
+          ],
+          "hex": "#C29682"
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            98,
+            122,
+            157
+          ],
+          "hex": "#627A9D"
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            87,
+            108,
+            67
+          ],
+          "hex": "#576C43"
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            133,
+            128,
+            177
+          ],
+          "hex": "#8580B1"
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            103,
+            189,
+            170
+          ],
+          "hex": "#67BDAA"
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            214,
+            126,
+            44
+          ],
+          "hex": "#D67E2C"
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            80,
+            91,
+            166
+          ],
+          "hex": "#505BA6"
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            193,
+            90,
+            99
+          ],
+          "hex": "#C15A63"
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            94,
+            60,
+            108
+          ],
+          "hex": "#5E3C6C"
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            157,
+            188,
+            64
+          ],
+          "hex": "#9DBC40"
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            224,
+            163,
+            46
+          ],
+          "hex": "#E0A32E"
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            56,
+            61,
+            150
+          ],
+          "hex": "#383D96"
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            70,
+            148,
+            73
+          ],
+          "hex": "#469449"
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            175,
+            54,
+            60
+          ],
+          "hex": "#AF363C"
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            231,
+            199,
+            31
+          ],
+          "hex": "#E7C71F"
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            187,
+            86,
+            149
+          ],
+          "hex": "#BB5695"
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            8,
+            133,
+            161
+          ],
+          "hex": "#0885A1"
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            243,
+            243,
+            242
+          ],
+          "hex": "#F3F3F2"
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            200,
+            200,
+            200
+          ],
+          "hex": "#C8C8C8"
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            160,
+            160,
+            160
+          ],
+          "hex": "#A0A0A0"
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            122,
+            122,
+            121
+          ],
+          "hex": "#7A7A79"
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            85,
+            85,
+            85
+          ],
+          "hex": "#555555"
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            52,
+            52,
+            52
+          ],
+          "hex": "#343434"
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "center_mm": [
+            25.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            242,
+            242,
+            242
+          ],
+          "hex": "#F2F2F2"
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "center_mm": [
+            39.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            222,
+            222,
+            222
+          ],
+          "hex": "#DEDEDE"
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "center_mm": [
+            54.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            201,
+            201,
+            201
+          ],
+          "hex": "#C9C9C9"
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "center_mm": [
+            68.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            181,
+            181,
+            181
+          ],
+          "hex": "#B5B5B5"
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "center_mm": [
+            83.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            158,
+            158,
+            158
+          ],
+          "hex": "#9E9E9E"
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "center_mm": [
+            97.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            138,
+            138,
+            138
+          ],
+          "hex": "#8A8A8A"
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "center_mm": [
+            112.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            117,
+            117,
+            117
+          ],
+          "hex": "#757575"
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "center_mm": [
+            126.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            97,
+            97,
+            97
+          ],
+          "hex": "#616161"
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "center_mm": [
+            141.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            74,
+            74,
+            74
+          ],
+          "hex": "#4A4A4A"
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "center_mm": [
+            155.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            54,
+            54,
+            54
+          ],
+          "hex": "#363636"
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "center_mm": [
+            170.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            33,
+            33,
+            33
+          ],
+          "hex": "#212121"
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "center_mm": [
+            184.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            13,
+            13,
+            13
+          ],
+          "hex": "#0D0D0D"
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "center_mm": [
+            30.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            220,
+            32,
+            38
+          ],
+          "hex": "#DC2026"
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "center_mm": [
+            60.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            24,
+            158,
+            72
+          ],
+          "hex": "#189E48"
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "center_mm": [
+            90.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            32,
+            74,
+            198
+          ],
+          "hex": "#204AC6"
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "center_mm": [
+            120.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            246,
+            214,
+            40
+          ],
+          "hex": "#F6D628"
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "center_mm": [
+            150.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            0,
+            168,
+            208
+          ],
+          "hex": "#00A8D0"
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "center_mm": [
+            180.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            208,
+            42,
+            142
+          ],
+          "hex": "#D02A8E"
+        }
+      ],
+      "title": "A4 便携色板 04 / 05",
+      "subtitle": "4 锚点 · 24 色 · 12 灰阶 · 6 饱和色"
+    },
+    {
+      "board_id": "CC-A4-05",
+      "format": "A4",
+      "kind": "portable",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 5,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "anchor_black_mm": 24.0,
+      "anchor_quiet_mm": 3.0,
+      "anchors": [
+        {
+          "role": "TL",
+          "tag_id": 528,
+          "center_mm": [
+            23.0,
+            21.0
+          ]
+        },
+        {
+          "role": "TR",
+          "tag_id": 529,
+          "center_mm": [
+            187.0,
+            21.0
+          ]
+        },
+        {
+          "role": "BR",
+          "tag_id": 530,
+          "center_mm": [
+            187.0,
+            276.0
+          ]
+        },
+        {
+          "role": "BL",
+          "tag_id": 531,
+          "center_mm": [
+            23.0,
+            276.0
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            115,
+            82,
+            68
+          ],
+          "hex": "#735244"
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            194,
+            150,
+            130
+          ],
+          "hex": "#C29682"
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            98,
+            122,
+            157
+          ],
+          "hex": "#627A9D"
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            87,
+            108,
+            67
+          ],
+          "hex": "#576C43"
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            133,
+            128,
+            177
+          ],
+          "hex": "#8580B1"
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            56.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            103,
+            189,
+            170
+          ],
+          "hex": "#67BDAA"
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            214,
+            126,
+            44
+          ],
+          "hex": "#D67E2C"
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            80,
+            91,
+            166
+          ],
+          "hex": "#505BA6"
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            193,
+            90,
+            99
+          ],
+          "hex": "#C15A63"
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            94,
+            60,
+            108
+          ],
+          "hex": "#5E3C6C"
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            157,
+            188,
+            64
+          ],
+          "hex": "#9DBC40"
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            87.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            224,
+            163,
+            46
+          ],
+          "hex": "#E0A32E"
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            56,
+            61,
+            150
+          ],
+          "hex": "#383D96"
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            70,
+            148,
+            73
+          ],
+          "hex": "#469449"
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            175,
+            54,
+            60
+          ],
+          "hex": "#AF363C"
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            231,
+            199,
+            31
+          ],
+          "hex": "#E7C71F"
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            187,
+            86,
+            149
+          ],
+          "hex": "#BB5695"
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            117.5
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            8,
+            133,
+            161
+          ],
+          "hex": "#0885A1"
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "center_mm": [
+            32.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            243,
+            243,
+            242
+          ],
+          "hex": "#F3F3F2"
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "center_mm": [
+            61.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            200,
+            200,
+            200
+          ],
+          "hex": "#C8C8C8"
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "center_mm": [
+            90.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            160,
+            160,
+            160
+          ],
+          "hex": "#A0A0A0"
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "center_mm": [
+            119.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            122,
+            122,
+            121
+          ],
+          "hex": "#7A7A79"
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "center_mm": [
+            148.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            85,
+            85,
+            85
+          ],
+          "hex": "#555555"
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "center_mm": [
+            177.0,
+            148.0
+          ],
+          "size_mm": [
+            25.0,
+            25.0
+          ],
+          "rgb": [
+            52,
+            52,
+            52
+          ],
+          "hex": "#343434"
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "center_mm": [
+            25.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            242,
+            242,
+            242
+          ],
+          "hex": "#F2F2F2"
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "center_mm": [
+            39.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            222,
+            222,
+            222
+          ],
+          "hex": "#DEDEDE"
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "center_mm": [
+            54.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            201,
+            201,
+            201
+          ],
+          "hex": "#C9C9C9"
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "center_mm": [
+            68.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            181,
+            181,
+            181
+          ],
+          "hex": "#B5B5B5"
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "center_mm": [
+            83.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            158,
+            158,
+            158
+          ],
+          "hex": "#9E9E9E"
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "center_mm": [
+            97.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            138,
+            138,
+            138
+          ],
+          "hex": "#8A8A8A"
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "center_mm": [
+            112.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            117,
+            117,
+            117
+          ],
+          "hex": "#757575"
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "center_mm": [
+            126.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            97,
+            97,
+            97
+          ],
+          "hex": "#616161"
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "center_mm": [
+            141.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            74,
+            74,
+            74
+          ],
+          "hex": "#4A4A4A"
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "center_mm": [
+            155.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            54,
+            54,
+            54
+          ],
+          "hex": "#363636"
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "center_mm": [
+            170.25,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            33,
+            33,
+            33
+          ],
+          "hex": "#212121"
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "center_mm": [
+            184.75,
+            179.0
+          ],
+          "size_mm": [
+            12.5,
+            16.0
+          ],
+          "rgb": [
+            13,
+            13,
+            13
+          ],
+          "hex": "#0D0D0D"
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "center_mm": [
+            30.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            220,
+            32,
+            38
+          ],
+          "hex": "#DC2026"
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "center_mm": [
+            60.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            24,
+            158,
+            72
+          ],
+          "hex": "#189E48"
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "center_mm": [
+            90.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            32,
+            74,
+            198
+          ],
+          "hex": "#204AC6"
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "center_mm": [
+            120.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            246,
+            214,
+            40
+          ],
+          "hex": "#F6D628"
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "center_mm": [
+            150.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            0,
+            168,
+            208
+          ],
+          "hex": "#00A8D0"
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "center_mm": [
+            180.0,
+            210.0
+          ],
+          "size_mm": [
+            26.0,
+            28.0
+          ],
+          "rgb": [
+            208,
+            42,
+            142
+          ],
+          "hex": "#D02A8E"
+        }
+      ],
+      "title": "A4 便携色板 05 / 05",
+      "subtitle": "4 锚点 · 24 色 · 12 灰阶 · 6 饱和色"
+    }
+  ]
+}

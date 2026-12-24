@@ -1,0 +1,7183 @@
+{
+  "generated_at": "2026-12-24T15:31:48",
+  "family": "tag36h11",
+  "tag_id_range": [
+    0,
+    586
+  ],
+  "scene_id_range": [
+    0,
+    191
+  ],
+  "anchor_id_range": [
+    500,
+    531
+  ],
+  "counts": {
+    "pages": 82,
+    "scene_tags": 192,
+    "color_boards": 8,
+    "a3_single": 30,
+    "a4_single": 42,
+    "a4_cut_pages": 10,
+    "a4_small_tags": 120
+  },
+  "work_aliases": {
+    "BanG Dream! Ave Mujica": [
+      "Ave Mujica",
+      "Mujica",
+      "母鸡卡",
+      "阿贝母鸡卡"
+    ],
+    "BanG Dream! MyGO!!!!!": [
+      "MyGO",
+      "MyGO!!!!!",
+      "迷子",
+      "春日影"
+    ],
+    "Girls Band Cry": [
+      "GBC",
+      "ガールズバンドクライ",
+      "少女乐队哭泣",
+      "哭泣少女乐队"
+    ],
+    "孤独摇滚！": [
+      "Bocchi the Rock",
+      "Bocchi",
+      "ぼっち・ざ・ろっく",
+      "孤独摇滚"
+    ],
+    "世界计划 缤纷舞台！ feat. 初音未来": [
+      "PJSK",
+      "ProSekai",
+      "プロセカ",
+      "世界计划",
+      "初音未来"
+    ],
+    "BanG Dream! Poppin'Party": [
+      "Poppin'Party",
+      "PPP",
+      "破琵琶"
+    ],
+    "BanG Dream! Roselia": [
+      "Roselia",
+      "萝莉组"
+    ],
+    "BanG Dream! Afterglow": [
+      "Afterglow",
+      "AG"
+    ],
+    "BanG Dream! Pastel*Palettes": [
+      "Pastel*Palettes",
+      "PasPale",
+      "帕斯帕雷"
+    ],
+    "BanG Dream! Hello, Happy World!": [
+      "Hello, Happy World!",
+      "HHW",
+      "ハロハピ"
+    ],
+    "BanG Dream! Morfonica": [
+      "Morfonica",
+      "Morf",
+      "モニカ"
+    ],
+    "BanG Dream! RAISE A SUILEN": [
+      "RAISE A SUILEN",
+      "RAS",
+      "拉丝"
+    ],
+    "VTuber · Kizuna AI": [
+      "VTuber",
+      "Kizuna AI",
+      "绊爱"
+    ],
+    "VTuber · Hololive English": [
+      "VTuber",
+      "Hololive",
+      "hololive EN",
+      "Myth"
+    ],
+    "VTuber · Hololive": [
+      "VTuber",
+      "Hololive",
+      "hololive"
+    ],
+    "VTuber · Nijisanji": [
+      "VTuber",
+      "Nijisanji",
+      "彩虹社",
+      "にじさんじ"
+    ],
+    "虚拟偶像 · A-SOUL": [
+      "VTuber",
+      "A-SOUL",
+      "ASOUL",
+      "虚拟偶像",
+      "嘉然"
+    ]
+  },
+  "pages": [
+    {
+      "code": "A3-01",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 1,
+      "character": {
+        "name": "丰川祥子",
+        "call": "小祥",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "小祥",
+          "祥子",
+          "大祥",
+          "Sakiko",
+          "Toyokawa Sakiko",
+          "Oblivionis",
+          "忘却"
+        ]
+      },
+      "tag_ids": [
+        0
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-02",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 2,
+      "character": {
+        "name": "若叶睦",
+        "call": "小睦",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "小睦",
+          "睦",
+          "睦头人",
+          "木头",
+          "Mutsumi",
+          "Wakaba Mutsumi",
+          "Mortis",
+          "死亡"
+        ]
+      },
+      "tag_ids": [
+        1
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-03",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 3,
+      "character": {
+        "name": "八幡海铃",
+        "call": "海铃",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "海铃",
+          "海铃铃",
+          "海铃酱",
+          "Umiri",
+          "Yahata Umiri",
+          "Timoris",
+          "恐惧"
+        ]
+      },
+      "tag_ids": [
+        2
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-04",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 4,
+      "character": {
+        "name": "祐天寺若麦",
+        "call": "喵梦",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "喵梦",
+          "若麦",
+          "大喵",
+          "喵梦亲",
+          "Nyamu",
+          "Yatagarasu Nyamu",
+          "Amoris",
+          "爱"
+        ]
+      },
+      "tag_ids": [
+        3
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-05",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 5,
+      "character": {
+        "name": "三角初华",
+        "call": "初华",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "初华",
+          "初华酱",
+          "Uika",
+          "Misumi Uika",
+          "Doloris",
+          "悲伤"
+        ]
+      },
+      "tag_ids": [
+        4
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-06",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 6,
+      "character": {
+        "name": "高松灯",
+        "call": "小灯",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "小灯",
+          "灯",
+          "灯灯",
+          "Tomori",
+          "Takamatsu Tomori"
+        ]
+      },
+      "tag_ids": [
+        5
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-07",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 7,
+      "character": {
+        "name": "千早爱音",
+        "call": "爱音",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "爱音",
+          "爱音酱",
+          "圣爱音",
+          "Anon",
+          "Chihaya Anon"
+        ]
+      },
+      "tag_ids": [
+        6
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-08",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 8,
+      "character": {
+        "name": "要乐奈",
+        "call": "乐奈",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "乐奈",
+          "猫猫",
+          "乐奈猫",
+          "Rana",
+          "Kaname Rana"
+        ]
+      },
+      "tag_ids": [
+        7
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-09",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 9,
+      "character": {
+        "name": "长崎素世",
+        "call": "素世",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "素世",
+          "Soyo",
+          "Nagasaki Soyo",
+          "爽世"
+        ]
+      },
+      "tag_ids": [
+        8
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-10",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 10,
+      "character": {
+        "name": "椎名立希",
+        "call": "立希",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "立希",
+          "立希酱",
+          "Taki",
+          "Shiina Taki"
+        ]
+      },
+      "tag_ids": [
+        9
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-11",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 11,
+      "character": {
+        "name": "井芹仁菜",
+        "call": "仁菜",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "仁菜",
+          "Nina",
+          "Iseri Nina",
+          "仁菜酱"
+        ]
+      },
+      "tag_ids": [
+        10
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-12",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 12,
+      "character": {
+        "name": "河原木桃香",
+        "call": "桃香",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "桃香",
+          "Momoka",
+          "Kawaragi Momoka",
+          "桃香姐"
+        ]
+      },
+      "tag_ids": [
+        11
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-13",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 13,
+      "character": {
+        "name": "安和昴",
+        "call": "昴",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "昴",
+          "Subaru",
+          "Awa Subaru",
+          "486",
+          "昴昴"
+        ]
+      },
+      "tag_ids": [
+        12
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-14",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 14,
+      "character": {
+        "name": "海老冢智",
+        "call": "小智",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "小智",
+          "智",
+          "海老塚智",
+          "Tomo",
+          "Ebizuka Tomo"
+        ]
+      },
+      "tag_ids": [
+        13
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-15",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 15,
+      "character": {
+        "name": "鲁帕",
+        "call": "鲁帕",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "Rupa",
+          "ルパ",
+          "露帕"
+        ]
+      },
+      "tag_ids": [
+        14
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-16",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 16,
+      "character": {
+        "name": "后藤一里",
+        "call": "波奇",
+        "work": "孤独摇滚！",
+        "aliases": [
+          "波奇",
+          "波奇酱",
+          "Bocchi",
+          "小孤独",
+          "Hitori",
+          "Gotoh Hitori"
+        ]
+      },
+      "tag_ids": [
+        15
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-17",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 17,
+      "character": {
+        "name": "伊地知虹夏",
+        "call": "虹夏",
+        "work": "孤独摇滚！",
+        "aliases": [
+          "虹夏",
+          "Nijika",
+          "Ijichi Nijika",
+          "虹夏姐"
+        ]
+      },
+      "tag_ids": [
+        16
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-18",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 18,
+      "character": {
+        "name": "山田凉",
+        "call": "凉",
+        "work": "孤独摇滚！",
+        "aliases": [
+          "凉",
+          "Ryo",
+          "Yamada Ryo",
+          "凉前辈"
+        ]
+      },
+      "tag_ids": [
+        17
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-19",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 19,
+      "character": {
+        "name": "喜多郁代",
+        "call": "喜多",
+        "work": "孤独摇滚！",
+        "aliases": [
+          "喜多",
+          "郁代",
+          "Ikuyo",
+          "Kita Ikuyo",
+          "喜多酱"
+        ]
+      },
+      "tag_ids": [
+        18
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-20",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 20,
+      "character": {
+        "name": "星乃一歌",
+        "call": "一歌",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "一歌",
+          "Ichika",
+          "Hoshino Ichika"
+        ]
+      },
+      "tag_ids": [
+        19
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-21",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 21,
+      "character": {
+        "name": "天马咲希",
+        "call": "咲希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "咲希",
+          "Saki",
+          "Tenma Saki"
+        ]
+      },
+      "tag_ids": [
+        20
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-22",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 22,
+      "character": {
+        "name": "望月穗波",
+        "call": "穗波",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "穗波",
+          "Honami",
+          "Mochizuki Honami"
+        ]
+      },
+      "tag_ids": [
+        21
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-23",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 23,
+      "character": {
+        "name": "日野森志步",
+        "call": "志步",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "志步",
+          "Shiho",
+          "Hinomori Shiho"
+        ]
+      },
+      "tag_ids": [
+        22
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-24",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 24,
+      "character": {
+        "name": "花里实乃理",
+        "call": "实乃理",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "实乃理",
+          "Minori",
+          "Hanasato Minori"
+        ]
+      },
+      "tag_ids": [
+        23
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-25",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 25,
+      "character": {
+        "name": "桐谷遥",
+        "call": "遥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "遥",
+          "Haruka",
+          "Kiritani Haruka"
+        ]
+      },
+      "tag_ids": [
+        24
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-26",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 26,
+      "character": {
+        "name": "桃井爱莉",
+        "call": "爱莉",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "爱莉",
+          "Airi",
+          "Momoi Airi"
+        ]
+      },
+      "tag_ids": [
+        25
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-27",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 27,
+      "character": {
+        "name": "日野森雫",
+        "call": "雫",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "雫",
+          "Shizuku",
+          "Hinomori Shizuku"
+        ]
+      },
+      "tag_ids": [
+        26
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-28",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 28,
+      "character": {
+        "name": "小豆泽心羽",
+        "call": "心羽",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "心羽",
+          "Kohane",
+          "Azusawa Kohane"
+        ]
+      },
+      "tag_ids": [
+        27
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-29",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 29,
+      "character": {
+        "name": "白石杏",
+        "call": "杏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "杏",
+          "An",
+          "Shiraishi An"
+        ]
+      },
+      "tag_ids": [
+        28
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A3-30",
+      "group": "A3单码",
+      "layout": "single",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 30,
+      "character": {
+        "name": "东云彰人",
+        "call": "彰人",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "彰人",
+          "Akito",
+          "Shinonome Akito"
+        ]
+      },
+      "tag_ids": [
+        29
+      ],
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-01",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 1,
+      "character": {
+        "name": "户山香澄",
+        "call": "香澄",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "香澄",
+          "Kasumi",
+          "Toyama Kasumi",
+          "香澄酱"
+        ]
+      },
+      "tag_ids": [
+        30
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-02",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 2,
+      "character": {
+        "name": "花园多惠",
+        "call": "多惠",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "多惠",
+          "Tae",
+          "Hanazono Tae",
+          "多惠酱"
+        ]
+      },
+      "tag_ids": [
+        31
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-03",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 3,
+      "character": {
+        "name": "牛込里美",
+        "call": "里美",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "里美",
+          "Rimi",
+          "Ushigome Rimi"
+        ]
+      },
+      "tag_ids": [
+        32
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-04",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 4,
+      "character": {
+        "name": "山吹沙绫",
+        "call": "沙绫",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "沙绫",
+          "Saaya",
+          "Yamabuki Saaya"
+        ]
+      },
+      "tag_ids": [
+        33
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-05",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 5,
+      "character": {
+        "name": "市谷有咲",
+        "call": "有咲",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "有咲",
+          "Arisa",
+          "Ichigaya Arisa",
+          "有咲酱"
+        ]
+      },
+      "tag_ids": [
+        34
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-06",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 6,
+      "character": {
+        "name": "凑友希那",
+        "call": "友希那",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "友希那",
+          "Yukina",
+          "Minato Yukina"
+        ]
+      },
+      "tag_ids": [
+        35
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-07",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 7,
+      "character": {
+        "name": "冰川纱夜",
+        "call": "纱夜",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "纱夜",
+          "Sayo",
+          "Hikawa Sayo"
+        ]
+      },
+      "tag_ids": [
+        36
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-08",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 8,
+      "character": {
+        "name": "今井莉莎",
+        "call": "莉莎",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "莉莎",
+          "Lisa",
+          "Imai Lisa"
+        ]
+      },
+      "tag_ids": [
+        37
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-09",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 9,
+      "character": {
+        "name": "宇田川亚子",
+        "call": "亚子",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "亚子",
+          "Ako",
+          "Udagawa Ako"
+        ]
+      },
+      "tag_ids": [
+        38
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-10",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 10,
+      "character": {
+        "name": "白金燐子",
+        "call": "燐子",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "燐子",
+          "Rinko",
+          "Shirokane Rinko"
+        ]
+      },
+      "tag_ids": [
+        39
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-11",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 11,
+      "character": {
+        "name": "美竹兰",
+        "call": "兰",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "兰",
+          "Ran",
+          "Mitake Ran"
+        ]
+      },
+      "tag_ids": [
+        40
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-12",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 12,
+      "character": {
+        "name": "青叶摩卡",
+        "call": "摩卡",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "摩卡",
+          "Moca",
+          "Aoba Moca"
+        ]
+      },
+      "tag_ids": [
+        41
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-13",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 13,
+      "character": {
+        "name": "上原绯玛丽",
+        "call": "绯玛丽",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "绯玛丽",
+          "Himari",
+          "Uehara Himari"
+        ]
+      },
+      "tag_ids": [
+        42
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-14",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 14,
+      "character": {
+        "name": "宇田川巴",
+        "call": "巴",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "巴",
+          "Tomoe",
+          "Udagawa Tomoe",
+          "巴姐"
+        ]
+      },
+      "tag_ids": [
+        43
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-15",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 15,
+      "character": {
+        "name": "羽泽鸫",
+        "call": "鸫",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "鸫",
+          "Tsugumi",
+          "Hazawa Tsugumi"
+        ]
+      },
+      "tag_ids": [
+        44
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-16",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 16,
+      "character": {
+        "name": "丸山彩",
+        "call": "彩",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "彩",
+          "Aya",
+          "Maruyama Aya"
+        ]
+      },
+      "tag_ids": [
+        45
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-17",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 17,
+      "character": {
+        "name": "冰川日菜",
+        "call": "日菜",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "日菜",
+          "Hina",
+          "Hikawa Hina"
+        ]
+      },
+      "tag_ids": [
+        46
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-18",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 18,
+      "character": {
+        "name": "白鹭千圣",
+        "call": "千圣",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "千圣",
+          "Chisato",
+          "Shirasagi Chisato"
+        ]
+      },
+      "tag_ids": [
+        47
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-19",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 19,
+      "character": {
+        "name": "大和麻弥",
+        "call": "麻弥",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "麻弥",
+          "Maya",
+          "Yamato Maya"
+        ]
+      },
+      "tag_ids": [
+        48
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-20",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 20,
+      "character": {
+        "name": "若宫伊芙",
+        "call": "伊芙",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "伊芙",
+          "Eve",
+          "Wakamiya Eve"
+        ]
+      },
+      "tag_ids": [
+        49
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-21",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 21,
+      "character": {
+        "name": "弦卷心",
+        "call": "心",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "心",
+          "Kokoro",
+          "Tsurumaki Kokoro",
+          "心心"
+        ]
+      },
+      "tag_ids": [
+        50
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-22",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 22,
+      "character": {
+        "name": "濑田薰",
+        "call": "薰",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "薰",
+          "Kaoru",
+          "Seta Kaoru"
+        ]
+      },
+      "tag_ids": [
+        51
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-23",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 23,
+      "character": {
+        "name": "北泽育美",
+        "call": "育美",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "育美",
+          "Hagumi",
+          "Kitazawa Hagumi"
+        ]
+      },
+      "tag_ids": [
+        52
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-24",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 24,
+      "character": {
+        "name": "松原花音",
+        "call": "花音",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "花音",
+          "Kanon",
+          "Matsubara Kanon"
+        ]
+      },
+      "tag_ids": [
+        53
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-25",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 25,
+      "character": {
+        "name": "奥泽美咲",
+        "call": "美咲",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "美咲",
+          "Misaki",
+          "Okusawa Misaki"
+        ]
+      },
+      "tag_ids": [
+        54
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-26",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 26,
+      "character": {
+        "name": "仓田真白",
+        "call": "真白",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "真白",
+          "Mashiro",
+          "Kurata Mashiro"
+        ]
+      },
+      "tag_ids": [
+        55
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-27",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 27,
+      "character": {
+        "name": "桐谷透子",
+        "call": "透子",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "透子",
+          "Touko",
+          "Kiritani Touko"
+        ]
+      },
+      "tag_ids": [
+        56
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-28",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 28,
+      "character": {
+        "name": "广町七深",
+        "call": "七深",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "七深",
+          "Nanami",
+          "Hiromachi Nanami"
+        ]
+      },
+      "tag_ids": [
+        57
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-29",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 29,
+      "character": {
+        "name": "二叶筑紫",
+        "call": "筑紫",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "筑紫",
+          "Tsukushi",
+          "Futaba Tsukushi"
+        ]
+      },
+      "tag_ids": [
+        58
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-30",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 30,
+      "character": {
+        "name": "八潮瑠唯",
+        "call": "瑠唯",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "瑠唯",
+          "Rui",
+          "Yashio Rui"
+        ]
+      },
+      "tag_ids": [
+        59
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-31",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 31,
+      "character": {
+        "name": "和奏瑞依",
+        "call": "瑞依",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "瑞依",
+          "Layer",
+          "Wakana Rei",
+          "レイヤ"
+        ]
+      },
+      "tag_ids": [
+        60
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-32",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 32,
+      "character": {
+        "name": "朝日六花",
+        "call": "六花",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "六花",
+          "Lock",
+          "Asahi Rokka",
+          "ロック"
+        ]
+      },
+      "tag_ids": [
+        61
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-33",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 33,
+      "character": {
+        "name": "佐藤益木",
+        "call": "益木",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "益木",
+          "Masking",
+          "Sato Masuki",
+          "マスキング"
+        ]
+      },
+      "tag_ids": [
+        62
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-34",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 34,
+      "character": {
+        "name": "鳰原令王那",
+        "call": "令王那",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "令王那",
+          "Pareo",
+          "Nyubara Reona",
+          "パレオ"
+        ]
+      },
+      "tag_ids": [
+        63
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-35",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 35,
+      "character": {
+        "name": "珠手知由",
+        "call": "知由",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "知由",
+          "CHU2",
+          "CHU²",
+          "Chiyu",
+          "Tamade Chiyu",
+          "チュチュ"
+        ]
+      },
+      "tag_ids": [
+        64
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-36",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 36,
+      "character": {
+        "name": "绊爱",
+        "call": "爱酱",
+        "work": "VTuber · Kizuna AI",
+        "aliases": [
+          "爱酱",
+          "Kizuna AI",
+          "Kizuna",
+          "AI-chan",
+          "KizunaAI"
+        ]
+      },
+      "tag_ids": [
+        65
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-37",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 37,
+      "character": {
+        "name": "噶呜·古拉",
+        "call": "古拉",
+        "work": "VTuber · Hololive English",
+        "aliases": [
+          "古拉",
+          "Gawr Gura",
+          "Gura",
+          "鲨鱼",
+          "小鲨鱼"
+        ]
+      },
+      "tag_ids": [
+        66
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-38",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 38,
+      "character": {
+        "name": "星街彗星",
+        "call": "彗星",
+        "work": "VTuber · Hololive",
+        "aliases": [
+          "彗星",
+          "Hoshimachi Suisei",
+          "Suisei",
+          "星街"
+        ]
+      },
+      "tag_ids": [
+        67
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-39",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 39,
+      "character": {
+        "name": "兔田佩克拉",
+        "call": "佩克拉",
+        "work": "VTuber · Hololive",
+        "aliases": [
+          "佩克拉",
+          "Usada Pekora",
+          "Pekora",
+          "兔田",
+          "兔兔"
+        ]
+      },
+      "tag_ids": [
+        68
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-40",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 40,
+      "character": {
+        "name": "白上吹雪",
+        "call": "吹雪",
+        "work": "VTuber · Hololive",
+        "aliases": [
+          "吹雪",
+          "Shirakami Fubuki",
+          "Fubuki",
+          "狐狸",
+          "白上"
+        ]
+      },
+      "tag_ids": [
+        69
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-41",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 41,
+      "character": {
+        "name": "宝钟玛琳",
+        "call": "玛琳",
+        "work": "VTuber · Hololive",
+        "aliases": [
+          "玛琳",
+          "Houshou Marine",
+          "Marine",
+          "船长",
+          "宝钟"
+        ]
+      },
+      "tag_ids": [
+        70
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-42",
+      "group": "A4单码",
+      "layout": "single",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 42,
+      "character": {
+        "name": "葛叶",
+        "call": "葛叶",
+        "work": "VTuber · Nijisanji",
+        "aliases": [
+          "Kuzuha",
+          "吸血鬼"
+        ]
+      },
+      "tag_ids": [
+        71
+      ],
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "cut_cell_mm": null
+    },
+    {
+      "code": "A4-S01",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "tag_ids": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S02",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "tag_ids": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S03",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "tag_ids": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S04",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "tag_ids": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S05",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "tag_ids": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S06",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "tag_ids": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S07",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "tag_ids": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S08",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "tag_ids": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S09",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "tag_ids": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    },
+    {
+      "code": "A4-S10",
+      "group": "A4小码",
+      "layout": "cut12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "tag_ids": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "cut_cell_mm": [
+        52.0,
+        58.0
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "tag_id": 0,
+      "group": "A3单码",
+      "page_code": "A3-01",
+      "sub_code": "A3-01",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 1,
+      "character": {
+        "name": "丰川祥子",
+        "call": "小祥",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "小祥",
+          "祥子",
+          "大祥",
+          "Sakiko",
+          "Toyokawa Sakiko",
+          "Oblivionis",
+          "忘却"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 1,
+      "group": "A3单码",
+      "page_code": "A3-02",
+      "sub_code": "A3-02",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 2,
+      "character": {
+        "name": "若叶睦",
+        "call": "小睦",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "小睦",
+          "睦",
+          "睦头人",
+          "木头",
+          "Mutsumi",
+          "Wakaba Mutsumi",
+          "Mortis",
+          "死亡"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 2,
+      "group": "A3单码",
+      "page_code": "A3-03",
+      "sub_code": "A3-03",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 3,
+      "character": {
+        "name": "八幡海铃",
+        "call": "海铃",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "海铃",
+          "海铃铃",
+          "海铃酱",
+          "Umiri",
+          "Yahata Umiri",
+          "Timoris",
+          "恐惧"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 3,
+      "group": "A3单码",
+      "page_code": "A3-04",
+      "sub_code": "A3-04",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 4,
+      "character": {
+        "name": "祐天寺若麦",
+        "call": "喵梦",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "喵梦",
+          "若麦",
+          "大喵",
+          "喵梦亲",
+          "Nyamu",
+          "Yatagarasu Nyamu",
+          "Amoris",
+          "爱"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 4,
+      "group": "A3单码",
+      "page_code": "A3-05",
+      "sub_code": "A3-05",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 5,
+      "character": {
+        "name": "三角初华",
+        "call": "初华",
+        "work": "BanG Dream! Ave Mujica",
+        "aliases": [
+          "初华",
+          "初华酱",
+          "Uika",
+          "Misumi Uika",
+          "Doloris",
+          "悲伤"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 5,
+      "group": "A3单码",
+      "page_code": "A3-06",
+      "sub_code": "A3-06",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 6,
+      "character": {
+        "name": "高松灯",
+        "call": "小灯",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "小灯",
+          "灯",
+          "灯灯",
+          "Tomori",
+          "Takamatsu Tomori"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 6,
+      "group": "A3单码",
+      "page_code": "A3-07",
+      "sub_code": "A3-07",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 7,
+      "character": {
+        "name": "千早爱音",
+        "call": "爱音",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "爱音",
+          "爱音酱",
+          "圣爱音",
+          "Anon",
+          "Chihaya Anon"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 7,
+      "group": "A3单码",
+      "page_code": "A3-08",
+      "sub_code": "A3-08",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 8,
+      "character": {
+        "name": "要乐奈",
+        "call": "乐奈",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "乐奈",
+          "猫猫",
+          "乐奈猫",
+          "Rana",
+          "Kaname Rana"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 8,
+      "group": "A3单码",
+      "page_code": "A3-09",
+      "sub_code": "A3-09",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 9,
+      "character": {
+        "name": "长崎素世",
+        "call": "素世",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "素世",
+          "Soyo",
+          "Nagasaki Soyo",
+          "爽世"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 9,
+      "group": "A3单码",
+      "page_code": "A3-10",
+      "sub_code": "A3-10",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 10,
+      "character": {
+        "name": "椎名立希",
+        "call": "立希",
+        "work": "BanG Dream! MyGO!!!!!",
+        "aliases": [
+          "立希",
+          "立希酱",
+          "Taki",
+          "Shiina Taki"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 10,
+      "group": "A3单码",
+      "page_code": "A3-11",
+      "sub_code": "A3-11",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 11,
+      "character": {
+        "name": "井芹仁菜",
+        "call": "仁菜",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "仁菜",
+          "Nina",
+          "Iseri Nina",
+          "仁菜酱"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 11,
+      "group": "A3单码",
+      "page_code": "A3-12",
+      "sub_code": "A3-12",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 12,
+      "character": {
+        "name": "河原木桃香",
+        "call": "桃香",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "桃香",
+          "Momoka",
+          "Kawaragi Momoka",
+          "桃香姐"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 12,
+      "group": "A3单码",
+      "page_code": "A3-13",
+      "sub_code": "A3-13",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 13,
+      "character": {
+        "name": "安和昴",
+        "call": "昴",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "昴",
+          "Subaru",
+          "Awa Subaru",
+          "486",
+          "昴昴"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 13,
+      "group": "A3单码",
+      "page_code": "A3-14",
+      "sub_code": "A3-14",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 14,
+      "character": {
+        "name": "海老冢智",
+        "call": "小智",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "小智",
+          "智",
+          "海老塚智",
+          "Tomo",
+          "Ebizuka Tomo"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 14,
+      "group": "A3单码",
+      "page_code": "A3-15",
+      "sub_code": "A3-15",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 15,
+      "character": {
+        "name": "鲁帕",
+        "call": "鲁帕",
+        "work": "Girls Band Cry",
+        "aliases": [
+          "Rupa",
+          "ルパ",
+          "露帕"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 15,
+      "group": "A3单码",
+      "page_code": "A3-16",
+      "sub_code": "A3-16",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 16,
+      "character": {
+        "name": "后藤一里",
+        "call": "波奇",
+        "work": "孤独摇滚！",
+        "aliases": [
+          "波奇",
+          "波奇酱",
+          "Bocchi",
+          "小孤独",
+          "Hitori",
+          "Gotoh Hitori"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 16,
+      "group": "A3单码",
+      "page_code": "A3-17",
+      "sub_code": "A3-17",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 17,
+      "character": {
+        "name": "伊地知虹夏",
+        "call": "虹夏",
+        "work": "孤独摇滚！",
+        "aliases": [
+          "虹夏",
+          "Nijika",
+          "Ijichi Nijika",
+          "虹夏姐"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 17,
+      "group": "A3单码",
+      "page_code": "A3-18",
+      "sub_code": "A3-18",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 18,
+      "character": {
+        "name": "山田凉",
+        "call": "凉",
+        "work": "孤独摇滚！",
+        "aliases": [
+          "凉",
+          "Ryo",
+          "Yamada Ryo",
+          "凉前辈"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 18,
+      "group": "A3单码",
+      "page_code": "A3-19",
+      "sub_code": "A3-19",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 19,
+      "character": {
+        "name": "喜多郁代",
+        "call": "喜多",
+        "work": "孤独摇滚！",
+        "aliases": [
+          "喜多",
+          "郁代",
+          "Ikuyo",
+          "Kita Ikuyo",
+          "喜多酱"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 19,
+      "group": "A3单码",
+      "page_code": "A3-20",
+      "sub_code": "A3-20",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 20,
+      "character": {
+        "name": "星乃一歌",
+        "call": "一歌",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "一歌",
+          "Ichika",
+          "Hoshino Ichika"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 20,
+      "group": "A3单码",
+      "page_code": "A3-21",
+      "sub_code": "A3-21",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 21,
+      "character": {
+        "name": "天马咲希",
+        "call": "咲希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "咲希",
+          "Saki",
+          "Tenma Saki"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 21,
+      "group": "A3单码",
+      "page_code": "A3-22",
+      "sub_code": "A3-22",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 22,
+      "character": {
+        "name": "望月穗波",
+        "call": "穗波",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "穗波",
+          "Honami",
+          "Mochizuki Honami"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 22,
+      "group": "A3单码",
+      "page_code": "A3-23",
+      "sub_code": "A3-23",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 23,
+      "character": {
+        "name": "日野森志步",
+        "call": "志步",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "志步",
+          "Shiho",
+          "Hinomori Shiho"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 23,
+      "group": "A3单码",
+      "page_code": "A3-24",
+      "sub_code": "A3-24",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 24,
+      "character": {
+        "name": "花里实乃理",
+        "call": "实乃理",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "实乃理",
+          "Minori",
+          "Hanasato Minori"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 24,
+      "group": "A3单码",
+      "page_code": "A3-25",
+      "sub_code": "A3-25",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 25,
+      "character": {
+        "name": "桐谷遥",
+        "call": "遥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "遥",
+          "Haruka",
+          "Kiritani Haruka"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 25,
+      "group": "A3单码",
+      "page_code": "A3-26",
+      "sub_code": "A3-26",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 26,
+      "character": {
+        "name": "桃井爱莉",
+        "call": "爱莉",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "爱莉",
+          "Airi",
+          "Momoi Airi"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 26,
+      "group": "A3单码",
+      "page_code": "A3-27",
+      "sub_code": "A3-27",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 27,
+      "character": {
+        "name": "日野森雫",
+        "call": "雫",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "雫",
+          "Shizuku",
+          "Hinomori Shizuku"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 27,
+      "group": "A3单码",
+      "page_code": "A3-28",
+      "sub_code": "A3-28",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 28,
+      "character": {
+        "name": "小豆泽心羽",
+        "call": "心羽",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "心羽",
+          "Kohane",
+          "Azusawa Kohane"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 28,
+      "group": "A3单码",
+      "page_code": "A3-29",
+      "sub_code": "A3-29",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 29,
+      "character": {
+        "name": "白石杏",
+        "call": "杏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "杏",
+          "An",
+          "Shiraishi An"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 29,
+      "group": "A3单码",
+      "page_code": "A3-30",
+      "sub_code": "A3-30",
+      "pdf_file": "01_A3_BW_Tags_30p.pdf",
+      "pdf_page": 30,
+      "character": {
+        "name": "东云彰人",
+        "call": "彰人",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "彰人",
+          "Akito",
+          "Shinonome Akito"
+        ]
+      },
+      "black_mm": 200.0,
+      "quiet_mm": 25.0,
+      "outer_mm": 250.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 30,
+      "group": "A4单码",
+      "page_code": "A4-01",
+      "sub_code": "A4-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 1,
+      "character": {
+        "name": "户山香澄",
+        "call": "香澄",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "香澄",
+          "Kasumi",
+          "Toyama Kasumi",
+          "香澄酱"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 31,
+      "group": "A4单码",
+      "page_code": "A4-02",
+      "sub_code": "A4-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 2,
+      "character": {
+        "name": "花园多惠",
+        "call": "多惠",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "多惠",
+          "Tae",
+          "Hanazono Tae",
+          "多惠酱"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 32,
+      "group": "A4单码",
+      "page_code": "A4-03",
+      "sub_code": "A4-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 3,
+      "character": {
+        "name": "牛込里美",
+        "call": "里美",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "里美",
+          "Rimi",
+          "Ushigome Rimi"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 33,
+      "group": "A4单码",
+      "page_code": "A4-04",
+      "sub_code": "A4-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 4,
+      "character": {
+        "name": "山吹沙绫",
+        "call": "沙绫",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "沙绫",
+          "Saaya",
+          "Yamabuki Saaya"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 34,
+      "group": "A4单码",
+      "page_code": "A4-05",
+      "sub_code": "A4-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 5,
+      "character": {
+        "name": "市谷有咲",
+        "call": "有咲",
+        "work": "BanG Dream! Poppin'Party",
+        "aliases": [
+          "有咲",
+          "Arisa",
+          "Ichigaya Arisa",
+          "有咲酱"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 35,
+      "group": "A4单码",
+      "page_code": "A4-06",
+      "sub_code": "A4-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 6,
+      "character": {
+        "name": "凑友希那",
+        "call": "友希那",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "友希那",
+          "Yukina",
+          "Minato Yukina"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 36,
+      "group": "A4单码",
+      "page_code": "A4-07",
+      "sub_code": "A4-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 7,
+      "character": {
+        "name": "冰川纱夜",
+        "call": "纱夜",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "纱夜",
+          "Sayo",
+          "Hikawa Sayo"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 37,
+      "group": "A4单码",
+      "page_code": "A4-08",
+      "sub_code": "A4-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 8,
+      "character": {
+        "name": "今井莉莎",
+        "call": "莉莎",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "莉莎",
+          "Lisa",
+          "Imai Lisa"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 38,
+      "group": "A4单码",
+      "page_code": "A4-09",
+      "sub_code": "A4-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 9,
+      "character": {
+        "name": "宇田川亚子",
+        "call": "亚子",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "亚子",
+          "Ako",
+          "Udagawa Ako"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 39,
+      "group": "A4单码",
+      "page_code": "A4-10",
+      "sub_code": "A4-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 10,
+      "character": {
+        "name": "白金燐子",
+        "call": "燐子",
+        "work": "BanG Dream! Roselia",
+        "aliases": [
+          "燐子",
+          "Rinko",
+          "Shirokane Rinko"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 40,
+      "group": "A4单码",
+      "page_code": "A4-11",
+      "sub_code": "A4-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 11,
+      "character": {
+        "name": "美竹兰",
+        "call": "兰",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "兰",
+          "Ran",
+          "Mitake Ran"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 41,
+      "group": "A4单码",
+      "page_code": "A4-12",
+      "sub_code": "A4-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 12,
+      "character": {
+        "name": "青叶摩卡",
+        "call": "摩卡",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "摩卡",
+          "Moca",
+          "Aoba Moca"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 42,
+      "group": "A4单码",
+      "page_code": "A4-13",
+      "sub_code": "A4-13",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 13,
+      "character": {
+        "name": "上原绯玛丽",
+        "call": "绯玛丽",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "绯玛丽",
+          "Himari",
+          "Uehara Himari"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 43,
+      "group": "A4单码",
+      "page_code": "A4-14",
+      "sub_code": "A4-14",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 14,
+      "character": {
+        "name": "宇田川巴",
+        "call": "巴",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "巴",
+          "Tomoe",
+          "Udagawa Tomoe",
+          "巴姐"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 44,
+      "group": "A4单码",
+      "page_code": "A4-15",
+      "sub_code": "A4-15",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 15,
+      "character": {
+        "name": "羽泽鸫",
+        "call": "鸫",
+        "work": "BanG Dream! Afterglow",
+        "aliases": [
+          "鸫",
+          "Tsugumi",
+          "Hazawa Tsugumi"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 45,
+      "group": "A4单码",
+      "page_code": "A4-16",
+      "sub_code": "A4-16",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 16,
+      "character": {
+        "name": "丸山彩",
+        "call": "彩",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "彩",
+          "Aya",
+          "Maruyama Aya"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 46,
+      "group": "A4单码",
+      "page_code": "A4-17",
+      "sub_code": "A4-17",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 17,
+      "character": {
+        "name": "冰川日菜",
+        "call": "日菜",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "日菜",
+          "Hina",
+          "Hikawa Hina"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 47,
+      "group": "A4单码",
+      "page_code": "A4-18",
+      "sub_code": "A4-18",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 18,
+      "character": {
+        "name": "白鹭千圣",
+        "call": "千圣",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "千圣",
+          "Chisato",
+          "Shirasagi Chisato"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 48,
+      "group": "A4单码",
+      "page_code": "A4-19",
+      "sub_code": "A4-19",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 19,
+      "character": {
+        "name": "大和麻弥",
+        "call": "麻弥",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "麻弥",
+          "Maya",
+          "Yamato Maya"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 49,
+      "group": "A4单码",
+      "page_code": "A4-20",
+      "sub_code": "A4-20",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 20,
+      "character": {
+        "name": "若宫伊芙",
+        "call": "伊芙",
+        "work": "BanG Dream! Pastel*Palettes",
+        "aliases": [
+          "伊芙",
+          "Eve",
+          "Wakamiya Eve"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 50,
+      "group": "A4单码",
+      "page_code": "A4-21",
+      "sub_code": "A4-21",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 21,
+      "character": {
+        "name": "弦卷心",
+        "call": "心",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "心",
+          "Kokoro",
+          "Tsurumaki Kokoro",
+          "心心"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 51,
+      "group": "A4单码",
+      "page_code": "A4-22",
+      "sub_code": "A4-22",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 22,
+      "character": {
+        "name": "濑田薰",
+        "call": "薰",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "薰",
+          "Kaoru",
+          "Seta Kaoru"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 52,
+      "group": "A4单码",
+      "page_code": "A4-23",
+      "sub_code": "A4-23",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 23,
+      "character": {
+        "name": "北泽育美",
+        "call": "育美",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "育美",
+          "Hagumi",
+          "Kitazawa Hagumi"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 53,
+      "group": "A4单码",
+      "page_code": "A4-24",
+      "sub_code": "A4-24",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 24,
+      "character": {
+        "name": "松原花音",
+        "call": "花音",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "花音",
+          "Kanon",
+          "Matsubara Kanon"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 54,
+      "group": "A4单码",
+      "page_code": "A4-25",
+      "sub_code": "A4-25",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 25,
+      "character": {
+        "name": "奥泽美咲",
+        "call": "美咲",
+        "work": "BanG Dream! Hello, Happy World!",
+        "aliases": [
+          "美咲",
+          "Misaki",
+          "Okusawa Misaki"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 55,
+      "group": "A4单码",
+      "page_code": "A4-26",
+      "sub_code": "A4-26",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 26,
+      "character": {
+        "name": "仓田真白",
+        "call": "真白",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "真白",
+          "Mashiro",
+          "Kurata Mashiro"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 56,
+      "group": "A4单码",
+      "page_code": "A4-27",
+      "sub_code": "A4-27",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 27,
+      "character": {
+        "name": "桐谷透子",
+        "call": "透子",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "透子",
+          "Touko",
+          "Kiritani Touko"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 57,
+      "group": "A4单码",
+      "page_code": "A4-28",
+      "sub_code": "A4-28",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 28,
+      "character": {
+        "name": "广町七深",
+        "call": "七深",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "七深",
+          "Nanami",
+          "Hiromachi Nanami"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 58,
+      "group": "A4单码",
+      "page_code": "A4-29",
+      "sub_code": "A4-29",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 29,
+      "character": {
+        "name": "二叶筑紫",
+        "call": "筑紫",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "筑紫",
+          "Tsukushi",
+          "Futaba Tsukushi"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 59,
+      "group": "A4单码",
+      "page_code": "A4-30",
+      "sub_code": "A4-30",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 30,
+      "character": {
+        "name": "八潮瑠唯",
+        "call": "瑠唯",
+        "work": "BanG Dream! Morfonica",
+        "aliases": [
+          "瑠唯",
+          "Rui",
+          "Yashio Rui"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 60,
+      "group": "A4单码",
+      "page_code": "A4-31",
+      "sub_code": "A4-31",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 31,
+      "character": {
+        "name": "和奏瑞依",
+        "call": "瑞依",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "瑞依",
+          "Layer",
+          "Wakana Rei",
+          "レイヤ"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 61,
+      "group": "A4单码",
+      "page_code": "A4-32",
+      "sub_code": "A4-32",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 32,
+      "character": {
+        "name": "朝日六花",
+        "call": "六花",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "六花",
+          "Lock",
+          "Asahi Rokka",
+          "ロック"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 62,
+      "group": "A4单码",
+      "page_code": "A4-33",
+      "sub_code": "A4-33",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 33,
+      "character": {
+        "name": "佐藤益木",
+        "call": "益木",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "益木",
+          "Masking",
+          "Sato Masuki",
+          "マスキング"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 63,
+      "group": "A4单码",
+      "page_code": "A4-34",
+      "sub_code": "A4-34",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 34,
+      "character": {
+        "name": "鳰原令王那",
+        "call": "令王那",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "令王那",
+          "Pareo",
+          "Nyubara Reona",
+          "パレオ"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 64,
+      "group": "A4单码",
+      "page_code": "A4-35",
+      "sub_code": "A4-35",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 35,
+      "character": {
+        "name": "珠手知由",
+        "call": "知由",
+        "work": "BanG Dream! RAISE A SUILEN",
+        "aliases": [
+          "知由",
+          "CHU2",
+          "CHU²",
+          "Chiyu",
+          "Tamade Chiyu",
+          "チュチュ"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 65,
+      "group": "A4单码",
+      "page_code": "A4-36",
+      "sub_code": "A4-36",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 36,
+      "character": {
+        "name": "绊爱",
+        "call": "爱酱",
+        "work": "VTuber · Kizuna AI",
+        "aliases": [
+          "爱酱",
+          "Kizuna AI",
+          "Kizuna",
+          "AI-chan",
+          "KizunaAI"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 66,
+      "group": "A4单码",
+      "page_code": "A4-37",
+      "sub_code": "A4-37",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 37,
+      "character": {
+        "name": "噶呜·古拉",
+        "call": "古拉",
+        "work": "VTuber · Hololive English",
+        "aliases": [
+          "古拉",
+          "Gawr Gura",
+          "Gura",
+          "鲨鱼",
+          "小鲨鱼"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 67,
+      "group": "A4单码",
+      "page_code": "A4-38",
+      "sub_code": "A4-38",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 38,
+      "character": {
+        "name": "星街彗星",
+        "call": "彗星",
+        "work": "VTuber · Hololive",
+        "aliases": [
+          "彗星",
+          "Hoshimachi Suisei",
+          "Suisei",
+          "星街"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 68,
+      "group": "A4单码",
+      "page_code": "A4-39",
+      "sub_code": "A4-39",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 39,
+      "character": {
+        "name": "兔田佩克拉",
+        "call": "佩克拉",
+        "work": "VTuber · Hololive",
+        "aliases": [
+          "佩克拉",
+          "Usada Pekora",
+          "Pekora",
+          "兔田",
+          "兔兔"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 69,
+      "group": "A4单码",
+      "page_code": "A4-40",
+      "sub_code": "A4-40",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 40,
+      "character": {
+        "name": "白上吹雪",
+        "call": "吹雪",
+        "work": "VTuber · Hololive",
+        "aliases": [
+          "吹雪",
+          "Shirakami Fubuki",
+          "Fubuki",
+          "狐狸",
+          "白上"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 70,
+      "group": "A4单码",
+      "page_code": "A4-41",
+      "sub_code": "A4-41",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 41,
+      "character": {
+        "name": "宝钟玛琳",
+        "call": "玛琳",
+        "work": "VTuber · Hololive",
+        "aliases": [
+          "玛琳",
+          "Houshou Marine",
+          "Marine",
+          "船长",
+          "宝钟"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 71,
+      "group": "A4单码",
+      "page_code": "A4-42",
+      "sub_code": "A4-42",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 42,
+      "character": {
+        "name": "葛叶",
+        "call": "葛叶",
+        "work": "VTuber · Nijisanji",
+        "aliases": [
+          "Kuzuha",
+          "吸血鬼"
+        ]
+      },
+      "black_mm": 140.0,
+      "quiet_mm": 17.5,
+      "outer_mm": 175.0,
+      "layout": "single",
+      "is_sub": false,
+      "sub_index": null
+    },
+    {
+      "tag_id": 72,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 73,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 74,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 75,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 76,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 77,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 78,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 79,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 80,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 81,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 82,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 83,
+      "group": "A4小码",
+      "page_code": "A4-S01",
+      "sub_code": "A4-S01-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 43,
+      "character": {
+        "name": "青柳冬弥",
+        "call": "冬弥",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "冬弥",
+          "Toya",
+          "Aoyagi Toya"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 84,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 85,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 86,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 87,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 88,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 89,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 90,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 91,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 92,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 93,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 94,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 95,
+      "group": "A4小码",
+      "page_code": "A4-S02",
+      "sub_code": "A4-S02-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 44,
+      "character": {
+        "name": "天马司",
+        "call": "司",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "司",
+          "Tsukasa",
+          "Tenma Tsukasa",
+          "司君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 96,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 97,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 98,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 99,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 100,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 101,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 102,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 103,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 104,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 105,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 106,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 107,
+      "group": "A4小码",
+      "page_code": "A4-S03",
+      "sub_code": "A4-S03-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 45,
+      "character": {
+        "name": "凤笑梦",
+        "call": "笑梦",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "笑梦",
+          "Emu",
+          "Otori Emu",
+          "姆",
+          "笑梦酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 108,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 109,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 110,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 111,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 112,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 113,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 114,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 115,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 116,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 117,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 118,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 119,
+      "group": "A4小码",
+      "page_code": "A4-S04",
+      "sub_code": "A4-S04-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 46,
+      "character": {
+        "name": "草薙宁宁",
+        "call": "宁宁",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "宁宁",
+          "Nene",
+          "Kusanagi Nene"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 120,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 121,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 122,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 123,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 124,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 125,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 126,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 127,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 128,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 129,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 130,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 131,
+      "group": "A4小码",
+      "page_code": "A4-S05",
+      "sub_code": "A4-S05-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 47,
+      "character": {
+        "name": "神代类",
+        "call": "类",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "类",
+          "Rui",
+          "Kamishiro Rui",
+          "类君"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 132,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 133,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 134,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 135,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 136,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 137,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 138,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 139,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 140,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 141,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 142,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 143,
+      "group": "A4小码",
+      "page_code": "A4-S06",
+      "sub_code": "A4-S06-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 48,
+      "character": {
+        "name": "宵崎奏",
+        "call": "奏",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "奏",
+          "Kanade",
+          "Yoisaki Kanade"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 144,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 145,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 146,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 147,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 148,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 149,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 150,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 151,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 152,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 153,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 154,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 155,
+      "group": "A4小码",
+      "page_code": "A4-S07",
+      "sub_code": "A4-S07-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 49,
+      "character": {
+        "name": "朝比奈真冬",
+        "call": "真冬",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "真冬",
+          "Mafuyu",
+          "Asahina Mafuyu",
+          "真冬酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 156,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 157,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 158,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 159,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 160,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 161,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 162,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 163,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 164,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 165,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 166,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 167,
+      "group": "A4小码",
+      "page_code": "A4-S08",
+      "sub_code": "A4-S08-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 50,
+      "character": {
+        "name": "东云绘名",
+        "call": "绘名",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "绘名",
+          "Ena",
+          "Shinonome Ena",
+          "绘名酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 168,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 169,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 170,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 171,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 172,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 173,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 174,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 175,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 176,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 177,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 178,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 179,
+      "group": "A4小码",
+      "page_code": "A4-S09",
+      "sub_code": "A4-S09-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 51,
+      "character": {
+        "name": "晓山瑞希",
+        "call": "瑞希",
+        "work": "世界计划 缤纷舞台！ feat. 初音未来",
+        "aliases": [
+          "瑞希",
+          "Mizuki",
+          "Akiyama Mizuki",
+          "瑞希酱"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    },
+    {
+      "tag_id": 180,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-01",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 1
+    },
+    {
+      "tag_id": 181,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-02",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 2
+    },
+    {
+      "tag_id": 182,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-03",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 3
+    },
+    {
+      "tag_id": 183,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-04",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 4
+    },
+    {
+      "tag_id": 184,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-05",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 5
+    },
+    {
+      "tag_id": 185,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-06",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 6
+    },
+    {
+      "tag_id": 186,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-07",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 7
+    },
+    {
+      "tag_id": 187,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-08",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 8
+    },
+    {
+      "tag_id": 188,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-09",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 9
+    },
+    {
+      "tag_id": 189,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-10",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 10
+    },
+    {
+      "tag_id": 190,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-11",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 11
+    },
+    {
+      "tag_id": 191,
+      "group": "A4小码",
+      "page_code": "A4-S10",
+      "sub_code": "A4-S10-12",
+      "pdf_file": "02_A4_BW_Tags_52p.pdf",
+      "pdf_page": 52,
+      "character": {
+        "name": "嘉然",
+        "call": "然然",
+        "work": "虚拟偶像 · A-SOUL",
+        "aliases": [
+          "然然",
+          "Diana",
+          "Jia Ran",
+          "嘉然今天吃什么",
+          "小然"
+        ]
+      },
+      "black_mm": 40.0,
+      "quiet_mm": 5.0,
+      "outer_mm": 50.0,
+      "layout": "cut12",
+      "is_sub": true,
+      "sub_index": 12
+    }
+  ],
+  "color_boards": [
+    {
+      "board_id": "CC-A3-01",
+      "format": "A3",
+      "page_file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 1,
+      "anchor_ids": [
+        500,
+        501,
+        502,
+        503
+      ]
+    },
+    {
+      "board_id": "CC-A3-02",
+      "format": "A3",
+      "page_file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 2,
+      "anchor_ids": [
+        504,
+        505,
+        506,
+        507
+      ]
+    },
+    {
+      "board_id": "CC-A3-03",
+      "format": "A3",
+      "page_file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 3,
+      "anchor_ids": [
+        508,
+        509,
+        510,
+        511
+      ]
+    },
+    {
+      "board_id": "CC-A4-01",
+      "format": "A4",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 1,
+      "anchor_ids": [
+        512,
+        513,
+        514,
+        515
+      ]
+    },
+    {
+      "board_id": "CC-A4-02",
+      "format": "A4",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 2,
+      "anchor_ids": [
+        516,
+        517,
+        518,
+        519
+      ]
+    },
+    {
+      "board_id": "CC-A4-03",
+      "format": "A4",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 3,
+      "anchor_ids": [
+        520,
+        521,
+        522,
+        523
+      ]
+    },
+    {
+      "board_id": "CC-A4-04",
+      "format": "A4",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 4,
+      "anchor_ids": [
+        524,
+        525,
+        526,
+        527
+      ]
+    },
+    {
+      "board_id": "CC-A4-05",
+      "format": "A4",
+      "page_file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 5,
+      "anchor_ids": [
+        528,
+        529,
+        530,
+        531
+      ]
+    }
+  ]
+}

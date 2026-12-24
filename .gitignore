@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.token
+*_secret*
+secrets/
+credentials/
+
+# Local-only run logs
+verify/run_log.txt
+verify/site_test_*

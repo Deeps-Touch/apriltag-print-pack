@@ -1,0 +1,1593 @@
+{
+  "source_image": "verify\\_tmp_A3.png",
+  "generated_at": "2026-12-24T15:36:57",
+  "sample_fraction": 0.5,
+  "boards": [
+    {
+      "board_id": "CC-A3-01",
+      "format": "A3",
+      "kind": "master",
+      "anchor_ids": [
+        500,
+        501,
+        502,
+        503
+      ],
+      "detected_anchors": {
+        "500": [
+          141.57,
+          141.65
+        ],
+        "501": [
+          1261.36,
+          141.65
+        ],
+        "502": [
+          1261.36,
+          1842.47
+        ],
+        "503": [
+          141.57,
+          1842.47
+        ]
+      },
+      "note": "detected_anchors are pixel centres in the input image; patches are sampled in rectified mm coordinates",
+      "patches": [
+        {
+          "code": "C01",
+          "name": "深肤",
+          "name_en": "dark skin",
+          "group": "color24",
+          "nominal_rgb": [
+            115,
+            82,
+            68
+          ],
+          "measured_rgb": [
+            114,
+            82,
+            68
+          ],
+          "nominal_hex": "#735244",
+          "measured_hex": "#725244",
+          "nominal_lab": [
+            38.04,
+            12.0,
+            14.0
+          ],
+          "measured_lab": [
+            38.04,
+            12.0,
+            13.0
+          ],
+          "delta_e76": 1.0,
+          "center_mm": [
+            33.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C02",
+          "name": "浅肤",
+          "name_en": "light skin",
+          "group": "color24",
+          "nominal_rgb": [
+            194,
+            150,
+            130
+          ],
+          "measured_rgb": [
+            193,
+            149,
+            130
+          ],
+          "nominal_hex": "#C29682",
+          "measured_hex": "#C19582",
+          "nominal_lab": [
+            65.88,
+            14.0,
+            17.0
+          ],
+          "measured_lab": [
+            65.49,
+            14.0,
+            16.0
+          ],
+          "delta_e76": 1.07,
+          "center_mm": [
+            79.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C03",
+          "name": "天蓝",
+          "name_en": "blue sky",
+          "group": "color24",
+          "nominal_rgb": [
+            98,
+            122,
+            157
+          ],
+          "measured_rgb": [
+            98,
+            121,
+            156
+          ],
+          "nominal_hex": "#627A9D",
+          "measured_hex": "#62799C",
+          "nominal_lab": [
+            50.59,
+            0.0,
+            -22.0
+          ],
+          "measured_lab": [
+            50.2,
+            1.0,
+            -22.0
+          ],
+          "delta_e76": 1.07,
+          "center_mm": [
+            125.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C04",
+          "name": "叶绿",
+          "name_en": "foliage",
+          "group": "color24",
+          "nominal_rgb": [
+            87,
+            108,
+            67
+          ],
+          "measured_rgb": [
+            86,
+            107,
+            66
+          ],
+          "nominal_hex": "#576C43",
+          "measured_hex": "#566B42",
+          "nominal_lab": [
+            43.14,
+            -16.0,
+            20.0
+          ],
+          "measured_lab": [
+            42.75,
+            -16.0,
+            21.0
+          ],
+          "delta_e76": 1.07,
+          "center_mm": [
+            171.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C05",
+          "name": "蓝花",
+          "name_en": "blue flower",
+          "group": "color24",
+          "nominal_rgb": [
+            133,
+            128,
+            177
+          ],
+          "measured_rgb": [
+            133,
+            128,
+            177
+          ],
+          "nominal_hex": "#8580B1",
+          "measured_hex": "#8580B1",
+          "nominal_lab": [
+            55.69,
+            13.0,
+            -25.0
+          ],
+          "measured_lab": [
+            55.69,
+            13.0,
+            -25.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            217.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C06",
+          "name": "蓝绿",
+          "name_en": "bluish green",
+          "group": "color24",
+          "nominal_rgb": [
+            103,
+            189,
+            170
+          ],
+          "measured_rgb": [
+            103,
+            188,
+            170
+          ],
+          "nominal_hex": "#67BDAA",
+          "measured_hex": "#67BCAA",
+          "nominal_lab": [
+            70.98,
+            -31.0,
+            2.0
+          ],
+          "measured_lab": [
+            70.59,
+            -30.0,
+            1.0
+          ],
+          "delta_e76": 1.47,
+          "center_mm": [
+            263.5,
+            78.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C07",
+          "name": "橙",
+          "name_en": "orange",
+          "group": "color24",
+          "nominal_rgb": [
+            214,
+            126,
+            44
+          ],
+          "measured_rgb": [
+            214,
+            126,
+            43
+          ],
+          "nominal_hex": "#D67E2C",
+          "measured_hex": "#D67E2B",
+          "nominal_lab": [
+            61.18,
+            28.0,
+            56.0
+          ],
+          "measured_lab": [
+            61.18,
+            28.0,
+            57.0
+          ],
+          "delta_e76": 1.0,
+          "center_mm": [
+            33.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C08",
+          "name": "蓝紫",
+          "name_en": "purplish blue",
+          "group": "color24",
+          "nominal_rgb": [
+            80,
+            91,
+            166
+          ],
+          "measured_rgb": [
+            79,
+            91,
+            165
+          ],
+          "nominal_hex": "#505BA6",
+          "measured_hex": "#4F5BA5",
+          "nominal_lab": [
+            41.18,
+            18.0,
+            -42.0
+          ],
+          "measured_lab": [
+            41.18,
+            17.0,
+            -41.0
+          ],
+          "delta_e76": 1.41,
+          "center_mm": [
+            79.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C09",
+          "name": "中红",
+          "name_en": "moderate red",
+          "group": "color24",
+          "nominal_rgb": [
+            193,
+            90,
+            99
+          ],
+          "measured_rgb": [
+            193,
+            89,
+            98
+          ],
+          "nominal_hex": "#C15A63",
+          "measured_hex": "#C15962",
+          "nominal_lab": [
+            51.37,
+            42.0,
+            15.0
+          ],
+          "measured_lab": [
+            50.98,
+            43.0,
+            15.0
+          ],
+          "delta_e76": 1.07,
+          "center_mm": [
+            125.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C10",
+          "name": "紫",
+          "name_en": "purple",
+          "group": "color24",
+          "nominal_rgb": [
+            94,
+            60,
+            108
+          ],
+          "measured_rgb": [
+            93,
+            59,
+            107
+          ],
+          "nominal_hex": "#5E3C6C",
+          "measured_hex": "#5D3B6B",
+          "nominal_lab": [
+            30.98,
+            25.0,
+            -22.0
+          ],
+          "measured_lab": [
+            30.59,
+            24.0,
+            -22.0
+          ],
+          "delta_e76": 1.07,
+          "center_mm": [
+            171.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C11",
+          "name": "黄绿",
+          "name_en": "yellow green",
+          "group": "color24",
+          "nominal_rgb": [
+            157,
+            188,
+            64
+          ],
+          "measured_rgb": [
+            156,
+            188,
+            63
+          ],
+          "nominal_hex": "#9DBC40",
+          "measured_hex": "#9CBC3F",
+          "nominal_lab": [
+            72.16,
+            -28.0,
+            57.0
+          ],
+          "measured_lab": [
+            71.76,
+            -29.0,
+            57.0
+          ],
+          "delta_e76": 1.08,
+          "center_mm": [
+            217.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C12",
+          "name": "橙黄",
+          "name_en": "orange yellow",
+          "group": "color24",
+          "nominal_rgb": [
+            224,
+            163,
+            46
+          ],
+          "measured_rgb": [
+            223,
+            163,
+            45
+          ],
+          "nominal_hex": "#E0A32E",
+          "measured_hex": "#DFA32D",
+          "nominal_lab": [
+            70.98,
+            13.0,
+            65.0
+          ],
+          "measured_lab": [
+            70.98,
+            12.0,
+            65.0
+          ],
+          "delta_e76": 1.0,
+          "center_mm": [
+            263.5,
+            126.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C13",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "color24",
+          "nominal_rgb": [
+            56,
+            61,
+            150
+          ],
+          "measured_rgb": [
+            56,
+            61,
+            149
+          ],
+          "nominal_hex": "#383D96",
+          "measured_hex": "#383D95",
+          "nominal_lab": [
+            30.2,
+            27.0,
+            -50.0
+          ],
+          "measured_lab": [
+            30.2,
+            26.0,
+            -49.0
+          ],
+          "delta_e76": 1.41,
+          "center_mm": [
+            33.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C14",
+          "name": "绿",
+          "name_en": "green",
+          "group": "color24",
+          "nominal_rgb": [
+            70,
+            148,
+            73
+          ],
+          "measured_rgb": [
+            70,
+            147,
+            73
+          ],
+          "nominal_hex": "#469449",
+          "measured_hex": "#469349",
+          "nominal_lab": [
+            54.9,
+            -40.0,
+            32.0
+          ],
+          "measured_lab": [
+            54.9,
+            -40.0,
+            32.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            79.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C15",
+          "name": "红",
+          "name_en": "red",
+          "group": "color24",
+          "nominal_rgb": [
+            175,
+            54,
+            60
+          ],
+          "measured_rgb": [
+            175,
+            54,
+            59
+          ],
+          "nominal_hex": "#AF363C",
+          "measured_hex": "#AF363B",
+          "nominal_lab": [
+            41.18,
+            49.0,
+            25.0
+          ],
+          "measured_lab": [
+            41.18,
+            49.0,
+            25.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            125.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C16",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "color24",
+          "nominal_rgb": [
+            231,
+            199,
+            31
+          ],
+          "measured_rgb": [
+            230,
+            198,
+            31
+          ],
+          "nominal_hex": "#E7C71F",
+          "measured_hex": "#E6C61F",
+          "nominal_lab": [
+            80.78,
+            -4.0,
+            78.0
+          ],
+          "measured_lab": [
+            80.39,
+            -4.0,
+            77.0
+          ],
+          "delta_e76": 1.07,
+          "center_mm": [
+            171.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C17",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "color24",
+          "nominal_rgb": [
+            187,
+            86,
+            149
+          ],
+          "measured_rgb": [
+            186,
+            86,
+            149
+          ],
+          "nominal_hex": "#BB5695",
+          "measured_hex": "#BA5695",
+          "nominal_lab": [
+            51.37,
+            48.0,
+            -15.0
+          ],
+          "measured_lab": [
+            50.98,
+            48.0,
+            -16.0
+          ],
+          "delta_e76": 1.07,
+          "center_mm": [
+            217.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C18",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "color24",
+          "nominal_rgb": [
+            8,
+            133,
+            161
+          ],
+          "measured_rgb": [
+            8,
+            133,
+            161
+          ],
+          "nominal_hex": "#0885A1",
+          "measured_hex": "#0885A1",
+          "nominal_lab": [
+            50.98,
+            -20.0,
+            -23.0
+          ],
+          "measured_lab": [
+            50.98,
+            -20.0,
+            -23.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            263.5,
+            174.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C19",
+          "name": "白",
+          "name_en": "white",
+          "group": "color24",
+          "nominal_rgb": [
+            243,
+            243,
+            242
+          ],
+          "measured_rgb": [
+            242,
+            242,
+            242
+          ],
+          "nominal_hex": "#F3F3F2",
+          "measured_hex": "#F2F2F2",
+          "nominal_lab": [
+            96.08,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            95.69,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.39,
+          "center_mm": [
+            33.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C20",
+          "name": "灰8",
+          "name_en": "neutral 8",
+          "group": "color24",
+          "nominal_rgb": [
+            200,
+            200,
+            200
+          ],
+          "measured_rgb": [
+            200,
+            200,
+            200
+          ],
+          "nominal_hex": "#C8C8C8",
+          "measured_hex": "#C8C8C8",
+          "nominal_lab": [
+            80.78,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            80.78,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            79.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C21",
+          "name": "灰6.5",
+          "name_en": "neutral 6.5",
+          "group": "color24",
+          "nominal_rgb": [
+            160,
+            160,
+            160
+          ],
+          "measured_rgb": [
+            160,
+            160,
+            160
+          ],
+          "nominal_hex": "#A0A0A0",
+          "measured_hex": "#A0A0A0",
+          "nominal_lab": [
+            65.88,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            65.88,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            125.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C22",
+          "name": "灰5",
+          "name_en": "neutral 5",
+          "group": "color24",
+          "nominal_rgb": [
+            122,
+            122,
+            121
+          ],
+          "measured_rgb": [
+            121,
+            121,
+            121
+          ],
+          "nominal_hex": "#7A7A79",
+          "measured_hex": "#797979",
+          "nominal_lab": [
+            51.37,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            50.98,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.39,
+          "center_mm": [
+            171.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C23",
+          "name": "灰3.5",
+          "name_en": "neutral 3.5",
+          "group": "color24",
+          "nominal_rgb": [
+            85,
+            85,
+            85
+          ],
+          "measured_rgb": [
+            84,
+            84,
+            84
+          ],
+          "nominal_hex": "#555555",
+          "measured_hex": "#545454",
+          "nominal_lab": [
+            36.08,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            35.69,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.39,
+          "center_mm": [
+            217.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "C24",
+          "name": "黑",
+          "name_en": "black",
+          "group": "color24",
+          "nominal_rgb": [
+            52,
+            52,
+            52
+          ],
+          "measured_rgb": [
+            52,
+            52,
+            52
+          ],
+          "nominal_hex": "#343434",
+          "measured_hex": "#343434",
+          "nominal_lab": [
+            21.57,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            21.57,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            263.5,
+            222.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "G01",
+          "name": "95%",
+          "name_en": "gray 95%",
+          "group": "gray12",
+          "nominal_rgb": [
+            242,
+            242,
+            242
+          ],
+          "measured_rgb": [
+            242,
+            242,
+            242
+          ],
+          "nominal_hex": "#F2F2F2",
+          "measured_hex": "#F2F2F2",
+          "nominal_lab": [
+            95.69,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            95.69,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            27.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G02",
+          "name": "87%",
+          "name_en": "gray 87%",
+          "group": "gray12",
+          "nominal_rgb": [
+            222,
+            222,
+            222
+          ],
+          "measured_rgb": [
+            221,
+            221,
+            221
+          ],
+          "nominal_hex": "#DEDEDE",
+          "measured_hex": "#DDDDDD",
+          "nominal_lab": [
+            88.63,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            88.24,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.39,
+          "center_mm": [
+            49.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G03",
+          "name": "79%",
+          "name_en": "gray 79%",
+          "group": "gray12",
+          "nominal_rgb": [
+            201,
+            201,
+            201
+          ],
+          "measured_rgb": [
+            200,
+            200,
+            200
+          ],
+          "nominal_hex": "#C9C9C9",
+          "measured_hex": "#C8C8C8",
+          "nominal_lab": [
+            81.18,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            80.78,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.4,
+          "center_mm": [
+            71.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G04",
+          "name": "71%",
+          "name_en": "gray 71%",
+          "group": "gray12",
+          "nominal_rgb": [
+            181,
+            181,
+            181
+          ],
+          "measured_rgb": [
+            181,
+            181,
+            181
+          ],
+          "nominal_hex": "#B5B5B5",
+          "measured_hex": "#B5B5B5",
+          "nominal_lab": [
+            73.73,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            73.73,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            93.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G05",
+          "name": "62%",
+          "name_en": "gray 62%",
+          "group": "gray12",
+          "nominal_rgb": [
+            158,
+            158,
+            158
+          ],
+          "measured_rgb": [
+            158,
+            158,
+            158
+          ],
+          "nominal_hex": "#9E9E9E",
+          "measured_hex": "#9E9E9E",
+          "nominal_lab": [
+            65.1,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            65.1,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            115.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G06",
+          "name": "54%",
+          "name_en": "gray 54%",
+          "group": "gray12",
+          "nominal_rgb": [
+            138,
+            138,
+            138
+          ],
+          "measured_rgb": [
+            137,
+            137,
+            137
+          ],
+          "nominal_hex": "#8A8A8A",
+          "measured_hex": "#898989",
+          "nominal_lab": [
+            57.65,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            57.25,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.4,
+          "center_mm": [
+            137.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G07",
+          "name": "46%",
+          "name_en": "gray 46%",
+          "group": "gray12",
+          "nominal_rgb": [
+            117,
+            117,
+            117
+          ],
+          "measured_rgb": [
+            117,
+            117,
+            117
+          ],
+          "nominal_hex": "#757575",
+          "measured_hex": "#757575",
+          "nominal_lab": [
+            49.41,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            49.41,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            159.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G08",
+          "name": "38%",
+          "name_en": "gray 38%",
+          "group": "gray12",
+          "nominal_rgb": [
+            97,
+            97,
+            97
+          ],
+          "measured_rgb": [
+            96,
+            96,
+            96
+          ],
+          "nominal_hex": "#616161",
+          "measured_hex": "#606060",
+          "nominal_lab": [
+            41.18,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            40.78,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.4,
+          "center_mm": [
+            181.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G09",
+          "name": "29%",
+          "name_en": "gray 29%",
+          "group": "gray12",
+          "nominal_rgb": [
+            74,
+            74,
+            74
+          ],
+          "measured_rgb": [
+            73,
+            73,
+            73
+          ],
+          "nominal_hex": "#4A4A4A",
+          "measured_hex": "#494949",
+          "nominal_lab": [
+            31.37,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            30.98,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.39,
+          "center_mm": [
+            203.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G10",
+          "name": "21%",
+          "name_en": "gray 21%",
+          "group": "gray12",
+          "nominal_rgb": [
+            54,
+            54,
+            54
+          ],
+          "measured_rgb": [
+            54,
+            54,
+            54
+          ],
+          "nominal_hex": "#363636",
+          "measured_hex": "#363636",
+          "nominal_lab": [
+            22.75,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            22.75,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            225.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G11",
+          "name": "13%",
+          "name_en": "gray 13%",
+          "group": "gray12",
+          "nominal_rgb": [
+            33,
+            33,
+            33
+          ],
+          "measured_rgb": [
+            33,
+            33,
+            33
+          ],
+          "nominal_hex": "#212121",
+          "measured_hex": "#212121",
+          "nominal_lab": [
+            12.94,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            12.94,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            247.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "G12",
+          "name": "5%",
+          "name_en": "gray 5%",
+          "group": "gray12",
+          "nominal_rgb": [
+            13,
+            13,
+            13
+          ],
+          "measured_rgb": [
+            12,
+            12,
+            12
+          ],
+          "nominal_hex": "#0D0D0D",
+          "measured_hex": "#0C0C0C",
+          "nominal_lab": [
+            3.53,
+            0.0,
+            0.0
+          ],
+          "measured_lab": [
+            3.53,
+            0.0,
+            0.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            269.5,
+            273.0
+          ],
+          "size_mm": [
+            19.0,
+            30.0
+          ]
+        },
+        {
+          "code": "S01",
+          "name": "红",
+          "name_en": "red",
+          "group": "sat6",
+          "nominal_rgb": [
+            220,
+            32,
+            38
+          ],
+          "measured_rgb": [
+            219,
+            31,
+            38
+          ],
+          "nominal_hex": "#DC2026",
+          "measured_hex": "#DB1F26",
+          "nominal_lab": [
+            47.45,
+            68.0,
+            46.0
+          ],
+          "measured_lab": [
+            47.06,
+            68.0,
+            46.0
+          ],
+          "delta_e76": 0.39,
+          "center_mm": [
+            33.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "S02",
+          "name": "绿",
+          "name_en": "green",
+          "group": "sat6",
+          "nominal_rgb": [
+            24,
+            158,
+            72
+          ],
+          "measured_rgb": [
+            24,
+            158,
+            72
+          ],
+          "nominal_hex": "#189E48",
+          "measured_hex": "#189E48",
+          "nominal_lab": [
+            57.25,
+            -53.0,
+            35.0
+          ],
+          "measured_lab": [
+            57.25,
+            -53.0,
+            35.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            79.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "S03",
+          "name": "蓝",
+          "name_en": "blue",
+          "group": "sat6",
+          "nominal_rgb": [
+            32,
+            74,
+            198
+          ],
+          "measured_rgb": [
+            31,
+            73,
+            198
+          ],
+          "nominal_hex": "#204AC6",
+          "measured_hex": "#1F49C6",
+          "nominal_lab": [
+            36.47,
+            33.0,
+            -68.0
+          ],
+          "measured_lab": [
+            36.08,
+            33.0,
+            -69.0
+          ],
+          "delta_e76": 1.07,
+          "center_mm": [
+            125.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "S04",
+          "name": "黄",
+          "name_en": "yellow",
+          "group": "sat6",
+          "nominal_rgb": [
+            246,
+            214,
+            40
+          ],
+          "measured_rgb": [
+            246,
+            214,
+            40
+          ],
+          "nominal_hex": "#F6D628",
+          "measured_hex": "#F6D628",
+          "nominal_lab": [
+            85.88,
+            -5.0,
+            80.0
+          ],
+          "measured_lab": [
+            85.88,
+            -5.0,
+            80.0
+          ],
+          "delta_e76": 0.0,
+          "center_mm": [
+            171.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "S05",
+          "name": "青",
+          "name_en": "cyan",
+          "group": "sat6",
+          "nominal_rgb": [
+            0,
+            168,
+            208
+          ],
+          "measured_rgb": [
+            0,
+            168,
+            207
+          ],
+          "nominal_hex": "#00A8D0",
+          "measured_hex": "#00A8CF",
+          "nominal_lab": [
+            63.92,
+            -22.0,
+            -31.0
+          ],
+          "measured_lab": [
+            63.92,
+            -22.0,
+            -30.0
+          ],
+          "delta_e76": 1.0,
+          "center_mm": [
+            217.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        },
+        {
+          "code": "S06",
+          "name": "品红",
+          "name_en": "magenta",
+          "group": "sat6",
+          "nominal_rgb": [
+            208,
+            42,
+            142
+          ],
+          "measured_rgb": [
+            207,
+            42,
+            142
+          ],
+          "nominal_hex": "#D02A8E",
+          "measured_hex": "#CF2A8E",
+          "nominal_lab": [
+            48.24,
+            70.0,
+            -15.0
+          ],
+          "measured_lab": [
+            48.24,
+            70.0,
+            -16.0
+          ],
+          "delta_e76": 1.0,
+          "center_mm": [
+            263.5,
+            322.0
+          ],
+          "size_mm": [
+            40.0,
+            40.0
+          ]
+        }
+      ]
+    }
+  ]
+}

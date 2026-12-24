@@ -1,0 +1,3140 @@
+{
+  "generated_at": "2026-12-24T15:36:48",
+  "all_passed": true,
+  "summary": {
+    "pdf_files": 4,
+    "pages": 90,
+    "expected_tag_detections": 224,
+    "pupil_decoded": 224,
+    "opencv_decoded": 224,
+    "passed_pages": 90,
+    "failed_pages": 0,
+    "detectors": [
+      "pupil-apriltags (official AprilTag 3)",
+      "OpenCV aruco (DICT_APRILTAG_36h11)"
+    ]
+  },
+  "registry_checks": {
+    "scene_tag_count": 192,
+    "scene_unique": 192,
+    "scene_range": [
+      0,
+      191
+    ],
+    "scene_contiguous": true,
+    "scene_dupes": [],
+    "anchor_tag_count": 32,
+    "anchor_unique": 32,
+    "anchor_range": [
+      500,
+      531
+    ],
+    "anchor_dupes": [],
+    "scene_anchor_overlap": [],
+    "character_count": 82
+  },
+  "pages": [
+    {
+      "index": 1,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 1,
+      "label": "A3-01",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        0
+      ],
+      "pupil_ids": [
+        0
+      ],
+      "opencv_ids": [
+        0
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 21.3
+    },
+    {
+      "index": 2,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 2,
+      "label": "A3-02",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        1
+      ],
+      "pupil_ids": [
+        1
+      ],
+      "opencv_ids": [
+        1
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.6
+    },
+    {
+      "index": 3,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 3,
+      "label": "A3-03",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        2
+      ],
+      "pupil_ids": [
+        2
+      ],
+      "opencv_ids": [
+        2
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.3
+    },
+    {
+      "index": 4,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 4,
+      "label": "A3-04",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        3
+      ],
+      "pupil_ids": [
+        3
+      ],
+      "opencv_ids": [
+        3
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.8
+    },
+    {
+      "index": 5,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 5,
+      "label": "A3-05",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        4
+      ],
+      "pupil_ids": [
+        4
+      ],
+      "opencv_ids": [
+        4
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.4
+    },
+    {
+      "index": 6,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 6,
+      "label": "A3-06",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        5
+      ],
+      "pupil_ids": [
+        5
+      ],
+      "opencv_ids": [
+        5
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.9
+    },
+    {
+      "index": 7,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 7,
+      "label": "A3-07",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        6
+      ],
+      "pupil_ids": [
+        6
+      ],
+      "opencv_ids": [
+        6
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.7
+    },
+    {
+      "index": 8,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 8,
+      "label": "A3-08",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        7
+      ],
+      "pupil_ids": [
+        7
+      ],
+      "opencv_ids": [
+        7
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.6
+    },
+    {
+      "index": 9,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 9,
+      "label": "A3-09",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        8
+      ],
+      "pupil_ids": [
+        8
+      ],
+      "opencv_ids": [
+        8
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.5
+    },
+    {
+      "index": 10,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 10,
+      "label": "A3-10",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        9
+      ],
+      "pupil_ids": [
+        9
+      ],
+      "opencv_ids": [
+        9
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.5
+    },
+    {
+      "index": 11,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 11,
+      "label": "A3-11",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        10
+      ],
+      "pupil_ids": [
+        10
+      ],
+      "opencv_ids": [
+        10
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.7
+    },
+    {
+      "index": 12,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 12,
+      "label": "A3-12",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        11
+      ],
+      "pupil_ids": [
+        11
+      ],
+      "opencv_ids": [
+        11
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.1
+    },
+    {
+      "index": 13,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 13,
+      "label": "A3-13",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        12
+      ],
+      "pupil_ids": [
+        12
+      ],
+      "opencv_ids": [
+        12
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.6
+    },
+    {
+      "index": 14,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 14,
+      "label": "A3-14",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        13
+      ],
+      "pupil_ids": [
+        13
+      ],
+      "opencv_ids": [
+        13
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.8
+    },
+    {
+      "index": 15,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 15,
+      "label": "A3-15",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        14
+      ],
+      "pupil_ids": [
+        14
+      ],
+      "opencv_ids": [
+        14
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.8
+    },
+    {
+      "index": 16,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 16,
+      "label": "A3-16",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        15
+      ],
+      "pupil_ids": [
+        15
+      ],
+      "opencv_ids": [
+        15
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.0
+    },
+    {
+      "index": 17,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 17,
+      "label": "A3-17",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        16
+      ],
+      "pupil_ids": [
+        16
+      ],
+      "opencv_ids": [
+        16
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 13.9
+    },
+    {
+      "index": 18,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 18,
+      "label": "A3-18",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        17
+      ],
+      "pupil_ids": [
+        17
+      ],
+      "opencv_ids": [
+        17
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.0
+    },
+    {
+      "index": 19,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 19,
+      "label": "A3-19",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        18
+      ],
+      "pupil_ids": [
+        18
+      ],
+      "opencv_ids": [
+        18
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.3
+    },
+    {
+      "index": 20,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 20,
+      "label": "A3-20",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        19
+      ],
+      "pupil_ids": [
+        19
+      ],
+      "opencv_ids": [
+        19
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.9
+    },
+    {
+      "index": 21,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 21,
+      "label": "A3-21",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        20
+      ],
+      "pupil_ids": [
+        20
+      ],
+      "opencv_ids": [
+        20
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.5
+    },
+    {
+      "index": 22,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 22,
+      "label": "A3-22",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        21
+      ],
+      "pupil_ids": [
+        21
+      ],
+      "opencv_ids": [
+        21
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.5
+    },
+    {
+      "index": 23,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 23,
+      "label": "A3-23",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        22
+      ],
+      "pupil_ids": [
+        22
+      ],
+      "opencv_ids": [
+        22
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.4
+    },
+    {
+      "index": 24,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 24,
+      "label": "A3-24",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        23
+      ],
+      "pupil_ids": [
+        23
+      ],
+      "opencv_ids": [
+        23
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.9
+    },
+    {
+      "index": 25,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 25,
+      "label": "A3-25",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        24
+      ],
+      "pupil_ids": [
+        24
+      ],
+      "opencv_ids": [
+        24
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.2
+    },
+    {
+      "index": 26,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 26,
+      "label": "A3-26",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        25
+      ],
+      "pupil_ids": [
+        25
+      ],
+      "opencv_ids": [
+        25
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.8
+    },
+    {
+      "index": 27,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 27,
+      "label": "A3-27",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        26
+      ],
+      "pupil_ids": [
+        26
+      ],
+      "opencv_ids": [
+        26
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.0
+    },
+    {
+      "index": 28,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 28,
+      "label": "A3-28",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        27
+      ],
+      "pupil_ids": [
+        27
+      ],
+      "opencv_ids": [
+        27
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.9
+    },
+    {
+      "index": 29,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 29,
+      "label": "A3-29",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        28
+      ],
+      "pupil_ids": [
+        28
+      ],
+      "opencv_ids": [
+        28
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.3
+    },
+    {
+      "index": 30,
+      "file": "01_A3_BW_Tags_30p.pdf",
+      "page_no": 30,
+      "label": "A3-30",
+      "kind": "A3 黑白单码",
+      "dpi": 100,
+      "expected_ids": [
+        29
+      ],
+      "pupil_ids": [
+        29
+      ],
+      "opencv_ids": [
+        29
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.4
+    },
+    {
+      "index": 31,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 1,
+      "label": "A4-01",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        30
+      ],
+      "pupil_ids": [
+        30
+      ],
+      "opencv_ids": [
+        30
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.0
+    },
+    {
+      "index": 32,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 2,
+      "label": "A4-02",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        31
+      ],
+      "pupil_ids": [
+        31
+      ],
+      "opencv_ids": [
+        31
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.9
+    },
+    {
+      "index": 33,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 3,
+      "label": "A4-03",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        32
+      ],
+      "pupil_ids": [
+        32
+      ],
+      "opencv_ids": [
+        32
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.1
+    },
+    {
+      "index": 34,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 4,
+      "label": "A4-04",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        33
+      ],
+      "pupil_ids": [
+        33
+      ],
+      "opencv_ids": [
+        33
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.0
+    },
+    {
+      "index": 35,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 5,
+      "label": "A4-05",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        34
+      ],
+      "pupil_ids": [
+        34
+      ],
+      "opencv_ids": [
+        34
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.1
+    },
+    {
+      "index": 36,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 6,
+      "label": "A4-06",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        35
+      ],
+      "pupil_ids": [
+        35
+      ],
+      "opencv_ids": [
+        35
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.5
+    },
+    {
+      "index": 37,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 7,
+      "label": "A4-07",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        36
+      ],
+      "pupil_ids": [
+        36
+      ],
+      "opencv_ids": [
+        36
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.6
+    },
+    {
+      "index": 38,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 8,
+      "label": "A4-08",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        37
+      ],
+      "pupil_ids": [
+        37
+      ],
+      "opencv_ids": [
+        37
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.5
+    },
+    {
+      "index": 39,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 9,
+      "label": "A4-09",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        38
+      ],
+      "pupil_ids": [
+        38
+      ],
+      "opencv_ids": [
+        38
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.9
+    },
+    {
+      "index": 40,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 10,
+      "label": "A4-10",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        39
+      ],
+      "pupil_ids": [
+        39
+      ],
+      "opencv_ids": [
+        39
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.3
+    },
+    {
+      "index": 41,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 11,
+      "label": "A4-11",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        40
+      ],
+      "pupil_ids": [
+        40
+      ],
+      "opencv_ids": [
+        40
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.4
+    },
+    {
+      "index": 42,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 12,
+      "label": "A4-12",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        41
+      ],
+      "pupil_ids": [
+        41
+      ],
+      "opencv_ids": [
+        41
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.7
+    },
+    {
+      "index": 43,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 13,
+      "label": "A4-13",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        42
+      ],
+      "pupil_ids": [
+        42
+      ],
+      "opencv_ids": [
+        42
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.1
+    },
+    {
+      "index": 44,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 14,
+      "label": "A4-14",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        43
+      ],
+      "pupil_ids": [
+        43
+      ],
+      "opencv_ids": [
+        43
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.4
+    },
+    {
+      "index": 45,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 15,
+      "label": "A4-15",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        44
+      ],
+      "pupil_ids": [
+        44
+      ],
+      "opencv_ids": [
+        44
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.5
+    },
+    {
+      "index": 46,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 16,
+      "label": "A4-16",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        45
+      ],
+      "pupil_ids": [
+        45
+      ],
+      "opencv_ids": [
+        45
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.9
+    },
+    {
+      "index": 47,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 17,
+      "label": "A4-17",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        46
+      ],
+      "pupil_ids": [
+        46
+      ],
+      "opencv_ids": [
+        46
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.6
+    },
+    {
+      "index": 48,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 18,
+      "label": "A4-18",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        47
+      ],
+      "pupil_ids": [
+        47
+      ],
+      "opencv_ids": [
+        47
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.1
+    },
+    {
+      "index": 49,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 19,
+      "label": "A4-19",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        48
+      ],
+      "pupil_ids": [
+        48
+      ],
+      "opencv_ids": [
+        48
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.3
+    },
+    {
+      "index": 50,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 20,
+      "label": "A4-20",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        49
+      ],
+      "pupil_ids": [
+        49
+      ],
+      "opencv_ids": [
+        49
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.6
+    },
+    {
+      "index": 51,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 21,
+      "label": "A4-21",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        50
+      ],
+      "pupil_ids": [
+        50
+      ],
+      "opencv_ids": [
+        50
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.0
+    },
+    {
+      "index": 52,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 22,
+      "label": "A4-22",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        51
+      ],
+      "pupil_ids": [
+        51
+      ],
+      "opencv_ids": [
+        51
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.8
+    },
+    {
+      "index": 53,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 23,
+      "label": "A4-23",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        52
+      ],
+      "pupil_ids": [
+        52
+      ],
+      "opencv_ids": [
+        52
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.0
+    },
+    {
+      "index": 54,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 24,
+      "label": "A4-24",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        53
+      ],
+      "pupil_ids": [
+        53
+      ],
+      "opencv_ids": [
+        53
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.0
+    },
+    {
+      "index": 55,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 25,
+      "label": "A4-25",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        54
+      ],
+      "pupil_ids": [
+        54
+      ],
+      "opencv_ids": [
+        54
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.1
+    },
+    {
+      "index": 56,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 26,
+      "label": "A4-26",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        55
+      ],
+      "pupil_ids": [
+        55
+      ],
+      "opencv_ids": [
+        55
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 13.8
+    },
+    {
+      "index": 57,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 27,
+      "label": "A4-27",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        56
+      ],
+      "pupil_ids": [
+        56
+      ],
+      "opencv_ids": [
+        56
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.5
+    },
+    {
+      "index": 58,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 28,
+      "label": "A4-28",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        57
+      ],
+      "pupil_ids": [
+        57
+      ],
+      "opencv_ids": [
+        57
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.5
+    },
+    {
+      "index": 59,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 29,
+      "label": "A4-29",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        58
+      ],
+      "pupil_ids": [
+        58
+      ],
+      "opencv_ids": [
+        58
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 16.0
+    },
+    {
+      "index": 60,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 30,
+      "label": "A4-30",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        59
+      ],
+      "pupil_ids": [
+        59
+      ],
+      "opencv_ids": [
+        59
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 13.8
+    },
+    {
+      "index": 61,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 31,
+      "label": "A4-31",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        60
+      ],
+      "pupil_ids": [
+        60
+      ],
+      "opencv_ids": [
+        60
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 13.7
+    },
+    {
+      "index": 62,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 32,
+      "label": "A4-32",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        61
+      ],
+      "pupil_ids": [
+        61
+      ],
+      "opencv_ids": [
+        61
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.0
+    },
+    {
+      "index": 63,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 33,
+      "label": "A4-33",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        62
+      ],
+      "pupil_ids": [
+        62
+      ],
+      "opencv_ids": [
+        62
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.1
+    },
+    {
+      "index": 64,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 34,
+      "label": "A4-34",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        63
+      ],
+      "pupil_ids": [
+        63
+      ],
+      "opencv_ids": [
+        63
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.9
+    },
+    {
+      "index": 65,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 35,
+      "label": "A4-35",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        64
+      ],
+      "pupil_ids": [
+        64
+      ],
+      "opencv_ids": [
+        64
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 15.0
+    },
+    {
+      "index": 66,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 36,
+      "label": "A4-36",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        65
+      ],
+      "pupil_ids": [
+        65
+      ],
+      "opencv_ids": [
+        65
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.7
+    },
+    {
+      "index": 67,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 37,
+      "label": "A4-37",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        66
+      ],
+      "pupil_ids": [
+        66
+      ],
+      "opencv_ids": [
+        66
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.7
+    },
+    {
+      "index": 68,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 38,
+      "label": "A4-38",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        67
+      ],
+      "pupil_ids": [
+        67
+      ],
+      "opencv_ids": [
+        67
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.1
+    },
+    {
+      "index": 69,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 39,
+      "label": "A4-39",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        68
+      ],
+      "pupil_ids": [
+        68
+      ],
+      "opencv_ids": [
+        68
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.6
+    },
+    {
+      "index": 70,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 40,
+      "label": "A4-40",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        69
+      ],
+      "pupil_ids": [
+        69
+      ],
+      "opencv_ids": [
+        69
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.3
+    },
+    {
+      "index": 71,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 41,
+      "label": "A4-41",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        70
+      ],
+      "pupil_ids": [
+        70
+      ],
+      "opencv_ids": [
+        70
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.7
+    },
+    {
+      "index": 72,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 42,
+      "label": "A4-42",
+      "kind": "A4 黑白单码",
+      "dpi": 140,
+      "expected_ids": [
+        71
+      ],
+      "pupil_ids": [
+        71
+      ],
+      "opencv_ids": [
+        71
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 14.4
+    },
+    {
+      "index": 73,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 43,
+      "label": "A4-S01",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "pupil_ids": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "opencv_ids": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 19.9
+    },
+    {
+      "index": 74,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 44,
+      "label": "A4-S02",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "pupil_ids": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "opencv_ids": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 19.6
+    },
+    {
+      "index": 75,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 45,
+      "label": "A4-S03",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "pupil_ids": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "opencv_ids": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 19.1
+    },
+    {
+      "index": 76,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 46,
+      "label": "A4-S04",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "pupil_ids": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "opencv_ids": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 19.0
+    },
+    {
+      "index": 77,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 47,
+      "label": "A4-S05",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "pupil_ids": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "opencv_ids": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 18.7
+    },
+    {
+      "index": 78,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 48,
+      "label": "A4-S06",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "pupil_ids": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "opencv_ids": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 19.0
+    },
+    {
+      "index": 79,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 49,
+      "label": "A4-S07",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "pupil_ids": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "opencv_ids": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 20.2
+    },
+    {
+      "index": 80,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 50,
+      "label": "A4-S08",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "pupil_ids": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "opencv_ids": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 19.0
+    },
+    {
+      "index": 81,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 51,
+      "label": "A4-S09",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "pupil_ids": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "opencv_ids": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 19.0
+    },
+    {
+      "index": 82,
+      "file": "02_A4_BW_Tags_52p.pdf",
+      "page_no": 52,
+      "label": "A4-S10",
+      "kind": "A4 小码拼版",
+      "dpi": 140,
+      "expected_ids": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "pupil_ids": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "opencv_ids": [
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 18.4
+    },
+    {
+      "index": 83,
+      "file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 1,
+      "label": "CC-A3-01",
+      "kind": "A3 彩色校准板",
+      "dpi": 150,
+      "expected_ids": [
+        500,
+        501,
+        502,
+        503
+      ],
+      "pupil_ids": [
+        500,
+        501,
+        502,
+        503
+      ],
+      "opencv_ids": [
+        500,
+        501,
+        502,
+        503
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 37.5
+    },
+    {
+      "index": 84,
+      "file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 2,
+      "label": "CC-A3-02",
+      "kind": "A3 彩色校准板",
+      "dpi": 150,
+      "expected_ids": [
+        504,
+        505,
+        506,
+        507
+      ],
+      "pupil_ids": [
+        504,
+        505,
+        506,
+        507
+      ],
+      "opencv_ids": [
+        504,
+        505,
+        506,
+        507
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 38.5
+    },
+    {
+      "index": 85,
+      "file": "03_A3_ColorCal_3p.pdf",
+      "page_no": 3,
+      "label": "CC-A3-03",
+      "kind": "A3 彩色校准板",
+      "dpi": 150,
+      "expected_ids": [
+        508,
+        509,
+        510,
+        511
+      ],
+      "pupil_ids": [
+        508,
+        509,
+        510,
+        511
+      ],
+      "opencv_ids": [
+        508,
+        509,
+        510,
+        511
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        297.0,
+        420.0
+      ],
+      "expected_size_mm": [
+        297.0,
+        420.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 39.5
+    },
+    {
+      "index": 86,
+      "file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 1,
+      "label": "CC-A4-01",
+      "kind": "A4 便携色板",
+      "dpi": 180,
+      "expected_ids": [
+        512,
+        513,
+        514,
+        515
+      ],
+      "pupil_ids": [
+        512,
+        513,
+        514,
+        515
+      ],
+      "opencv_ids": [
+        512,
+        513,
+        514,
+        515
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 29.8
+    },
+    {
+      "index": 87,
+      "file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 2,
+      "label": "CC-A4-02",
+      "kind": "A4 便携色板",
+      "dpi": 180,
+      "expected_ids": [
+        516,
+        517,
+        518,
+        519
+      ],
+      "pupil_ids": [
+        516,
+        517,
+        518,
+        519
+      ],
+      "opencv_ids": [
+        516,
+        517,
+        518,
+        519
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 31.0
+    },
+    {
+      "index": 88,
+      "file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 3,
+      "label": "CC-A4-03",
+      "kind": "A4 便携色板",
+      "dpi": 180,
+      "expected_ids": [
+        520,
+        521,
+        522,
+        523
+      ],
+      "pupil_ids": [
+        520,
+        521,
+        522,
+        523
+      ],
+      "opencv_ids": [
+        520,
+        521,
+        522,
+        523
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 32.1
+    },
+    {
+      "index": 89,
+      "file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 4,
+      "label": "CC-A4-04",
+      "kind": "A4 便携色板",
+      "dpi": 180,
+      "expected_ids": [
+        524,
+        525,
+        526,
+        527
+      ],
+      "pupil_ids": [
+        524,
+        525,
+        526,
+        527
+      ],
+      "opencv_ids": [
+        524,
+        525,
+        526,
+        527
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 39.9
+    },
+    {
+      "index": 90,
+      "file": "04_A4_ColorCal_5p.pdf",
+      "page_no": 5,
+      "label": "CC-A4-05",
+      "kind": "A4 便携色板",
+      "dpi": 180,
+      "expected_ids": [
+        528,
+        529,
+        530,
+        531
+      ],
+      "pupil_ids": [
+        528,
+        529,
+        530,
+        531
+      ],
+      "opencv_ids": [
+        528,
+        529,
+        530,
+        531
+      ],
+      "pupil_ok": true,
+      "opencv_ok": true,
+      "size_mm": [
+        210.0,
+        297.0
+      ],
+      "expected_size_mm": [
+        210.0,
+        297.0
+      ],
+      "size_ok": true,
+      "passed": true,
+      "decode_ms": 29.9
+    }
+  ]
+}
